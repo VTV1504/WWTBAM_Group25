@@ -1,0 +1,13 @@
+.tools/
+.idea/
+.vscode/
+.github/modernize/
+.gradle/
+.kotlin/
+**/build/
+local.properties
+models/*.litertlm
+*.iml
+*.hprof
+*.jks
+*.apk

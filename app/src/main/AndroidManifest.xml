@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:appCategory="game" android:allowBackup="false" android:label="Millionaire Quiz"
+        android:icon="@drawable/medallion" android:roundIcon="@drawable/medallion" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <service android:name=".GemmaService" android:process=":gemma" android:exported="false" />
+        <activity android:name=".MainActivity" android:screenOrientation="sensorLandscape"
+            android:launchMode="singleTask"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,60 @@
+1|How many sides does a triangle have?|Three|Two|Four|Five
+1|Which traffic light colour means stop?|Red|Green|Yellow|Blue
+1|How many days are there in a week?|Seven|Six|Eight|Ten
+1|Which animal is famous for its black and white stripes?|Zebra|Giraffe|Elephant|Lion
+2|Which fruit is central to the Vietnamese legend of Mai An Tiem?|Watermelon|Mango|Durian|Pomelo
+2|Which instrument is played by blowing air across a hole?|Flute|Violin|Harp|Drum
+2|What colour is the star on the flag of Vietnam?|Yellow|Blue|White|Red
+2|Which city is the capital of Vietnam?|Hanoi|Da Nang|Can Tho|Hai Phong
+3|What is the change from liquid water to solid ice called?|Freezing|Evaporation|Melting|Condensation
+3|How many minutes are in an hour and a half?|90|60|75|120
+3|Which planet is home to the human race?|Earth|Mars|Venus|Jupiter
+3|Which bird is known for its ability to mimic human speech?|Parrot|Penguin|Ostrich|Swan
+4|Which month has exactly 28 days in a non-leap year?|February|April|June|September
+4|In most plants, which part carries out most of the photosynthesis?|Leaves|Roots|Seeds|Flowers
+4|Which sport uses a shuttlecock?|Badminton|Volleyball|Tennis|Table tennis
+4|What number does the Roman numeral X represent?|10|5|50|100
+5|Who wrote The Adventures of a Cricket?|To Hoai|Nam Cao|Ngo Tat To|Nguyen Du
+5|How many metres make up a kilometre?|1,000|100|10,000|10
+5|Which is the largest ocean on Earth?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+5|In which Vietnamese province is Ha Long Bay located?|Quang Ninh|Khanh Hoa|Thanh Hoa|Nghe An
+6|Which planet rotates on its axis more slowly than it travels around the Sun?|Venus|Mercury|Mars|Jupiter
+6|Which city is home to the Prado Museum?|Madrid|Lisbon|Rome|Barcelona
+6|Which organ forms the largest external barrier of the human body?|Skin|Heart|Liver|Brain
+6|In which country did the Renaissance begin?|Italy|France|Spain|Germany
+7|Which country gave the Statue of Liberty to the United States?|France|Italy|Spain|Canada
+7|Which composer wrote the Moonlight Sonata?|Beethoven|Mozart|Chopin|Bach
+7|Which sea separates northeast Africa from the Arabian Peninsula?|Red Sea|Black Sea|Caspian Sea|Arabian Sea
+7|Which element gives blood its red colour as part of haemoglobin?|Iron|Copper|Calcium|Zinc
+8|Which author created the fictional detective Hercule Poirot?|Agatha Christie|Arthur Conan Doyle|Dorothy L. Sayers|Raymond Chandler
+8|Which strait separates Spain from Morocco?|Strait of Gibraltar|Bering Strait|Bosporus|Strait of Malacca
+8|In which modern country was Nikola Tesla born?|Croatia|Serbia|Austria|Hungary
+8|What is the probability of rolling a prime number on a fair die numbered 1 to 6?|1/2|1/3|1/6|2/3
+9|Which gas accounts for the greatest volume of dry air near Earth's surface?|Nitrogen|Oxygen|Argon|Carbon dioxide
+9|Which city hosted the first modern Olympic Games in 1896?|Athens|Paris|London|Rome
+9|Which instrument measures atmospheric pressure?|Barometer|Hygrometer|Anemometer|Altimeter
+9|Which artist painted Guernica?|Pablo Picasso|Salvador Dali|Joan Miro|Claude Monet
+10|Which country has coastlines on both the Caspian Sea and the Persian Gulf?|Iran|Iraq|Turkey|Azerbaijan
+10|Which river flows through Vienna, Bratislava, Budapest and Belgrade?|Danube|Seine|Rhine|Volga
+10|In a eukaryotic cell, where does most aerobic respiration occur?|Mitochondria|Ribosomes|Golgi apparatus|Lysosomes
+10|Which treaty formally ended the state of war between Germany and the Allied Powers after World War I?|Treaty of Versailles|Treaty of Paris|Treaty of Vienna|Treaty of Rome
+11|Which moon of Saturn has lakes of liquid methane and ethane on its surface?|Titan|Enceladus|Rhea|Iapetus
+11|In music, which interval spans six semitones in equal temperament?|Tritone|Perfect fifth|Minor sixth|Major third
+11|Which island has the largest area in the Mediterranean Sea?|Sicily|Sardinia|Cyprus|Crete
+11|How many vertices does a regular dodecahedron have?|20|12|24|30
+12|Which fictional town is the main setting of One Hundred Years of Solitude?|Macondo|Comala|Santa Maria|Yoknapatawpha
+12|In base ten, what is the last digit of 7 raised to the power of 2026?|9|1|3|7
+12|Which physicist introduced the exclusion principle in 1925?|Wolfgang Pauli|Max Planck|Niels Bohr|Paul Dirac
+12|Which dynasty issued the Vietnamese legal code known as the Hong Duc Code?|Later Le|Tran|Nguyen|Ly
+13|Which river is the only natural outflow of Lake Baikal?|Angara|Lena|Selenga|Yenisei
+13|Which Roman emperor commissioned the original construction of the Colosseum?|Vespasian|Titus|Nero|Domitian
+13|Which element was named after the Scottish village of Strontian?|Strontium|Scandium|Samarium|Selenium
+13|Which instrument plays the extensive solo cadenza in the first movement of Bach's fifth Brandenburg Concerto?|Harpsichord|Violin|Flute|Cello
+14|In the SI system, what quantity is measured in katals?|Catalytic activity|Luminous flux|Inductance|Capacitance
+14|Which mathematician proved the prime number theorem independently of Jacques Hadamard in 1896?|Charles de la Vallee Poussin|Bernhard Riemann|David Hilbert|Henri Poincare
+14|Who compiled the world atlas Theatrum Orbis Terrarum, first published in 1570?|Abraham Ortelius|Gerardus Mercator|Claudius Ptolemy|James Cook
+14|Who discovered Neptune's moon Triton in 1846?|William Lassell|John Herschel|Asaph Hall|Urbain Le Verrier
+15|Who first proved that pi is transcendental, in 1882?|Ferdinand von Lindemann|Charles Hermite|Leonhard Euler|Carl Friedrich Gauss
+15|In which Italian city was the first printed edition of Euclid's Elements published in 1482?|Venice|Florence|Rome|Milan
+15|The element with atomic number 72 takes its name from the Latin name of which city?|Copenhagen|Stockholm|Paris|Vienna
+15|Who received the first Nobel Prize in Literature in 1901?|Sully Prudhomme|Rudyard Kipling|Theodor Mommsen|Bjornstjerne Bjornson

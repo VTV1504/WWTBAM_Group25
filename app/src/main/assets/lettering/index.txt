@@ -1,0 +1,410 @@
+d6591467.png	0 of 15 correct
+30347ea8.png	1 of 15 correct
+2c73a35.png	1,000
+bdd4.png	1/2
+bdd5.png	1/3
+bdd8.png	1/6
+61f.png	10
+3448c16.png	10 of 15 correct
+56569923.png	10,000
+bdf1.png	100
+5d1ff657.png	11 of 15 correct
+621.png	12
+b6fb6098.png	12 of 15 correct
+be2f.png	120
+10d6cad9.png	13 of 15 correct
+6ab2351a.png	14 of 15 correct
+6b4d0e51.png	15 questions
+8a0fe8e9.png	2 of 15 correct
+c196.png	2/3
+63e.png	20
+642.png	24
+e3eb532a.png	3 of 15 correct
+65d.png	30
+b6151097.png	4 lifelines
+3dc6bd6b.png	4 of 15 correct
+97a227ac.png	5 of 15 correct
+69b.png	50
+3018fda.png	50:50
+9ca50676.png	50:50 lifeline
+f17d91ed.png	6 of 15 correct
+6ba.png	60
+4b58fc2e.png	7 of 15 correct
+6de.png	75
+a534666f.png	8 of 15 correct
+ff0fd0b0.png	9 of 15 correct
+717.png	90
+88455b55.png	AI questions
+1fce90cb.png	Abraham Ortelius
+985dcd67.png	Agatha Christie
+2a0e7b89.png	Altimeter
+184f26f.png	Anemometer
+75296656.png	Angara
+3c89a66.png	April
+e6f94af3.png	Arabian Sea
+34e2d0da.png	Arctic Ocean
+3c95a95.png	Argon
+ddbd4998.png	Arthur Conan Doyle
+d5cca852.png	Asaph Hall
+669d77a.png	Ask The Audience
+757e7655.png	Athens
+8860b926.png	Atlantic Ocean
+3e014e24.png	Audience
+3ca70f35.png	Austria
+e662e013.png	Azerbaijan
+1f7904.png	Bach
+1f7907.png	Back
+ffe165e6.png	Badminton
+d32ed38b.png	Barcelona
+e8169a2d.png	Barometer
+e030a426.png	Beethoven
+b8d74148.png	Bering Strait
+9153156c.png	Bernhard Riemann
+f6ee96a5.png	Bjornstjerne Bjornson
+c6c3686e.png	Black Sea
+1fa47a.png	Blue
+827d0a4b.png	Bosporus
+3d75ad6.png	Brain
+f8e202b3.png	Built-in simulation
+83e81a2c.png	Calcium
+83e583eb.png	Can Tho
+77df12ee.png	Canada
+3a54db4e.png	Cancel download
+f0b7614e.png	Capacitance
+ea2efb29.png	Carbon dioxide
+f9c6988b.png	Carl Friedrich Gauss
+f3026faa.png	Caspian Sea
+76d30c99.png	Catalytic activity
+3dfb32d.png	Cello
+da9d3e0e.png	Change answer
+6f341446.png	Charles Hermite
+dca8f6ee.png	Charles de la Vallee Poussin
+92d1a622.png	Choose an answer, then lock it in.
+784264cb.png	Chopin
+d4eb75b9.png	Claude Monet
+2c82d7f0.png	Claudius Ptolemy
+3e2edd8.png	Close
+78a3e895.png	Comala
+f580758d.png	Condensation
+e20b90c7.png	Continue
+4bda06ca.png	Copenhagen
+78a57d39.png	Copper
+e8c0c917.png	Correct!
+3e582a7.png	Crete
+a114024b.png	Croatia
+793271b6.png	Cyprus
+b495b06f.png	Da Nang
+79943667.png	Danube
+9995a9e4.png	David Hilbert
+47a1cd69.png	Domitian
+29cec536.png	Dorothy L. Sayers
+58f52ca8.png	Download
+1519c7d9.png	Download cancelled
+20a3c6.png	Drum
+7aafb0d5.png	Durian
+3fa282a.png	Earth
+3fda06f.png	Eight
+3869731.png	Elephant
+c0b51c62.png	Enceladus
+13d96632.png	Evaporation
+f41fb3c2.png	February
+ec91667c.png	Ferdinand von Lindemann
+615f9163.png	Fifty-fifty
+5d76c062.png	Final answer locked
+404b6f77.png	Final answer?
+216ad2.png	Five
+7c933b94.png	Florence
+35936958.png	Flowers
+40d4b00.png	Flute
+218146.png	Four
+7de7743b.png	France
+a83a71b4.png	Freezing
+5e66e457.png	Gemma 4
+4d2e760c.png	Gemma 4 E2B
+58d3dc31.png	Gemma 4 · On
+b792db36.png	Gemma is off
+1e72b1aa.png	Gemma is ready
+74e8bcfd.png	Gemma is thinking…
+f6253944.png	Gemma simulation
+65effa02.png	Gerardus Mercator
+5ead6393.png	Germany
+657b6354.png	Giraffe
+9ee6a3c9.png	Golgi apparatus
+41ddee3.png	Green
+1a47eefc.png	Guaranteed
+fd32e7a0.png	Hai Phong
+4245f0f.png	Hanoi
+223517.png	Harp
+6560b6cf.png	Harpsichord
+4260026.png	Heart
+168758cd.png	Henri Poincare
+752dc171.png	How many days are there in a week?
+2c90f50e.png	How many metres make up a kilometre?
+294e6d1e.png	How many minutes are in an hour and a half?
+3cc1a0b0.png	How many sides does a triangle have?
+aafb76bf.png	How many vertices does a regular dodecahedron have?
+6bd3c9c9.png	How to play
+aea61102.png	Hungary
+e6b95156.png	Hygrometer
+c186edc5.png	Iapetus
+b77a98f7.png	Import file
+eab4ab5b.png	In a eukaryotic cell, where does most aerobic respiration occur?
+c7bd5f6.png	In base ten, what is the last digit of 7 raised to the power of 2026?
+a3cf315d.png	In most plants, which part carries out most of the photosynthesis?
+4fb64c6c.png	In music, which interval spans six semitones in equal temperament?
+a345e4da.png	In the SI system, what quantity is measured in katals?
+a0037b08.png	In which Italian city was the first printed edition of Euclid's Elements published in 1482?
+283bf999.png	In which Vietnamese province is Ha Long Bay located?
+d18c6a3c.png	In which country did the Renaissance begin?
+7edeab25.png	In which modern country was Nikola Tesla born?
+23339785.png	Incorrect
+bb1101b5.png	Indian Ocean
+cf07bd56.png	Inductance
+22e736.png	Iran
+22e739.png	Iraq
+22e8e8.png	Iron
+43ae883.png	Italy
+aafea0e4.png	James Cook
+af439c07.png	Joan Miro
+2421483f.png	John Herschel
+236862.png	June
+188fe4fd.png	Jupiter
+1cea96b3.png	Keep playing
+70417c38.png	Khanh Hoa
+adcb87cd.png	Later Le
+876d74bc.png	Leaves
+24150c.png	Lena
+a6c4f0c.png	Leonhard Euler
+24243c.png	Lion
+87adb78b.png	Lisbon
+4607ce6.png	Liver
+7767c41a.png	Lock in
+88000638.png	London
+9e0981e5.png	Luminous flux
+9ad.png	Ly
+a51e5ed6.png	Lysosomes
+946d1c59.png	Macondo
+88eb3ddd.png	Madrid
+6500cb46.png	Main menu
+934b0820.png	Major third
+46ad3a2.png	Mango
+247af5.png	Mars
+84fce3cd.png	Max Planck
+9bc186a2.png	Melting
+9c0e86f3.png	Mercury
+46e6e5d.png	Milan
+869ae28b.png	Minor sixth
+ca731361.png	Mitochondria
+85d2ef23.png	Model installed
+918f9596.png	Model not installed
+89ba486b.png	Mozart
+c9bbb78b.png	Nam Cao
+24fe54.png	Nero
+748d6253.png	Next question
+d3d12c17.png	Nghe An
+5236377e.png	Ngo Tat To
+8afc77a6.png	Nguyen
+f9e81f6b.png	Nguyen Du
+5189a006.png	Niels Bohr
+25769d9a.png	Nitrogen
+7655ac47.png	No time limit
+4c7f73e4.png	On-device AI
+1de1a7cc.png	Ostrich
+8da26dc0.png	Oxygen
+85be00c.png	Pablo Picasso
+989da067.png	Pacific Ocean
+495296b.png	Paris
+8e1025b6.png	Parrot
+8a76af97.png	Paul Dirac
+3a8aab0c.png	Penguin
+14f3abc4.png	Perfect fifth
+61fc1dcf.png	Phone a friend
+66661369.png	Phone-A-Friend
+25ff54.png	Play
+7d187794.png	Play again
+8ed2f7ba.png	Pomelo
+29fb78c2.png	Preparing…
+bd31bb12.png	Prize money
+d76e219f.png	Quang Ninh
+be5ca006.png	Question
+bfb4179e.png	Question 1 / 15
+3a744e44.png	Question 1 of 15
+514f96fc.png	Question 10 / 15
+dc48baa6.png	Question 10 of 15
+53046f9b.png	Question 11 / 15
+112ef5e7.png	Question 11 of 15
+54b9483a.png	Question 12 / 15
+46153128.png	Question 12 of 15
+566e20d9.png	Question 13 / 15
+7afb6c69.png	Question 13 of 15
+5822f978.png	Question 14 / 15
+afe1a7aa.png	Question 14 of 15
+59d7d217.png	Question 15 / 15
+e4c7e2eb.png	Question 15 of 15
+c168f03d.png	Question 2 / 15
+6f5a8985.png	Question 2 of 15
+c31dc8dc.png	Question 3 / 15
+a440c4c6.png	Question 3 of 15
+c4d2a17b.png	Question 4 / 15
+d9270007.png	Question 4 of 15
+c6877a1a.png	Question 5 / 15
+e0d3b48.png	Question 5 of 15
+c83c52b9.png	Question 6 / 15
+42f37689.png	Question 6 of 15
+c9f12b58.png	Question 7 / 15
+77d9b1ca.png	Question 7 of 15
+cba603f7.png	Question 8 / 15
+acbfed0b.png	Question 8 of 15
+cd5adc96.png	Question 9 / 15
+e1a6284c.png	Question 9 of 15
+eeb56a16.png	Question bank
+3b3e0e25.png	Raymond Chandler
+14071.png	Red
+a3a97000.png	Red Sea
+91b3d3ed.png	Reveal
+26d972.png	Rhea
+4b465ca.png	Rhine
+1d5c3b9b.png	Ribosomes
+26f4b5.png	Rome
+4b7abb1.png	Roots
+240523a3.png	Rudyard Kipling
+2733ad.png	Safe
+e0cd7dd3.png	Safe haven
+1f4363fc.png	Salvador Dali
+78ca8e91.png	Samarium
+e3ac4323.png	Santa Maria
+81790a1d.png	Sardinia
+cecdb1fa.png	Scandium
+4c11002.png	Seeds
+4c1202e.png	Seine
+d9202a7d.png	Selenga
+4ae52f7e.png	Selenium
+fe7514b1.png	September
+9366d0ba.png	Serbia
+4c14fed.png	Seven
+5fe58e21.png	Show answer
+939877e9.png	Sicily
+144c2.png	Six
+27599d.png	Skin
+2915e0ab.png	Skip intro
+4c601a9.png	Spain
+158fc110.png	Start game
+7ac5f204.png	Start question
+8dd72343.png	Starting Gemma…
+c31090be.png	Stockholm
+1cfffd64.png	Strait of Gibraltar
+72e47794.png	Strait of Malacca
+766d0f7d.png	Strontium
+9973c324.png	Sully Prudhomme
+2785b1.png	Swan
+6641558d.png	Table tennis
+147fd.png	Ten
+951a04fb.png	Tennis
+a6a96341.png	Thanh Hoa
+e6bf5749.png	The element with atomic number 72 takes its name from the Latin name of which city?
+ff09eee4.png	The file does not match this version of Gemma.
+727aff63.png	Theodor Mommsen
+4d0b57e.png	Three
+e0af54bc.png	Three Wise Men
+4d130ec.png	Titan
+4d1335d.png	Titus
+1adab5f4.png	To Hoai
+27e74b.png	Tran
+e5378523.png	Treaty of Paris
+286e41fd.png	Treaty of Rome
+f8790eee.png	Treaty of Versailles
+cc6118b7.png	Treaty of Vienna
+2411f57d.png	Tritone
+95fd42ce.png	Turkey
+bc2976c.png	Turn off
+29ab7042.png	Turn on
+14a2c.png	Two
+b094a92c.png	Two safe havens
+15a93bdc.png	Two wrong answers have been removed.
+6e2ce33f.png	Urbain Le Verrier
+e9d2bae3.png	Use each lifeline once. Advice can be wrong.
+bfbeb8bd.png	Use offline hint
+9883a2ac.png	Venice
+4eb7a5d.png	Venus
+52ec26f8.png	Vespasian
+98b7fd6f.png	Vienna
+98bc8115.png	Violin
+4effccd.png	Volga
+31a8a80c.png	Volleyball
+c93c16c5.png	Walk away
+ad9b3fa8.png	Walk away to keep your current winnings.
+5e46c21a.png	Walk away?
+ec793c1c.png	Watermelon
+45bf7d2b.png	What colour is the star on the flag of Vietnam?
+27ecec91.png	What is the change from liquid water to solid ice called?
+7868a10a.png	What is the probability of rolling a prime number on a fair die numbered 1 to 6?
+f86554ff.png	What number does the Roman numeral X represent?
+a86982d2.png	Which Roman emperor commissioned the original construction of the Colosseum?
+9ff369b9.png	Which animal is famous for its black and white stripes?
+6b0e93f2.png	Which artist painted Guernica?
+688fb24d.png	Which author created the fictional detective Hercule Poirot?
+a1fad2c4.png	Which bird is known for its ability to mimic human speech?
+97d54061.png	Which city hosted the first modern Olympic Games in 1896?
+18b4b800.png	Which city is home to the Prado Museum?
+34340825.png	Which city is the capital of Vietnam?
+9c6fbd31.png	Which composer wrote the Moonlight Sonata?
+82d1bd25.png	Which country gave the Statue of Liberty to the United States?
+e8360b58.png	Which country has coastlines on both the Caspian Sea and the Persian Gulf?
+71448f68.png	Which dynasty issued the Vietnamese legal code known as the Hong Duc Code?
+618298fc.png	Which element gives blood its red colour as part of haemoglobin?
+8d1aa7f9.png	Which element was named after the Scottish village of Strontian?
+e4595cde.png	Which fictional town is the main setting of One Hundred Years of Solitude?
+e7bf448f.png	Which fruit is central to the Vietnamese legend of Mai An Tiem?
+676d8075.png	Which gas accounts for the greatest volume of dry air near Earth's surface?
+e00f4f01.png	Which instrument is played by blowing air across a hole?
+5d3fc22.png	Which instrument measures atmospheric pressure?
+22032513.png	Which instrument plays the extensive solo cadenza in the first movement of Bach's fifth Brandenburg Concerto?
+66730eae.png	Which is the largest ocean on Earth?
+f334d691.png	Which island has the largest area in the Mediterranean Sea?
+3568260f.png	Which mathematician proved the prime number theorem independently of Jacques Hadamard in 1896?
+2e65818.png	Which month has exactly 28 days in a non-leap year?
+cf12b2ac.png	Which moon of Saturn has lakes of liquid methane and ethane on its surface?
+9465be5a.png	Which organ forms the largest external barrier of the human body?
+1e111f74.png	Which physicist introduced the exclusion principle in 1925?
+88790017.png	Which planet is home to the human race?
+24db7afe.png	Which planet rotates on its axis more slowly than it travels around the Sun?
+2a5eb1f.png	Which river flows through Vienna, Bratislava, Budapest and Belgrade?
+41bad4a.png	Which river is the only natural outflow of Lake Baikal?
+178651e7.png	Which sea separates northeast Africa from the Arabian Peninsula?
+472bfcf6.png	Which sport uses a shuttlecock?
+6165dd7c.png	Which strait separates Spain from Morocco?
+461e84a7.png	Which traffic light colour means stop?
+910529ed.png	Which treaty formally ended the state of war between Germany and the Allied Powers after World War I?
+4fadc09.png	White
+9778f829.png	Who compiled the world atlas Theatrum Orbis Terrarum, first published in 1570?
+1e87f70d.png	Who discovered Neptune's moon Triton in 1846?
+70f0d5cf.png	Who first proved that pi is transcendental, in 1882?
+424babf1.png	Who received the first Nobel Prize in Literature in 1901?
+f4e6f005.png	Who wrote The Adventures of a Cricket?
+2b1567d3.png	William Lassell
+c1e92003.png	Winnings
+c9d1547a.png	Wise men
+5d4e4ea6.png	Wolfgang Pauli
+9da15094.png	Yellow
+16a3a110.png	Yenisei
+ebe84718.png	Yoknapatawpha
+d173da14.png	You did it!
+72e78bbd.png	You walked away on question 1
+ea09ec13.png	You walked away on question 10
+ea09ec14.png	You walked away on question 11
+ea09ec15.png	You walked away on question 12
+ea09ec16.png	You walked away on question 13
+ea09ec17.png	You walked away on question 14
+ea09ec18.png	You walked away on question 15
+72e78bbe.png	You walked away on question 2
+72e78bbf.png	You walked away on question 3
+72e78bc0.png	You walked away on question 4
+72e78bc1.png	You walked away on question 5
+72e78bc2.png	You walked away on question 6
+72e78bc3.png	You walked away on question 7
+72e78bc4.png	You walked away on question 8
+72e78bc5.png	You walked away on question 9
+27f59cf5.png	You won
+7c9f2205.png	Your prize
+523aae6.png	Zebra
+2a8144.png	Zinc

@@ -1,0 +1,71 @@
+Start game
+Skip intro
+How to play
+Play
+Back
+Main menu
+You won
+You did it!
+Prize money
+Gemma 4
+Gemma 4 E2B
+Gemma is ready
+Question bank
+Download
+Import file
+Close
+Cancel download
+Turn off
+Turn on
+Walk away
+Walk away?
+Final answer?
+Change answer
+Lock in
+Keep playing
+Continue
+Show answer
+Reveal
+Correct!
+Incorrect
+Safe haven
+Guaranteed
+Your prize
+Next question
+Phone-A-Friend
+Ask The Audience
+Three Wise Men
+50:50
+50:50 lifeline
+Phone a friend
+Audience
+Wise men
+Question
+Play again
+Two wrong answers have been removed.
+Gemma is thinking…
+Use offline hint
+Built-in simulation
+Gemma simulation
+On-device AI
+15 questions
+4 lifelines
+AI questions
+Final answer locked
+Start question
+No time limit
+Winnings
+Safe
+Two safe havens
+Fifty-fifty
+Choose an answer, then lock it in.
+Walk away to keep your current winnings.
+Use each lifeline once. Advice can be wrong.
+Gemma 4 · On
+Model installed
+Model not installed
+Gemma is off
+Starting Gemma…
+Preparing…
+Download cancelled
+The file does not match this version of Gemma.
