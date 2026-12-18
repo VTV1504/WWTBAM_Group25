@@ -1,20 +1,23 @@
 import vn.group25.dinhtrithuc.*
 import java.io.File
 
-fun main(args: Array<String>) {
+suspend fun main(args: Array<String>) {
     val online = args.firstOrNull().toBoolean()
-    val deck = newDeck(File("app/src/main/assets/questions.txt").readLines(), kotlin.random.Random(25))
+    val bank = QuestionBank(File("app/src/main/assets/questions.txt").readLines())
+    val deck = if (online) WebTopics.deck(kotlin.random.Random(25)) else bank.draw(kotlin.random.Random(25))
     QuizAI(File("models/gemma-4-E2B-it.litertlm").absolutePath, File(".tools").absolutePath).use { ai ->
         ai.start()
-        val accepted = deck.mapIndexedNotNull { i, q ->
-            if (online && i !in listOf(1,5,7,10,12,14)) return@mapIndexedNotNull null
-            val article = if (online) Research.search(q, ai.reply(Research.queryPrompt(q))) else null
-            if (online && article == null) return@mapIndexedNotNull null
-            val raw = ai.reply(article?.prompt(q,i+1) ?: Prompts.compose(q, i+1))
-            val result = Prompts.parseQuestion(q, raw, if (online) 0 else i+1)?.takeIf {
-                Prompts.verified(it, ai.reply(Prompts.verify(it)))
+        val web = if (online) WebDeck(deck, bank) else null
+        val accepted = if (web != null) {
+            val start = System.nanoTime()
+            val problem = web.prepare({ title -> runCatching { Research.lookup(title) }.getOrNull().also { println("Topic $title found=${it != null}") } }, { ai.reply(it).also { line -> println("Draft $line") } }) {
+                println("Verified $it/15 after ${(System.nanoTime()-start)/1000000} ms")
             }
-            println("Q${i+1} ${result != null} | ${article?.title ?: q.text} -> $raw")
+            checkNotNull(web.complete()) { problem.orEmpty() }.onEach { println(it.text+" -> "+it.options[it.correct]) }
+        } else deck.mapIndexedNotNull { i, q ->
+            val raw = ai.reply(Prompts.compose(q, i+1))
+            val result = Prompts.parseQuestion(q,raw,i+1)?.takeIf { Prompts.verified(it, ai.reply(Prompts.verify(it))) }
+            println("Q${i+1} ${result != null} | ${q.text} -> $raw")
             result
         }
         val game = Game(accepted.ifEmpty { deck }, Phase.ASK)
@@ -23,7 +26,8 @@ fun main(args: Array<String>) {
             val remarks = mutableListOf<String>()
             repeat(3) {
                 val start = System.nanoTime()
-                remarks += ai.reply(state.dialoguePrompt(it,remarks))
+                val raw = ai.reply(state.dialoguePrompt(it,remarks,web?.article(0)),52)
+                remarks += if (online) state.webRemark(raw,it) ?: state.hintLine(it) else raw
                 println("$h ${(System.nanoTime()-start)/1000000} ms | ${remarks.last()}")
                 check(remarks.last().isNotBlank())
             }

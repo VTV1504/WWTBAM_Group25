@@ -1,13 +1,18 @@
 package vn.group25.dinhtrithuc
 
 import androidx.compose.foundation.*
+import androidx.compose.animation.core.*
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+import androidx.compose.material3.Text
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.style.TextAlign
@@ -15,48 +20,65 @@ import androidx.compose.ui.text.style.TextAlign
 @Composable
 internal fun Board(studio: Studio, award: AwardMotion?) {
     val g = studio.game
+    val margin = 14.u
+    val leftInset = stageInsets().left
     val winner = award?.jackpot == true
     val showPrize = award?.showingPrize == true
+    val safe = Modifier.fillMaxSize().padding(end=panelInset)
     Box(Modifier.fillMaxSize()) {
-        StudioStage(award)
+        Box(safe) { StudioStage(award) }
         if (g.finish != Finish.JACKPOT) {
-            Row(Modifier.fillMaxSize().clipToBounds()) {
-                Column(Modifier.weight(1f).fillMaxHeight().clipToBounds().padding(vertical=7.u),
+            Row(Modifier.fillMaxSize()) {
+                Column(Modifier.weight(1f).fillMaxHeight().drawWithContent {
+                    // Let the left rail cross a display cutout, but clip the sliding prize at the ladder.
+                    clipRect(left = -leftInset.toFloat()) { this@drawWithContent.drawContent() }
+                }.padding(vertical=7.u),
                     horizontalAlignment = Alignment.CenterHorizontally) {
                     if (g.phase == Phase.MOVE) {
                         Spacer(Modifier.weight(1f))
                         StakesPreview(studio)
                     } else {
-                        Box(Modifier.fillMaxWidth().weight(1f)) {
-                            if (!showPrize) Controls(studio, Modifier.align(Alignment.Center)
-                                .graphicsLayer { alpha = 1f - (award?.exit ?: 0f) })
-                        }
-                        Box(Modifier.fillMaxWidth().height(31.u).padding(horizontal=28.u),
+                        Spacer(Modifier.weight(1f))
+                        val locked = g.phase in listOf(Phase.LOCKED,Phase.REVEAL,Phase.WALK_REVEAL)
+                        val slide = animateFloatAsState(if (locked) 1f else 0f,tween(340),label="prize exit")
+                        Box(Modifier.fillMaxWidth().height(31.u).padding(horizontal=margin),
                             contentAlignment = Alignment.Center) {
                             if (!winner || !showPrize) {
-                                Label("Question ${g.number} / 15",13,White,true,
-                                    modifier=Modifier.align(Alignment.CenterStart),align=TextAlign.Start)
-                                if (award == null) Label(prizes[g.number],21,Gold,true)
+                                Strap(Modifier.align(Alignment.CenterStart).size(157.u,29.u)
+                                    .drawBehind { strapRail(-margin.toPx()-leftInset,center.x) }) {
+                                    Label("Question ${g.number} / 15",13,White,true)
+                                }
+                                Strap(Modifier.align(Alignment.CenterEnd).size(157.u,29.u)
+                                    .graphicsLayer { translationX = size.width * 1.2f * slide.value }
+                                    .drawBehind { strapRail(center.x,size.width+margin.toPx()) }) {
+                                    Label(prizes[g.number],16,Gold,true)
+                                }
                             }
                         }
                         Box(Modifier.fillMaxWidth().height(185.u),contentAlignment=Alignment.Center) {
                             if (!showPrize) QuestionRows(studio, award)
-                            else if (!winner) PrizeStrap(g, Modifier.awardZoom(award))
+                            else if (!winner && !award.ready) PrizeStrap(g, Modifier.awardZoom(award))
                         }
                         Spacer(Modifier.height(4.u))
-                        if (!winner) Footer(g,studio,award?.ready != false)
+                        if (!winner) Footer(g,studio)
                         else Spacer(Modifier.height(45.u))
                     }
                 }
                 if (award?.treeGone != true) {
                     Box(Modifier.graphicsLayer { translationX = size.width * (award?.tree ?: 0f) }) {
-                        Ladder(g.number)
+                        Ladder(g.number,studio)
                     }
-                } else Spacer(Modifier.width(183.u))
+                } else Spacer(Modifier.width(treeWidth + panelInset))
             }
         }
-        if (winner && showPrize) Victory(studio, award)
+        if (winner && showPrize) Box(safe) { Victory(studio, award) }
     }
+    Box(safe) { BoardDialogs(studio) }
+}
+
+@Composable
+private fun BoardDialogs(studio: Studio) {
+    val g = studio.game
     when (g.phase) {
         Phase.CONFIRM -> Modal("Final answer?", studio::cancel) {
             Label("${'A'+g.selected!!}  ·  ${g.question.options[g.selected]}",19, White,true)
@@ -72,28 +94,14 @@ internal fun Board(studio: Studio, award: AwardMotion?) {
 }
 
 @Composable
-private fun Controls(studio: Studio, modifier: Modifier) {
-    Row(modifier.fillMaxWidth(),horizontalArrangement = Arrangement.SpaceBetween) {
-        Row(Modifier.width(160.u), horizontalArrangement=Arrangement.SpaceBetween) {
-            Lifeline(Help.HALF,studio)
-            Lifeline(Help.FRIEND,studio)
-        }
-        Row(Modifier.width(160.u), horizontalArrangement=Arrangement.SpaceBetween) {
-            Lifeline(Help.POLL,studio)
-            Lifeline(Help.WISE,studio)
-        }
-    }
-}
-
-@Composable
 private fun QuestionRows(studio: Studio, award: AwardMotion?) {
     val g = studio.game
     val entrance = rememberEntrance(g)
     Column(Modifier.fillMaxSize().retreat(award)) {
-        Strap(Modifier.fillMaxWidth().height(77.u).approach(entrance, 0)) {
+        Strap(Modifier.fillMaxWidth().height(77.u).approach(entrance, 0),part=StrapPart.QUESTION) {
             key(g.number) {
                 Label(g.question.text, if (g.question.text.length > 110) 15 else 18,
-                    White, modifier = Modifier.padding(horizontal=46.u,vertical=6.u)
+                    White, modifier = Modifier.padding(horizontal=54.u,vertical=6.u)
                         .verticalScroll(rememberScrollState()))
             }
         }
@@ -103,7 +111,7 @@ private fun QuestionRows(studio: Studio, award: AwardMotion?) {
                 derivedStateOf { rowProgress(entrance.value, row + 1) >= 1f }
             }
             Row(Modifier.fillMaxWidth().approach(entrance, row + 1)) {
-                for (i in 2*row..2*row+1) Answer(g,i,Modifier.weight(1f),enabled) { studio.choose(i) }
+                for (i in 2*row..2*row+1) Answer(g,i,award,Modifier.weight(1f),enabled) { studio.choose(i) }
             }
         }
     }
@@ -111,16 +119,20 @@ private fun QuestionRows(studio: Studio, award: AwardMotion?) {
 
 private fun Modifier.awardZoom(award: AwardMotion) = graphicsLayer {
     val p = award.prize
-    alpha = p
-    scaleX = 1f + .72f * (1f-p)
+    alpha = (p*3f).coerceAtMost(1f) * (1f-award.fade)
+    scaleX = if (award.jackpot) 1f + .72f * (1f-p) else (.12f + .88f*p) * (1f-.95f*award.fade)
     scaleY = scaleX
 }
 
 @Composable
 private fun PrizeStrap(g: Game, modifier: Modifier) {
     val jackpot = g.number == 15
-    Strap(modifier.fillMaxWidth().height(77.u), if (jackpot) StrapTone.GOLD else StrapTone.NAVY) {
-        if (jackpot) Label("MILLIONAIRE",33,Color.Black,true,spacing=1.4f)
+    Strap(modifier.fillMaxWidth().height(77.u), if (jackpot) StrapTone.GOLD else StrapTone.NAVY,part=StrapPart.QUESTION) {
+        if (jackpot) {
+            val scale = LocalScale.current / LocalDensity.current.fontScale
+            Text("MILLIONAIRE",fontFamily=moneyFace,fontWeight=FontWeight.Bold,color=Color.Black,
+                fontSize=(36*scale).sp,letterSpacing=(1.4f*scale).sp,maxLines=1)
+        }
         else Label(prizes[g.number],39,Gold,true)
     }
 }
@@ -128,7 +140,7 @@ private fun PrizeStrap(g: Game, modifier: Modifier) {
 @Composable
 private fun BoxScope.Victory(studio: Studio, award: AwardMotion) {
     val finished = studio.game.finish == Finish.JACKPOT
-    val ladder = 183.u
+    val ladder = treeWidth
     val nearY = 36.u
     val farY = 66.u
     val camera = stageInsets()
@@ -141,19 +153,26 @@ private fun BoxScope.Victory(studio: Studio, award: AwardMotion) {
                 translationY = nearY.toPx() + farY.toPx()*award.wide
                 scaleX = 1f - .17f*award.wide
                 scaleY = scaleX
+            }.drawBehind {
+                // Grow the rail with the camera while the money tree leaves the frame.
+                val wide = award.wide
+                if (wide > 0f) {
+                    val fullWidth = size.width + ladder.toPx() + camera.left + camera.right
+                    val half = (size.width + wide*(fullWidth-size.width)) / (2f*(1f-.17f*wide))
+                    strapRail(center.x-half-1f,center.x+half+1f)
+                }
             }) {
             PrizeStrap(studio.game, Modifier.awardZoom(award))
         }
     } else {
-        Label(prizes[15], 43, Gold, true,
-            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom=64.u)
-                .graphicsLayer { translationX = camera.shift })
+        TotalWinnings(studio.game, Modifier.align(Alignment.BottomCenter).padding(bottom=58.u)
+            .graphicsLayer { translationX = camera.shift })
     }
-    if (award.ready) {
+    if (finished) {
         Row(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal=16.u,vertical=7.u),
             verticalAlignment=Alignment.CenterVertically, horizontalArrangement=Arrangement.SpaceBetween) {
             SoundButton(studio)
-            Action(if (finished) "Main menu" else "Continue",primary=true,onClick=studio::next)
+            Action("Main menu",primary=true,onClick=studio::next)
         }
     }
 }
@@ -162,7 +181,7 @@ private fun BoxScope.Victory(studio: Studio, award: AwardMotion) {
 private fun StakesPreview(studio: Studio) {
     val n = studio.game.number
     val change = stakes(n)
-    Column(Modifier.fillMaxWidth().height(265.u), horizontalAlignment = Alignment.CenterHorizontally,
+    Column(Modifier.fillMaxWidth().height(265.u).enterPanel(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement=Arrangement.SpaceEvenly) {
         Label("Question $n of 15", 16, White, true)
         Strap(Modifier.fillMaxWidth().height(68.u)) { Label(prizes[n], 37, Gold, true) }
@@ -191,32 +210,38 @@ private fun Decisions(back: String, go: String, studio: Studio) {
 }
 
 @Composable
-private fun Answer(g: Game, i: Int, modifier: Modifier, enabled: Boolean, onClick: () -> Unit) {
+private fun Answer(g: Game, i: Int, award: AwardMotion?, modifier: Modifier, enabled: Boolean, onClick: () -> Unit) {
     val gone = i in g.removed
-    val revealed = g.phase == Phase.REVEAL
+    val revealed = g.phase == Phase.REVEAL || g.phase == Phase.WALK_REVEAL
     val chosen = i == g.selected
     val good = revealed && i == g.question.correct
+    val blink = if (good && !g.correct) {
+        val phase = rememberInfiniteTransition(label = "correct answer")
+        phase.animateFloat(0f,1f,infiniteRepeatable(tween(620,easing=LinearEasing)),label="green pulse")
+    } else null
     val tone = when {
+        blink != null && blink.value > .60f -> StrapTone.NAVY
+        good && award?.yellow == true -> StrapTone.GOLD
         good -> StrapTone.RIGHT
         chosen && revealed -> StrapTone.WRONG
         chosen -> StrapTone.LOCKED
         else -> StrapTone.NAVY
     }
-    val dark = tone == StrapTone.RIGHT || tone == StrapTone.LOCKED
+    val dark = tone == StrapTone.RIGHT || tone == StrapTone.GOLD || tone == StrapTone.LOCKED
     val text = g.question.options[i]
-    Strap(modifier.height(51.u),tone,if (enabled && !gone && g.phase == Phase.ASK) onClick else null) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = 30.u),verticalAlignment = Alignment.CenterVertically) {
+    Strap(modifier.height(51.u),tone,if (enabled && !gone && g.phase == Phase.ASK) onClick else null,
+        part=if (i%2==0) StrapPart.LEFT else StrapPart.RIGHT) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 26.u).padding(start=if(i%2==0) 19.u else 0.u,end=if(i%2==0) 0.u else 19.u),verticalAlignment = Alignment.CenterVertically) {
             Label("${'A'+i}:",17,if (gone) Rim.copy(.55f) else if (dark) Ink else Gold,true)
             Spacer(Modifier.width(7.u))
             if (!gone) Label(text, if (text.length>20) 14 else 15,if (dark) Ink else White,
                 modifier=Modifier.weight(1f),align=TextAlign.Start)
-            if (good || chosen && revealed) Label(if (good) "✓" else "×",16,if (good) Ink else White,true)
         }
     }
 }
 
 @Composable
-private fun Footer(g: Game, studio: Studio, canAdvance: Boolean) {
+private fun Footer(g: Game, studio: Studio) {
     Row(Modifier.fillMaxWidth().height(45.u).padding(horizontal=16.u),Arrangement.SpaceBetween,
         Alignment.CenterVertically) {
         SoundButton(studio)
@@ -225,19 +250,19 @@ private fun Footer(g: Game, studio: Studio, canAdvance: Boolean) {
                 Label("Final answer locked",15,Gold,true)
                 Action("Show answer", onClick = studio::next)
             }
-            Phase.REVEAL -> {
+            Phase.REVEAL, Phase.WALK_REVEAL -> {
                 if (g.correct) {
-                    Row(verticalAlignment = Alignment.CenterVertically,horizontalArrangement = Arrangement.spacedBy(12.u)) {
-                        Label(if (g.number == 5 || g.number == 10) "Safe haven" else "Correct!",15,Green,true)
-
-                    }
+                    val milestone = when (g.number) { 5 -> "1st"; 10 -> "2nd"; else -> null }
+                    if (milestone != null) Label("Congratulations! You've just reach the $milestone Safety Net!",
+                        13,Green,true,modifier=Modifier.weight(1f))
+                    else Label("Correct!",15,Green,true)
                 } else Label("The answer was ${'A'+g.question.correct}",16,White,true)
-                if (canAdvance) Action("Continue",primary=true,onClick=studio::next)
-                else Spacer(Modifier.width(80.u))
+                if (g.correct) Spacer(Modifier.width(45.u))
+                else Action("Continue",primary=true,onClick=studio::next)
             }
             else -> {
                 Row(verticalAlignment = Alignment.CenterVertically,horizontalArrangement = Arrangement.spacedBy(9.u)) {
-                    Label("Safe haven",13,Ice)
+                    Label("Safety Net",13,Ice)
                     Label(prizes[guarantee(g.number-1)],17,White,true)
                 }
                 Action("Walk away  ·  ${prizes[g.number-1]}",onClick=studio::walk)
@@ -251,9 +276,11 @@ private fun AdvicePanel(studio: Studio) {
     val g = studio.game
     val h = g.help!!
     val advice = g.advice
-    Modal(h.label, studio::cancel) {
+    val polling = h == Help.POLL && (studio.elapsed >= h.delayMs || advice != null)
+    Modal(if (polling) "Poll The Audience" else h.label, studio::cancel,
+        width = when { polling -> 316; h == Help.FRIEND || h == Help.WISE -> 592; else -> 475 }) {
         if (h == Help.HALF) {
-            Label("Two wrong answers have been removed.",18)
+            Label("The kept answers are",18)
             Label(g.available.joinToString("     /     ") { ('A'+it).toString() },28,Ice,true)
         } else if (advice == null) {
             val time = studio.elapsed - h.delayMs
@@ -261,20 +288,11 @@ private fun AdvicePanel(studio: Studio) {
             else if (h == Help.POLL) {
                 CircularProgressIndicator(Modifier.size(26.u),color=Ice)
                 Label("Polling the audience…")
-            } else ConversationBox(studio, time)
+            } else ConversationBox(studio, time.coerceAtMost(30000))
         } else {
-            Label(if (advice.ai) "Gemma simulation" else "Built-in simulation",14,Ice)
             if (h != Help.POLL) ConversationBox(studio,30000)
             when (h) {
-                Help.POLL -> advice.votes.forEachIndexed { i, percent ->
-                    Row(Modifier.fillMaxWidth(),verticalAlignment = Alignment.CenterVertically) {
-                        Label(('A'+i).toString(),16,Gold,true, modifier = Modifier.width(38.u))
-                        Box(Modifier.weight(1f).height(12.u).clip(CircleShape).background(Ink)) {
-                            Box(Modifier.fillMaxHeight().fillMaxWidth(percent/100f).background(Ice))
-                        }
-                        Label("$percent%",16,White,true,modifier = Modifier.width(62.u))
-                    }
-                }
+                Help.POLL -> AudienceReport(advice.votes)
                 Help.WISE, Help.FRIEND -> Label("Final answer: ${'A'+g.question.correct} · ${g.question.options[g.question.correct]}",18,Gold,true)
             }
         }
@@ -285,7 +303,8 @@ private fun AdvicePanel(studio: Studio) {
 @Composable
 private fun ConversationBox(studio: Studio,time:Int) {
     Row(verticalAlignment=Alignment.CenterVertically) {
-        Label(((30999-time)/1000).coerceAtLeast(0).toString(),27,Gold,true,modifier=Modifier.width(60.u))
+        CallClock(time)
+        Spacer(Modifier.width(12.u))
         Column(Modifier.weight(1f).background(Ink).padding(10.u),verticalArrangement=Arrangement.spacedBy(6.u)) {
             repeat((1+time/10000).coerceAtMost(3)) { i ->
                 val speaker = if (studio.game.help == Help.WISE) "Expert ${i+1}" else "Friend"

@@ -6,6 +6,87 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class GameTest {
+    @Test fun webPreparationRetainsVerifiedSlotsAndRequiresAllFifteen() = kotlinx.coroutines.runBlocking {
+        val topics = WebTopics.deck(Random(25))
+        assertEquals(15, topics.size)
+        val deck = WebDeck(topics, QuestionBank(lines))
+        val progress = mutableListOf<Int>()
+        var current = 0
+        var choice = ""
+        var outage = true
+        suspend fun prepare() = deck.prepare({ title ->
+            current = deck.count
+            choice = title
+            if (outage && current > 1) null else Article(title,"The distinctive detail is number $current.")
+        }, { prompt ->
+            if (prompt.startsWith("Solve")) prompt.lines().single { it.endsWith(". $choice") }.take(1) else {
+                assertTrue(prompt.contains(Prompts.difficulty(current+1)))
+                val example = prompt.substringAfter("Style and difficulty only: ").substringBefore(" Answer:")
+                val source = lines.single { it.split('|')[1] == example }
+                assertEquals(current/5, (source.substringBefore('|').toInt()-1)/5)
+                "Which choice has distinctive detail number $current?"
+            }
+        }) { progress.add(it) }
+        assertNotNull(prepare())
+        assertEquals(2,deck.count)
+        assertNull(deck.complete())
+        outage = false
+        assertNull(prepare())
+        assertEquals((1..15).toList(),progress)
+        deck.complete()!!.forEachIndexed { i,q ->
+            assertEquals(q.options[q.correct],deck.article(i)?.title)
+            assertTrue(q.text.endsWith(" $i?"))
+        }
+    }
+
+    @Test fun webDialogueUsesFactsAndRespondsToPreviousSpeaker() {
+        val article = Article("Mars","A planet with iron oxide on its surface.")
+        val q = Question("Which planet has a reddish surface?", listOf("Mars","Venus","Saturn","Jupiter"),0)
+        for (help in listOf(Help.FRIEND,Help.WISE)) {
+            val call = Game(listOf(q),Phase.ASK).use(help)
+            val prompt = call.dialoguePrompt(1,listOf("Think of rust."),article)
+            assertTrue(prompt.contains(article.excerpt))
+            assertTrue(prompt.contains("Think of rust."))
+            assertTrue(prompt.contains("Correct: Mars"))
+            assertEquals("It is the fourth planet.",call.webRemark("Mars is the fourth planet.",0))
+            assertNull(call.webRemark("Venus is the fourth planet.",0))
+        }
+        assertNull(article.candidate(q,"Which planet has iron oxide like Mars?"))
+        assertNull(article.candidate(q,"Which planet has 42 rings?"))
+        assertNull(article.candidate(q,"What year was iron oxide found on the planet?"))
+    }
+
+    @Test fun jackpotKeepsGoldLightingAndBannerThroughWideShot() {
+        val clock = androidx.compose.runtime.mutableStateOf(0f)
+        val award = AwardMotion(clock,true)
+        for (t in listOf(0f,210f,875f,3180f,4820f)) {
+            clock.value = t
+            assertFalse(award.green)
+            assertTrue((0..7).all { award.chase(it) == 0f })
+            assertEquals(0f,award.fade,0f)
+        }
+        assertTrue(award.ready && award.showingPrize && award.treeGone)
+    }
+
+    @Test fun awardClockRestoresLightsAndDismissesThePrize() {
+        val time = androidx.compose.runtime.mutableStateOf(0f)
+        val award = AwardMotion(time,false)
+        time.value = 350f
+        assertTrue(award.green && award.chase(7) > award.chase(0))
+        time.value = 1015f
+        assertTrue(award.chase(0) > award.chase(7))
+        time.value = 1600f
+        assertTrue(award.green && award.showingPrize && !award.ready)
+        time.value = 2430f
+        assertEquals(1f,award.prize,0.001f)
+        time.value = 4429f
+        assertTrue(award.green && award.fade == 0f)
+        time.value = 4430f
+        assertFalse(award.green)
+        time.value = 4920f
+        assertTrue(award.ready && award.fade == 1f)
+    }
+
     @Test fun changesAreRelativeToWalkingAway() {
         val gains = listOf(500, 1000, 1000, 2000, 5000, 15000, 25000, 50000, 150000, 750000)
         val losses = listOf(0, 500, 1500, 2500, 4500, 0, 15000, 40000, 90000, 240000)
@@ -139,18 +220,33 @@ class GameTest {
     }
 
     @Test fun bankAndDeck() {
-        assertEquals(60, lines.size)
-        assertEquals(60, lines.map { it.split('|')[1] }.distinct().size)
+        assertEquals(600, lines.size)
+        val rows = lines.map { it.split('|') }.associateBy { it[1] }
+        assertEquals(600, rows.size)
+        assertEquals(mapOf(0 to 200,1 to 200,2 to 200), rows.values.groupingBy { (it[0].toInt()-1)/5 }.eachCount())
         lines.forEach {
             val columns = it.split('|')
             assertEquals(6, columns.size)
             Question(columns[1], columns.drop(2), 0)
         }
-        val deck = newDeck(lines)
-        assertEquals(15, deck.size)
-        deck.forEachIndexed { index, q ->
-            assertTrue(lines.any { it.startsWith("${index+1}|${q.text}|${q.options[q.correct]}|") })
+        val bank = QuestionBank(lines)
+        val random = Random(1504)
+        val seen = mutableSetOf<String>()
+        val positions = List(15) { mutableSetOf<Int>() }
+        repeat(600) {
+            val deck = bank.draw(random)
+            assertEquals(15, deck.map { it.text }.distinct().size)
+            deck.forEachIndexed { index, q ->
+                seen.add(q.text)
+                val row = rows.getValue(q.text)
+                positions[index].add(row[0].toInt())
+                assertEquals(index/5, (row[0].toInt()-1)/5)
+                assertEquals(row[2],q.options[q.correct])
+                assertEquals(row.drop(2).toSet(),q.options.toSet())
+            }
         }
+        assertEquals(600, seen.size)
+        assertTrue(positions.all { it.size == 5 })
     }
 
     @Test fun payoutsAndTransitions() {
@@ -158,7 +254,11 @@ class GameTest {
         for (n in 1..15) {
             assertEquals(n, game.number)
             assertEquals(Phase.ASK, game.phase)
-            assertEquals(n-1, game.walk().next().paid)
+            val stopped = game.walk().next()
+            assertEquals(Phase.WALK_REVEAL,stopped.phase)
+            assertEquals(Finish.WALKED,stopped.next().finish)
+            assertEquals(n-1, stopped.next().paid)
+            assertEquals(Phase.ASK,Phase.MOVE.scene)
             assertEquals(game, game.walk().cancel())
             val wrong = (game.question.correct+1)%4
             assertEquals(game, game.select(wrong).cancel())
@@ -222,8 +322,8 @@ class GameTest {
         assertFalse(Prompts.verified(seed,"D"))
         assertTrue(Prompts.verified(seed,"A"))
         val clue = "How many years make up a century?|100|10|1000|50"
-        val generated = Prompts.parseQuestion(seed,clue,3)!!
-        assertEquals("100",generated.options[generated.correct])
+        assertNull(Prompts.parseQuestion(seed,clue,3))
+        assertEquals(seed.options, Prompts.parseQuestion(seed,"How many days make up a week?",3)!!.options)
         assertNull(Prompts.parseQuestion(seed,clue.replace("1000","100"),3))
     }
 
@@ -240,7 +340,15 @@ class GameTest {
                 routed += Soundtrack.move(n)
                 routed += Soundtrack.lock(n)
             }
-            for (h in Help.entries) routed += Soundtrack.track(g.use(h))!!
+            routed += Soundtrack.track(g.walk().next())!!
+            for (h in Help.entries) {
+                val ping = g.ping(h)
+                assertEquals(Phase.PING,ping.phase)
+                assertEquals(g.removed,ping.removed)
+                assertEquals(Phase.HELP,ping.resolvePing().phase)
+                routed += Soundtrack.track(ping)!!
+                routed += Soundtrack.track(g.use(h))!!
+            }
         }
         listOf(Phase.HOME,Phase.RULES,Phase.LOADING,Phase.END).forEach { routed += Soundtrack.track(start.copy(phase=it))!! }
         assertEquals(files,routed)

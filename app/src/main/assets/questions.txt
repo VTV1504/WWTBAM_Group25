@@ -58,3 +58,543 @@
 15|In which Italian city was the first printed edition of Euclid's Elements published in 1482?|Venice|Florence|Rome|Milan
 15|The element with atomic number 72 takes its name from the Latin name of which city?|Copenhagen|Stockholm|Paris|Vienna
 15|Who received the first Nobel Prize in Literature in 1901?|Sully Prudhomme|Rudyard Kipling|Theodor Mommsen|Bjornstjerne Bjornson
+1|Which repeated sound often represents a car horn in cartoons?|Beep beep|Tick tock|Drip drop|Ding dong
+2|Which body part connects your head to your shoulders?|Neck|Knee|Ankle|Wrist
+3|Which dance lends its name to a pattern of round dots?|Polka|Tango|Salsa|Waltz
+4|In Pig Latin, what English greeting becomes ello-hay?|Hello|Goodbye|Thanks|Cheers
+5|Which part of a chicken provides the drumstick?|Leg|Wing|Breast|Neck
+6|In American football, which player usually receives the snap to start a passing play?|Quarterback|Linebacker|Safety|Cornerback
+7|Which Greek god corresponds to the Roman Cupid?|Eros|Ares|Zeus|Hermes
+8|In which Spielberg film do aliens land near Devils Tower in Wyoming?|Close Encounters of the Third Kind|Jaws|Jurassic Park|Hook
+9|In which US state is Tombstone, site of the 1881 OK Corral gunfight?|Arizona|Texas|Colorado|Nevada
+10|Which US federal holiday falls on the first Monday of September?|Labor Day|Memorial Day|Veterans Day|Columbus Day
+11|Which Egyptian sacred bird is often linked with the Greek phoenix?|Bennu|Garuda|Roc|Simurgh
+12|Who developed the inactivated polio vaccine licensed in the US in 1955?|Jonas Salk|Albert Sabin|Edward Jenner|Louis Pasteur
+13|Which religion traditionally recognises the line of 24 Tirthankaras?|Jainism|Sikhism|Shinto|Zoroastrianism
+14|Which architect designed both the Louvre Pyramid and the East Building of Washington's National Gallery of Art?|I. M. Pei|Frank Gehry|Eero Saarinen|Norman Foster
+15|Which presidential candidate appeared on Rowan and Martin's Laugh-In in September 1968?|Richard Nixon|Hubert Humphrey|George Wallace|Eugene McCarthy
+1|Which leafy green is a classic ingredient in spanakopita?|Spinach|Cabbage|Kale|Lettuce
+2|Which of these was a ship on Columbus's 1492 voyage?|Santa Maria|Mayflower|Beagle|Titanic
+3|Which three-letter name belongs to the computer in 2001: A Space Odyssey?|HAL|SAM|MAX|BOB
+4|Which appliance can run a spin cycle?|Washing machine|Toaster|Refrigerator|Iron
+5|What was Mir, launched by the Soviet Union in 1986?|Space station|Submarine|Car|Telescope
+6|Who played the title character in the 1959 epic Ben-Hur?|Charlton Heston|John Wayne|Paul Newman|Gregory Peck
+7|Which magazine first published its list of the 400 richest Americans in 1982?|Forbes|Time|Esquire|Life
+8|In which state is the fictional town of Mayberry in The Andy Griffith Show?|North Carolina|Alabama|Florida|Oregon
+9|Which Canadian province includes the region that gave the Labrador retriever its name?|Newfoundland and Labrador|Manitoba|Nova Scotia|Ontario
+10|Who wrote Men Are from Mars, Women Are from Venus?|John Gray|Dale Carnegie|James Clear|Stephen Covey
+11|Which US senator's 1987 presidential campaign was linked to the yacht Monkey Business?|Gary Hart|Bob Dole|Al Gore|Paul Simon
+12|Before calling at Cherbourg, Titanic began its maiden voyage in which English port?|Southampton|Plymouth|Liverpool|Dover
+13|John Hancock was the first elected governor under which state's constitution of 1780?|Massachusetts|Arizona|Ohio|Oregon
+14|What was the birth name of Pope John Paul I?|Albino Luciani|Angelo Roncalli|Giovanni Montini|Karol Wojtyla
+15|Which band won the 1989 Grammy for hard rock or metal with Crest of a Knave?|Jethro Tull|Metallica|AC/DC|Jane's Addiction
+1|Which seasoning commonly shares a table with pepper?|Salt|Mustard|Honey|Nutmeg
+2|What do you tie in a shoelace?|Knot|Stitch|Hem|Fold
+3|Who usually calls action on a film set?|Director|Critic|Usher|Projectionist
+4|Which professional represents clients in court?|Lawyer|Dentist|Carpenter|Pilot
+5|In a proverb, an Englishman's home is his what?|Castle|Harbour|Garden|Office
+6|Which drink traditionally combines fruit and red wine in Spain?|Sangria|Mojito|Gimlet|Martini
+7|Which garment is a Scottish tartan skirt?|Kilt|Poncho|Kimono|Kaftan
+8|What does a potter centre on a wheel before throwing a bowl?|Clay|Glass|Slate|Chalk
+9|Which orchestral family includes the French horn?|Brass|Woodwind|Strings|Percussion
+10|What are the great grasslands around Buenos Aires called?|Pampas|Steppes|Prairies|Veld
+11|Which poet created the character of Vladimir Lensky?|Alexander Pushkin|Lord Byron|Heinrich Heine|Dante Alighieri
+12|Which Byzantine dynasty used a double-headed eagle during its last centuries in power?|Palaiologos|Tudor|Bourbon|Ottonian
+13|Which nation did Uruguay defeat in the 1930 World Cup final?|Argentina|Brazil|France|Italy
+14|Which Defoe protagonist was born in Newgate Prison?|Moll Flanders|Robinson Crusoe|Captain Singleton|Roxana
+15|The Tipitaka in Pali is the principal canon of which school of Buddhism?|Theravada|Zen|Pure Land|Nichiren
+1|What do airline passengers normally do before boarding a plane?|Check in|Take off|Land|Taxi
+2|In cartoons, which animal typically howls at the moon?|Wolf|Hamster|Duck|Sheep
+3|Which term means a person's husband or wife?|Spouse|Sibling|Cousin|Nephew
+4|What might a hunter follow in fresh snow?|Tracks|Clouds|Waves|Shadows
+5|Which animal traditionally faces a matador?|Bull|Lion|Bear|Ram
+6|What is a scheduled break between two parts of a concert called?|Interval|Overture|Coda|Encore
+7|Which country's national police include the Carabinieri?|Italy|Belgium|Spain|France
+8|A cobbler traditionally works with which items?|Shoes|Hats|Gloves|Watches
+9|Which planet has a hotter average surface than Mercury?|Venus|Jupiter|Mars|Neptune
+10|Who won a Best Actor Oscar for playing Maximus in Gladiator?|Russell Crowe|Joaquin Phoenix|Tom Hanks|Mel Gibson
+11|Which institution established the economics prize in memory of Alfred Nobel?|Sveriges Riksbank|Bank of England|World Bank|Norges Bank
+12|Which Washington complex gave its name to a scandal involving a 1972 break-in?|Watergate|Foggy Bottom|Capitol Hill|Georgetown
+13|Which wood forms the panel beneath Leonardo's Mona Lisa?|Poplar|Oak|Cedar|Elm
+14|Which physician published a collection of prophetic quatrains in Lyon in 1555?|Nostradamus|Paracelsus|Andreas Vesalius|William Harvey
+15|Which figure opens the traditional sequence in the Russian skittles game gorodki?|Cannon|Fork|Arrow|Star
+1|Domestic pigs descend from which wild animal?|Wild boar|Bison|Ibex|Wolf
+2|Which direction is opposite to right on a map page?|Left|Up|Down|Forward
+3|Which Roman god famously wielded a thunderbolt?|Jupiter|Mercury|Neptune|Mars
+4|A bit and reins are normally used with which animal?|Horse|Pig|Goose|Cat
+5|Which sport features goalkeepers and penalty kicks?|Football|Cricket|Tennis|Golf
+6|Which peninsula lies outside Asia?|Florida|Kamchatka|Korea|Arabia
+7|Where would you find your metatarsals?|Foot|Hand|Spine|Skull
+8|Which French monarch was executed in January 1793?|Louis XVI|Louis XIV|Louis XV|Charles X
+9|The Phantom of the Opera is set in which city?|Paris|Prague|Berlin|Vienna
+10|Which device lets a car's drive wheels turn at different speeds in a bend?|Differential|Radiator|Alternator|Silencer
+11|Which element did Bernard Courtois discover while processing seaweed ash?|Iodine|Bromine|Chlorine|Sodium
+12|Who composed the piano cycle Years of Pilgrimage?|Franz Liszt|Franz Schubert|Robert Schumann|Felix Mendelssohn
+13|What is crossed beneath the tiara on the Vatican City coat of arms?|Keys|Swords|Quills|Trumpets
+14|Which singer was born Shahnour Varinag Aznavourian in Paris?|Charles Aznavour|Jacques Brel|Yves Montand|Serge Gainsbourg
+15|Who wrote the 1790 travelogue A Journey from St Petersburg to Moscow?|Alexander Radishchev|Nikolai Gogol|Ivan Turgenev|Anton Chekhov
+1|Which vegetable often makes people cry when chopped?|Onion|Carrot|Pea|Potato
+2|Which vehicle carries several passengers along a scheduled road route?|Bus|Yacht|Glider|Submarine
+3|What usually rises from a lit wood fire?|Smoke|Ice|Sand|Snow
+4|Who traditionally shapes hot iron on an anvil?|Blacksmith|Weaver|Tailor|Butcher
+5|In the abbreviation UFO, what does F stand for?|Flying|Floating|Falling|Frozen
+6|Heavy water contains which isotope of hydrogen in place of protium?|Deuterium|Tritium|Carbon-14|Helium-3
+7|Which adjective comes from the Latin for right-handed and means skilful?|Dexterous|Sinister|Ambiguous|Clumsy
+8|Which sea receives the Ural River?|Caspian Sea|Baltic Sea|Black Sea|North Sea
+9|How many red balls start a standard snooker frame?|15|12|10|16
+10|Which ruler is portrayed by the Bronze Horseman in St Petersburg?|Peter the Great|Ivan the Terrible|Nicholas II|Alexander I
+11|Tchaikovsky wrote his Melancholic Serenade for orchestra and which solo instrument?|Violin|Cello|Piano|Oboe
+12|Which dynasty established China's Order of the Double Dragon?|Qing|Tang|Ming|Song
+13|The cougar's scientific name is Puma concolor. What does concolor mean?|Of one colour|Of the mountains|Long-tailed|Fast runner
+14|In a medieval monastery, what was the main purpose of the dorter?|Sleeping|Dining|Copying books|Receiving visitors
+15|Which metal owes its name to the miners' mischievous kobold of German folklore?|Cobalt|Nickel|Bismuth|Tungsten
+1|Which farm animal is famous for eating almost anything and sporting a beard?|Goat|Duck|Rabbit|Hen
+2|Which flower typically grows on a prickly stem?|Rose|Daisy|Tulip|Daffodil
+3|What rotates meat above a fire?|Spit|Whisk|Sieve|Rolling pin
+4|A performer's final work is often called a swan what?|Song|Dance|Dive|Lake
+5|Which month ends the calendar year?|December|September|November|January
+6|In water polo, who may normally handle the ball with both hands inside their own six-metre area?|Goalkeeper|Captain|Centre forward|Any player
+7|What was the profession of Hippocrates?|Physician|Architect|Sculptor|Soldier
+8|Which writer created the knight Ruslan and his bride Lyudmila?|Pushkin|Tolstoy|Chekhov|Dostoevsky
+9|Which fibre comes from the cocoons of certain moths?|Silk|Linen|Cotton|Hemp
+10|Which ancient Roman city was buried by Vesuvius in AD 79?|Pompeii|Ostia|Verona|Ravenna
+11|The Santa Gertrudis cattle breed was developed on which Texas ranch?|King Ranch|Ponderosa|Southfork|Neverland
+12|Who first recorded the rock and roll hit Johnny B. Goode?|Chuck Berry|Little Richard|Buddy Holly|Bo Diddley
+13|What Japanese toggle traditionally secured a small container to an obi?|Netsuke|Origami|Ikebana|Tatami
+14|Which composer directed the Paris Conservatoire when Liszt was refused admission in 1823?|Luigi Cherubini|Hector Berlioz|Gabriel Fauré|Jules Massenet
+15|Which sea separates the Balkan Peninsula from the west coast of Anatolia?|Aegean Sea|Ionian Sea|Adriatic Sea|Tyrrhenian Sea
+1|A traditional quill pen is made from what?|Feather|Shell|Bone|Leaf
+2|How many lines form a standard musical staff?|Five|Three|Four|Six
+3|What tiny drops in the air can split sunlight into a rainbow?|Water droplets|Grains of salt|Dust mites|Snowballs
+4|Which instrument is a metal disc struck with a mallet?|Gong|Flute|Violin|Lute
+5|What is a young deer called?|Fawn|Puppy|Foal|Cub
+6|Which silent film star played the Little Tramp in black-and-white comedies?|Charlie Chaplin|Laurel and Hardy|Humphrey Bogart|Cary Grant
+7|Which cat breed is famous for sometimes having no tail?|Manx|Siamese|Persian|Bengal
+8|What was the name for a feudal estate held in return for service?|Fief|Tithe|Guild|Charter
+9|Which commodity was targeted by the Arab embargo of 1973?|Oil|Sugar|Gold|Coffee
+10|Which poet wrote the First World War poem In Flanders Fields?|John McCrae|Lord Byron|Walt Whitman|Robert Burns
+11|In which Danish city was Hans Christian Andersen born?|Odense|Aarhus|Copenhagen|Aalborg
+12|On which river was the Kariba Dam built?|Zambezi|Congo|Niger|Limpopo
+13|Which world chess champion wrote a book called Common Sense in Chess?|Emanuel Lasker|Mikhail Tal|Bobby Fischer|Anatoly Karpov
+14|Which US-built airlock was installed on the International Space Station in 2001?|Quest|Harmony|Destiny|Unity
+15|Which soldiers originally rode to battle but typically fought on foot?|Dragoons|Hussars|Lancers|Cuirassiers
+1|Which travel document usually carries a photograph and your nationality?|Passport|Boarding pass|Timetable|Baggage tag
+2|What creatures formed Medusa's hair in Greek myth?|Snakes|Spiders|Worms|Bats
+3|Which tree is often decorated with lights at Christmas?|Fir|Palm|Willow|Olive
+4|Which utensil has several prongs?|Fork|Knife|Spoon|Ladle
+5|Which fabric is made from the fleece of sheep?|Wool|Silk|Linen|Denim
+6|How many faces does a hexahedron have?|Six|Eight|Ten|Twelve
+7|Which branch of the armed forces traditionally operates destroyers?|Navy|Cavalry|Army|Air force
+8|Which nationality was Alfred Nobel?|Swedish|Norwegian|Danish|Finnish
+9|Traditional writing quills were often taken from which bird?|Goose|Kiwi|Hummingbird|Penguin
+10|Which Soviet director made the 1972 film Solaris?|Andrei Tarkovsky|Sergei Eisenstein|Fritz Lang|Akira Kurosawa
+11|The Prince was dedicated to Lorenzo of which Florentine family?|Medici|Borgia|Sforza|Este
+12|Whose Barber of Seville premiered in St Petersburg in 1782, decades before Rossini's?|Giovanni Paisiello|Antonio Salieri|Vincenzo Bellini|Domenico Scarlatti
+13|What is a cluster of three asterisks arranged in a triangle called in typography?|Asterism|Dinkus|Pilcrow|Obelus
+14|According to the Primary Chronicle, which ruler moved his seat to Kyiv in 882?|Oleg|Igor|Vladimir|Yaroslav
+15|Which philosopher composed the piano piece Ermanarich?|Friedrich Nietzsche|Immanuel Kant|John Locke|David Hume
+1|Which message means a video game has ended?|Game over|Loading|Press start|Paused
+2|What do dairy farmers collect from cows?|Milk|Honey|Eggs|Wool
+3|Which detective shares lodgings with Dr Watson?|Sherlock Holmes|Arsène Lupin|Inspector Morse|Father Brown
+4|Which party decoration may burst when pricked with a pin?|Balloon|Ribbon|Candle|Streamer
+5|Which scan uses high-frequency sound waves?|Ultrasound|X-ray|MRI|CT
+6|Which direction lies at 270 degrees on a compass?|West|North|South|East
+7|Which Russian poet married American dancer Isadora Duncan?|Sergei Yesenin|Boris Pasternak|Alexander Blok|Mikhail Lermontov
+8|What do vertical bars around a real number usually denote?|Absolute value|Square root|Reciprocal|Factorial
+9|Who played James Bond in the 1962 film Dr. No?|Sean Connery|Roger Moore|Timothy Dalton|George Lazenby
+10|What is the name for a word that reads identically in reverse?|Palindrome|Anagram|Homophone|Acronym
+11|Which tree appears at the centre of Lebanon's flag?|Cedar|Cypress|Olive|Oak
+12|Which Russian city inherited the Makaryev Fair after the fire of 1816?|Nizhny Novgorod|Samara|Ryazan|Pskov
+13|Which British TV detective was created by Colin Dexter?|Inspector Morse|Inspector Rebus|Adam Dalgliesh|Lord Peter Wimsey
+14|What did the Old East Slavic word detinets refer to?|Fortified citadel|Market tax|River crossing|Town assembly
+15|Which city hosted the first international film festival in 1932?|Venice|Cannes|Berlin|Locarno
+1|Snowflakes are made from crystals of what?|Ice|Salt|Sugar|Sand
+2|Which event marks the start of January in the Gregorian calendar?|New Year's Day|Halloween|Valentine's Day|April Fools' Day
+3|What date is Christmas Eve in December?|24th|25th|26th|31st
+4|Which animal famously spends much of winter asleep in a den?|Bear|Zebra|Giraffe|Camel
+5|What does Santa traditionally carry in his sack?|Gifts|Coal dust|Maps|Tools
+6|In which season does Sydney celebrate New Year's Day?|Summer|Winter|Spring|Autumn
+7|Which bird is one of the twelve Chinese zodiac animals?|Rooster|Peacock|Crane|Eagle
+8|Which actor played John McClane in Die Hard?|Bruce Willis|Harrison Ford|Mel Gibson|Tom Cruise
+9|In which sport do competitors await scores in the kiss and cry area?|Figure skating|Ski jumping|Diving|Gymnastics
+10|Marie Antoinette was born in which capital city?|Vienna|Paris|Brussels|Prague
+11|Which Finnish city on the Arctic Circle is home to Santa Claus Village?|Rovaniemi|Turku|Tampere|Oulu
+12|Which prefix comes from the Greek for icy cold?|Cryo-|Pyro-|Thermo-|Litho-
+13|On what Gregorian date does 1 January in the Julian calendar fall in 2026?|14 January|12 January|13 January|15 January
+14|Who led the first documented crossing of Greenland's ice sheet in 1888?|Fridtjof Nansen|Roald Amundsen|Robert Scott|Ernest Shackleton
+15|Which Kremlin tower houses the chimes heard at Moscow's New Year celebrations?|Spasskaya|Troitskaya|Borovitskaya|Nikolskaya
+1|Which small object fastens a shirt through a matching hole?|Button|Buckle|Zip|Hook
+2|Where is a top hat worn?|Head|Wrist|Foot|Waist
+3|What animals does a shepherd usually tend?|Sheep|Chickens|Horses|Pigs
+4|Which word means the opposite of hidden?|Visible|Silent|Distant|Missing
+5|What do streetcars usually run on?|Rails|Ropes|Water|Ice
+6|Which tropical fruit contains both white flesh and a drinkable liquid in its hard shell?|Coconut|Papaya|Lychee|Pineapple
+7|Which French actress established an animal welfare foundation in 1986?|Brigitte Bardot|Catherine Deneuve|Juliette Binoche|Isabelle Adjani
+8|Which academic field takes its name from a Greek term for household management?|Economics|Sociology|Geography|Politics
+9|What did an early telephone operator use to connect callers?|Switchboard|Typewriter|Sextant|Gramophone
+10|The Appassionata is a piano sonata by which composer?|Beethoven|Chopin|Debussy|Brahms
+11|Which Slavic deity is traditionally associated with spring and fertility?|Yarilo|Perun|Svarog|Stribog
+12|Which flowers traditionally symbolise remembrance in the British Commonwealth after World War I?|Red poppies|White lilies|Bluebells|Yellow roses
+13|In which dialogue does Plato describe time as a moving image of eternity?|Timaeus|Republic|Symposium|Phaedo
+14|Which US president presided over the dedication of the Statue of Liberty in 1886?|Grover Cleveland|Chester Arthur|Ulysses S. Grant|Benjamin Harrison
+15|Who became the principal editor of the Oxford English Dictionary project in 1879?|James Murray|Samuel Johnson|Noah Webster|Daniel Jones
+1|Which of these cities is in Ukraine?|Kyiv|Warsaw|Vilnius|Prague
+2|Which part of a screw-in light bulb fits into the socket?|Base|Glass dome|Filament|Shade
+3|What cooking method involves submerging food in hot oil?|Deep-frying|Steaming|Poaching|Grilling
+4|Which material might a sculptor carve with a chisel?|Stone|Water|Steam|Smoke
+5|Which vegetable is fermented to make traditional sauerkraut?|Cabbage|Carrot|Pea|Onion
+6|What striking feature helps a fennec fox shed heat?|Large ears|Long tusks|Webbed feet|Hollow horns
+7|In which country is the Ural city of Chelyabinsk?|Russia|Finland|Poland|Mongolia
+8|Which guards traditionally protect the pope at the Vatican?|Swiss Guard|Beefeaters|Carabinieri|Royal Marines
+9|What is the longest continental mountain range above sea level?|Andes|Alps|Himalayas|Rockies
+10|Which force opposes an aircraft's motion through the air?|Drag|Thrust|Lift|Buoyancy
+11|The old Cyrillic name tverdo corresponded to which sound in the Latin alphabet?|T|B|G|R
+12|Which expedition ship took Fridtjof Nansen into the Arctic ice in 1893?|Fram|Endurance|Discovery|Terra Nova
+13|Which colourful sail is designed to balloon out ahead of a yacht when sailing downwind?|Spinnaker|Mizzen|Storm jib|Gaff topsail
+14|In which London district was model Naomi Campbell born?|Streatham|Camden Town|Soho|Whitechapel
+15|What was the first kimberlite pipe discovered in Yakutia in 1954 called?|Zarnitsa|Mir|Udachnaya|Aikhal
+1|What do hopeful people see at the end of the tunnel?|Light|Rain|Fog|Snow
+2|Which food is traditionally stuffed into a casing?|Sausage|Pancake|Cracker|Pudding rice
+3|What do we call land surrounded by water?|Island|Valley|Desert|Hill
+4|Which animal has a bushy tail and is famous for cunning in fables?|Fox|Horse|Cow|Sheep
+5|Which weapon has a blade and a hilt?|Sword|Bow|Sling|Club
+6|What food was associated with immortality among the Greek gods?|Ambrosia|Hummus|Porridge|Polenta
+7|Which city is home to the Hermitage Museum?|St Petersburg|Moscow|Warsaw|Vienna
+8|Nitrates are salts of which acid?|Nitric acid|Acetic acid|Sulphuric acid|Citric acid
+9|Which nation won the 1994 World Cup final on penalties?|Brazil|Italy|Argentina|Germany
+10|Who wrote the novel Anna Karenina?|Leo Tolstoy|Ivan Turgenev|Anton Chekhov|Maxim Gorky
+11|Which ministry did Pyotr Stolypin lead while serving as Russian prime minister?|Interior|Finance|Justice|War
+12|Altair is the brightest star in which constellation?|Aquila|Cygnus|Lyra|Orion
+13|What railway structure arranges locomotive stalls around a central turntable?|Roundhouse|Signal box|Viaduct|Goods shed
+14|The textile name camlet was historically associated with the hair of which desert animal?|Camel|Oryx|Gazelle|Jerboa
+15|Which Soviet writer and palaeontologist published The Razor's Edge in 1963?|Ivan Yefremov|Yevgeny Zamyatin|Boris Pasternak|Isaac Babel
+1|What kitchen vessel whistles when water boils in some models?|Kettle|Plate|Fork|Colander
+2|Which animal joins the donkey, dog and cat in the Bremen Town Musicians?|Rooster|Cow|Goat|Pig
+3|What frozen dessert is served in a cone?|Ice cream|Custard tart|Fruitcake|Brownie
+4|Which pattern consists of long parallel bands?|Stripes|Spots|Checks|Spirals
+5|Which outdoor meal is often carried in a basket?|Picnic|Banquet|Buffet|Brunch
+6|Which bird inspired a famous ode by John Keats?|Nightingale|Penguin|Ostrich|Pelican
+7|Which of these nations is landlocked?|Mali|Japan|Iceland|Cuba
+8|The name punch is commonly linked to a Hindi word for which number?|Five|Three|Seven|Ten
+9|Which cereal is traditionally used to make some Polish vodkas?|Rye|Sorghum|Millet|Teff
+10|Who wrote the verse comedy Woe from Wit?|Alexander Griboyedov|Ivan Bunin|Leo Tolstoy|Maxim Gorky
+11|At standard pressure water boils at 80 degrees on which scale?|Réaumur|Rankine|Delisle|Rømer
+12|Who composed the Concerto for Two Pianos and Orchestra in D minor, FP 61?|Francis Poulenc|Maurice Ravel|Claude Debussy|Camille Saint-Saëns
+13|Which Swedish novelist co-wrote a famous autobiography with footballer Zlatan Ibrahimovic?|David Lagercrantz|Stieg Larsson|Henning Mankell|Fredrik Backman
+14|Which Russian poet wrote the cycle Requiem about Stalinist repression?|Anna Akhmatova|Marina Tsvetaeva|Bella Akhmadulina|Zinaida Gippius
+15|Which national capital was once known in English as Tiflis?|Tbilisi|Yerevan|Baku|Bishkek
+1|Which footwear protects your feet in deep puddles?|Rubber boots|Sandals|Slippers|Ballet shoes
+2|Which sense can warn you of burning toast in another room?|Smell|Touch|Taste|Balance
+3|Which substance is used to season food and melt ice on roads?|Salt|Flour|Vinegar|Butter
+4|What do you normally use with water to wash your hands?|Soap|Wax|Glue|Paint
+5|Which musical instrument has bellows and keys?|Accordion|Oboe|Trumpet|Harp
+6|Which fruit gives its name to an oval type of tomato?|Plum|Lemon|Peach|Pear
+7|Which device with a falling blade became associated with the French Revolution?|Guillotine|Catapult|Crossbow|Trebuchet
+8|Which Russian port on the Kola Peninsula lies north of the Arctic Circle?|Murmansk|Vladivostok|Sochi|Novorossiysk
+9|Which author died after a duel with Georges d'Anthès?|Alexander Pushkin|Mark Twain|Victor Hugo|Oscar Wilde
+10|Which range includes the peak K2?|Karakoram|Andes|Alps|Caucasus
+11|Which saint gave his name to a type of French horse-drawn cab?|Fiacre|Denis|Martin|Hubert
+12|What kind of animal was Humphrey, a resident of 10 Downing Street from 1989 to 1997?|Cat|Dog|Rabbit|Parrot
+13|Who compiled the Explanatory Dictionary of the Living Great Russian Language?|Vladimir Dahl|Sergei Ozhegov|Roman Jakobson|Nikolai Karamzin
+14|Who named the element uranium after a recently discovered planet?|Martin Klaproth|Humphry Davy|Antoine Lavoisier|Robert Bunsen
+15|Which river flows through the Russian city of Oryol before joining the Volga at Nizhny Novgorod?|Oka|Kama|Don|Dvina
+1|Which creature is proverbially slow and carries a spiral shell?|Snail|Hare|Ant|Lizard
+2|Which symbol appears at the start of a musical staff to specify pitch?|Clef|Comma|Colon|Asterisk
+3|How many wheels does a standard passenger car have on the road?|Four|Three|Five|Six
+4|Which season follows winter?|Spring|Autumn|Summer|Winter
+5|Which object is raised on a flagpole?|Flag|Anchor|Tent|Sail
+6|Which material traditionally strikes sparks from flint?|Steel|Glass|Rubber|Wax
+7|In the Book of Exodus, Moses leads the Israelites out of which land?|Egypt|Persia|Greece|Babylon
+8|Long John Silver is a character in which novel?|Treasure Island|Moby-Dick|Robinson Crusoe|Gulliver's Travels
+9|On an overnight train, which word describes a bunk for sleeping?|Berth|Gangway|Bogey|Cab
+10|The Hindenburg airship was named after a president of which country?|Germany|Austria|Switzerland|France
+11|Which material is traditionally carved to make Bogorodsk toys?|Wood|Ivory|Soapstone|Amber
+12|Amphipods such as sand hoppers belong to which group?|Crustaceans|Molluscs|Insects|Arachnids
+13|Which city provides the setting for Eduardo De Filippo's play Filumena Marturano?|Naples|Palermo|Milan|Turin
+14|Which naturalist belonged to the Glutton Club while at Cambridge?|Charles Darwin|Alfred Wallace|Carl Linnaeus|Alexander von Humboldt
+15|Which papal name was chosen by Cardinal Giacomo della Chiesa in 1914?|Benedict XV|Pius X|Leo XIII|Pius XI
+1|Which colour is associated with first place at the Olympics?|Gold|Silver|Bronze|Green
+2|Which animals compete in the traditional festival of Do Son in Hai Phong?|Water buffaloes|Horses|Elephants|Tigers
+3|What is a large printed advertisement on a wall called?|Poster|Postcard|Novel|Ticket
+4|Where would a driver normally buy petrol?|Service station|Library|Pharmacy|Stadium
+5|Which instrument belongs to the woodwind family?|Clarinet|Trumpet|Trombone|Cello
+6|Which document formally attests that a product meets a required standard?|Certificate|Invoice|Menu|Catalogue
+7|Which singer lived at Graceland in Memphis?|Elvis Presley|Johnny Cash|Frank Sinatra|Roy Orbison
+8|Which United Nations observance falls on 19 November?|World Toilet Day|World Water Day|World Food Day|World Environment Day
+9|Boat-shaped Adjarian khachapuri is a speciality of which country?|Georgia|Turkey|Greece|Poland
+10|Which animal normally maintains a higher body temperature than humans?|Duck|Frog|Lizard|Crocodile
+11|What does the medical assistant attempt to extract in Chekhov's story Surgery?|A tooth|A bullet|A splinter|A fish bone
+12|Which Siberian peninsula contains Cape Chelyuskin?|Taymyr|Yamal|Kola|Chukchi
+13|Who painted the monumental canvas Boyarina Morozova?|Vasily Surikov|Ilya Repin|Isaac Levitan|Ivan Aivazovsky
+14|What did Le Ngoc use to produce his 1951 portrait of Ho Chi Minh?|A typewriter|A printing press|A woodblock|A sewing machine
+15|What was the German name of Szczecin, birthplace of Catherine the Great?|Stettin|Königsberg|Danzig|Breslau
+1|What do babies use to chew after teething?|Teeth|Toes|Ears|Fingers
+2|Which floor covering can you roll up?|Rug|Marble tile|Parquet|Concrete
+3|Which pupil is usually youngest in a school?|First grader|Sixth grader|Eighth grader|Tenth grader
+4|What do performers mostly do in an opera?|Sing|Juggle|Skate|Wrestle
+5|Which weapon do biathletes carry while skiing?|Rifle|Bow|Spear|Sword
+6|Which tree supplies the leaf sheath used for a traditional Vietnamese mo fan?|Areca palm|Date palm|Oil palm|Coconut palm
+7|The Parthenon was dedicated to which goddess?|Athena|Hera|Artemis|Aphrodite
+8|Amber forms when which substance becomes fossilised?|Tree resin|Seawater|Sand|Animal bone
+9|Which tool holds an artist's canvas upright?|Easel|Chisel|Palette|Brush
+10|Which Russian revolutionary newspaper had a name meaning spark?|Iskra|Pravda|Izvestia|Trud
+11|Which island group lies between the Laptev and East Siberian seas?|New Siberian Islands|Svalbard|Novaya Zemlya|Faroe Islands
+12|Which theatre employed Fyodor Fedorovsky, designer of the Kremlin's ruby stars?|Bolshoi Theatre|Mariinsky Theatre|La Scala|Globe Theatre
+13|Under the laws of badminton, how many feathers form a regulation feather shuttlecock?|16|12|14|18
+14|To which insect order do dragonflies belong?|Odonata|Diptera|Lepidoptera|Coleoptera
+15|Which empress ruled Russia throughout 1726?|Catherine I|Catherine II|Elizabeth|Anna
+1|What do you call an angle of exactly 90 degrees?|Right angle|Acute angle|Reflex angle|Obtuse angle
+2|What is the name of an ice cream dessert topped with syrup and often a cherry?|Sundae|Croissant|Brownie|Soufflé
+3|Which tool is buried in a phrase meaning to make peace?|Hatchet|Spade|Hammer|Chisel
+4|Which activity is a martial art?|Karate|Cricket|Bowling|Rowing
+5|Which unit appears on electrical appliances to show their power rating?|Watt|Metre|Litre|Gram
+6|Which pedal increases engine speed in a conventional manual car?|Accelerator|Clutch|Brake|Parking brake
+7|Who became the first woman to win a Nobel Prize?|Marie Curie|Rosalind Franklin|Dorothy Hodgkin|Ada Lovelace
+8|Which film won eleven Oscars at the 1998 Academy Awards?|Titanic|Avatar|Gladiator|Braveheart
+9|Which professional designs buildings?|Architect|Archivist|Archaeologist|Arbitrator
+10|Which ritual is associated with Russian Orthodox celebrations of Epiphany in January?|An icy dip|Flying kites|Releasing lanterns|Painting eggs
+11|In which country is the ancient monastery of Geghard?|Armenia|Iran|Georgia|Azerbaijan
+12|Which geological period immediately preceded the Jurassic?|Triassic|Cretaceous|Devonian|Carboniferous
+13|Which snow-covered peak overlooks the Bolivian city of La Paz?|Illimani|Chimborazo|Aconcagua|Huascarán
+14|Which physicist directed the construction of the Soviet F-1 reactor?|Igor Kurchatov|Lev Landau|Andrei Sakharov|Pyotr Kapitsa
+15|Which date celebrates the Vietnamese language among Vietnamese communities abroad?|8 September|2 September|20 November|19 August
+1|According to an English saying, love is what?|Blind|Square|Frozen|Silent
+2|In the name ISS, what does the final S stand for?|Station|Satellite|System|Shuttle
+3|On a quiz show, who normally asks the questions?|Host|Contestant|Viewer|Sponsor
+4|What is another word for maize?|Corn|Rice|Oats|Wheat
+5|Which quality helps an artist invent new ideas?|Creativity|Punctuality|Height|Speed
+6|Which vessel traditionally heats water at a Russian tea table?|Samovar|Tagine|Wok|Casserole
+7|Which fruit contains a single hard stone?|Cherry|Grape|Raspberry|Kiwi
+8|Which film director made the comedy The Irony of Fate?|Eldar Ryazanov|Andrei Tarkovsky|Roman Polanski|David Lean
+9|In a criminal trial, which term means a formal finding of guilt or innocence?|Verdict|Appeal|Summons|Bail
+10|Which ancient civilisation built the temples at Abu Simbel?|Egyptian|Roman|Minoan|Babylonian
+11|Which musical direction calls for short, detached notes?|Staccato|Legato|Largo|Crescendo
+12|Which city is home to the Golden Gate built under Andrei Bogolyubsky in the 12th century?|Vladimir|Pskov|Novgorod|Tver
+13|Who became the youngest golfer to complete the modern career Grand Slam in 2000?|Tiger Woods|Jack Nicklaus|Gary Player|Ben Hogan
+14|On which shuttle did John Glenn return to space at age 77?|Discovery|Columbia|Atlantis|Endeavour
+15|Which language did the first Nobel literature laureate primarily write in?|French|English|German|Swedish
+1|Which precious metal is traditionally associated with a 50th wedding anniversary?|Gold|Silver|Platinum|Copper
+2|What are the fine lines that appear in skin with age called?|Wrinkles|Freckles|Dimples|Pores
+3|What do you knock down in tenpin bowling?|Pins|Bats|Hoops|Nets
+4|What is the capital of Georgia, the country in the Caucasus?|Tbilisi|Athens|Riga|Bratislava
+5|Where would you buy a freshly baked loaf?|Bakery|Florist|Fishmonger|Butcher
+6|In which art form would you perform a grand battement?|Ballet|Opera|Sculpture|Painting
+7|Which regular survey counts a country's inhabitants?|Census|Referendum|Audit|Election
+8|How many wheels did a traditional racing chariot usually have?|Two|One|Three|Four
+9|Which coarse tool shapes wood using raised individual teeth?|Rasp|Plane|Mallet|Awl
+10|Which flower is famously depicted in Monet's Giverny pond paintings?|Water lily|Rose|Daisy|Tulip
+11|What physical quantity has the SI unit tesla?|Magnetic flux density|Electric charge|Inductance|Capacitance
+12|In international draughts, how many squares form the board?|100|64|81|144
+13|Who wrote the songs adopted as the national anthems of both India and Bangladesh?|Rabindranath Tagore|Sarojini Naidu|Muhammad Iqbal|Bankim Chandra
+14|Which island did Anton Chekhov visit to study a penal colony in 1890?|Sakhalin|Hokkaido|Taiwan|Java
+15|Which Italian region includes the city of Udine?|Friuli Venezia Giulia|Umbria|Tuscany|Liguria
+1|Which day comes immediately after today?|Tomorrow|Yesterday|Last Monday|Last Friday
+2|Which sense do you use when something catches your eye?|Sight|Taste|Smell|Hearing
+3|Which weather phenomenon has red on the outside and violet on the inside of its main arc?|Rainbow|Eclipse|Lightning|Comet
+4|Which type of story often ends with a moral?|Fable|Biography|News report|Memoir
+5|A girl with the same parents as you is your what?|Sister|Aunt|Niece|Cousin
+6|Which railway components support the rails and keep them the correct distance apart?|Sleepers|Buffers|Points|Axles
+7|The Aleutian Islands extend west from which US state?|Alaska|California|Hawaii|Washington
+8|In which country did the modern mandolin develop?|Italy|Spain|Ireland|Greece
+9|Which vegetable nickname is used for London's 30 St Mary Axe?|Gherkin|Carrot|Turnip|Parsnip
+10|Which Russian surgeon pioneered the use of plaster casts during the Crimean War?|Nikolay Pirogov|Ivan Pavlov|Robert Koch|Louis Pasteur
+11|Which dynasty founded the great library of ancient Alexandria?|Ptolemaic|Seleucid|Achaemenid|Sasanian
+12|Which Russian writer collaborated with Ilya Ilf on The Twelve Chairs?|Yevgeny Petrov|Mikhail Bulgakov|Alexei Tolstoy|Vladimir Nabokov
+13|Fish of the genus Protopterus survive drought in a cocoon of mucus. What are they?|African lungfish|Electric eels|Mudskippers|Lampreys
+14|Which New Zealand fly-half scored the only drop goal of the 1987 Rugby World Cup final?|Grant Fox|Dan Carter|Jonny Wilkinson|Michael Lynagh
+15|Which American inventor patented a mechanical reaper in 1834?|Cyrus McCormick|Eli Whitney|Samuel Morse|Robert Fulton
+1|What snack is made by heating kernels until they burst?|Popcorn|Pretzels|Crisps|Marshmallows
+2|What usually grants you admission to a theatre performance?|Ticket|Menu|Receipt book|Postage stamp
+3|Which object is traditionally placed on a king's head at a coronation?|Crown|Sceptre|Throne|Shield
+4|Which beans are traditionally used in Hanoi’s sweet dish che kho?|Mung beans|Kidney beans|Black beans|Soybeans
+5|In which sport did Mike Tyson become world heavyweight champion?|Boxing|Wrestling|Judo|Fencing
+6|Which of these foods is a flower bud rather than a fungus?|Artichoke|Truffle|Morel|Shiitake
+7|Which author created the student Raskolnikov?|Fyodor Dostoevsky|Charles Dickens|Thomas Hardy|Victor Hugo
+8|What profession does Tom Hanks portray in the film Sully?|Pilot|Lawyer|Surgeon|Journalist
+9|Who composed the four operas known as the Ring cycle?|Richard Wagner|Giuseppe Verdi|Giacomo Puccini|Georges Bizet
+10|Which Russian football club toured Britain in 1945?|Dynamo Moscow|Spartak Moscow|Zenit|Lokomotiv Moscow
+11|Which military title was granted to Alexander Suvorov in 1799?|Generalissimo|Grand Admiral|Constable|Centurion
+12|Which lake is home to the nearly transparent fish called the golomyanka?|Baikal|Ladoga|Victoria|Titicaca
+13|Which author created the governess Becky Sharp?|William Thackeray|Charlotte Brontë|George Eliot|Jane Austen
+14|Under which dynasty was the tenth day of the third lunar month designated for the Hung Kings commemoration?|Nguyen|Tran|Ly|Tay Son
+15|Which poem by Le Anh Xuan links the Truong Son range to paternal ambition and the Mekong to maternal love?|Nguyen Van Troi|Vietnam’s Stance|Rain in the Homeland|Spring on the Mekong
+1|Which tool is best for scrubbing the inside of a narrow bottle?|Bottle brush|Dustpan|Broom|Squeegee
+2|What is traditionally blown out on a birthday cake?|Candles|Ribbons|Flowers|Cherries
+3|What do you call a person who writes poems?|Poet|Sculptor|Dancer|Chef
+4|Which of these seas is named after a colour?|Black Sea|Baltic Sea|North Sea|Caspian Sea
+5|Which season normally arrives after autumn?|Winter|Spring|Summer|Autumn
+6|Which lake straddles Peru and Bolivia?|Titicaca|Superior|Erie|Huron
+7|Who studies past societies by excavating their physical remains?|Archaeologist|Meteorologist|Zoologist|Astronomer
+8|Which river gave Amsterdam the first part of its name?|Amstel|Rhine|Meuse|Scheldt
+9|What did Bette Nesmith Graham invent to correct typing errors?|Liquid Paper|Carbon paper|Stapler|Typewriter ribbon
+10|Which chess piece can jump over others in a normal move?|Knight|Bishop|Queen|Rook
+11|What is the scientific family name for wombats?|Vombatidae|Macropodidae|Felidae|Ursidae
+12|Which writer left The Life of Klim Samgin unfinished?|Maxim Gorky|Ivan Bunin|Anton Chekhov|Nikolai Gogol
+13|Which Italian craftsman is credited with inventing the piano around 1700?|Bartolomeo Cristofori|Antonio Stradivari|Niccolò Amati|Giuseppe Guarneri
+14|Which dramatist wrote the trilogy Wallenstein?|Friedrich Schiller|Johann Goethe|Bertolt Brecht|Henrik Ibsen
+15|Miranda, with a cliff known as Verona Rupes, orbits which planet?|Uranus|Neptune|Saturn|Jupiter
+1|Which metal is the main ingredient of ordinary steel?|Iron|Copper|Gold|Silver
+2|Which part of an aeroplane supplies most of its lift?|Wings|Wheels|Seats|Windows
+3|Which joint links your upper arm to your forearm?|Elbow|Knee|Ankle|Hip
+4|What kind of geographical feature is Siberia's Lena?|River|Volcano|Island|Desert
+5|What does an entomologist study?|Insects|Stars|Rocks|Clouds
+6|Why might a captain avoid a shoal marked on a chart?|Shallow water|Dense fog|Strong wind|Ice storms
+7|In a film review, what does a spoiler reveal?|A plot development|A ticket price|A running time|A cinema address
+8|Which art form made Vasily Polenov famous?|Painting|Opera|Ballet|Poetry
+9|In which year did the Apollo and Soyuz spacecraft first dock together?|1975|1969|1981|1989
+10|Which woodwind has a name derived from the French hautbois?|Oboe|Clarinet|Bassoon|Piccolo
+11|Which emperor was married to Catherine I, after whom Yekaterinburg was named?|Peter I|Nicholas II|Alexander II|Paul I
+12|Which Alpine town hosted the inaugural Winter Olympics in 1924?|Chamonix|St Moritz|Innsbruck|Cortina d'Ampezzo
+13|The Sea Beggars fought against which power in the Dutch Revolt?|Spain|England|Sweden|Portugal
+14|Which giant bird carries Sinbad away from an island in the Arabian Nights?|Roc|Griffin|Phoenix|Harpy
+15|In Macbeth, what does Shakespeare liken to a chief nourisher in life's feast?|Sleep|Love|Music|Wine
+1|In which guessing game do players try to sink a fleet on a grid?|Battleship|Hangman|Sudoku|Dominoes
+2|Which part of a book lists the chapters and their page numbers?|Contents|Cover|Spine|Dedication
+3|What is Earth's natural satellite?|Moon|Sun|Mars|Venus
+4|Which sliding metal bar can secure a door?|Bolt|Hinge|Spring|Handle
+5|Which Italian cheese is traditionally grated over pasta?|Parmesan|Brie|Feta|Gouda
+6|What is the coloured ring around the pupil called?|Iris|Retina|Lens|Cornea
+7|What does a freelance news photographer primarily use?|Camera|Compass|Sextant|Microscope
+8|In folklore, which country is associated with leprechauns?|Ireland|Finland|Austria|Switzerland
+9|Which shape is used exclusively for stop signs among standard US regulatory road signs?|Octagon|Triangle|Rectangle|Circle
+10|Which African footballer won the Ballon d'Or in 1995?|George Weah|Didier Drogba|Samuel Eto'o|Roger Milla
+11|Which Soviet film follows a soldier named Sukhov across Central Asia?|White Sun of the Desert|Solaris|The Cranes Are Flying|The Ascent
+12|Which Roman emperor wrote the Meditations while campaigning along the Danube?|Marcus Aurelius|Augustus|Caligula|Claudius
+13|Which Russian novelist wrote The Island of Crimea?|Vasily Aksyonov|Boris Pasternak|Ivan Bunin|Vladimir Nabokov
+14|Which section of a regulated Vietnamese poem is absent from the classic four-part funeral oration?|Argument (Luan)|Opening (Lung khoi)|Life account (Thich thuc)|Closing (Ket)
+15|Which periodical first published Nam Cao’s short story Doi Thua in 1943?|Tieu Thuyet Thu Bay|Phong Hoa|Ngay Nay|Tri Tan
+1|What comes next when counting one, two, three and four?|Five|Six|Seven|Eight
+2|Which smartphone menu usually lets you adjust screen brightness?|Settings|Contacts|Calculator|Calendar
+3|What household task involves cleaning clothes?|Laundry|Ironing|Cooking|Sweeping
+4|Which animals are brought back to life in Jurassic Park?|Dinosaurs|Mammoths|Dodos|Sabre-toothed cats
+5|Which sport involves pinning an opponent's shoulders to a mat?|Wrestling|Tennis|Rowing|Cycling
+6|In metric units, which prefix means one billionth?|Nano|Micro|Pico|Milli
+7|Which city is home to Red Square?|Moscow|Kazan|Sochi|Kyiv
+8|Which Shakespeare hero is called the Prince of Denmark?|Hamlet|Othello|Macbeth|Lear
+9|What did early astronomers imagine the Moon's dark maria to be?|Seas|Forests|Glaciers|Cities
+10|In Naples, who drinks the extra coffee paid for by a customer ordering a caffè sospeso?|A future customer|The waiter|The owner|The same customer
+11|Which Belgian city is closely associated with the stew called waterzooi?|Ghent|Liège|Namur|Mons
+12|Which legendary king gave the Aegean Sea its name?|Aegeus|Minos|Priam|Midas
+13|Which kingdom had its capital at the rock-cut city of Petra?|Nabataean|Seleucid|Ptolemaic|Aksumite
+14|What kind of place in Malaysia gave the Nipah virus its name?|Village|Mountain|River|Island
+15|In which text did Ho Chi Minh promise to rebuild a more beautiful country after victory?|Appeal of 17 July 1966|Independence declaration|His testament|National resistance call
+1|Which specialist studies behaviour and mental processes?|Psychologist|Geologist|Botanist|Dentist
+2|What does an astronaut wear during a spacewalk?|Spacesuit|Swimsuit|Tracksuit|Raincoat
+3|What structure often surrounds a medieval castle with water?|Moat|Tower|Gatehouse|Chimney
+4|Which book explains the meanings of words?|Dictionary|Atlas|Diary|Cookbook
+5|What do deciduous trees typically shed in autumn?|Leaves|Roots|Branches|Trunks
+6|Which city became Russia's capital again in 1918?|Moscow|St Petersburg|Kazan|Novgorod
+7|In the tale collected by the Brothers Grimm, what colour is Snow White's hair?|Black|Blonde|Red|Brown
+8|What optical effect produces your image in a flat mirror?|Reflection|Refraction|Diffraction|Dispersion
+9|Which insects were targeted by William Gorgas during construction of the Panama Canal?|Mosquitoes|Bees|Wasps|Fleas
+10|Into which larger river does the Bystraya Sosna flow?|Don|Volga|Ural|Ob
+11|Flying foxes belong to which order of mammals?|Chiroptera|Rodentia|Carnivora|Primates
+12|What type of chariot crowns Berlin's Brandenburg Gate?|Quadriga|Biga|Triga|Tanga
+13|The dark feature informally called Cthulhu lies on which dwarf planet?|Pluto|Eris|Ceres|Haumea
+14|Which Russian poet wrote the philosophical lyric Silentium! in the 19th century?|Fyodor Tyutchev|Alexander Blok|Sergei Yesenin|Boris Pasternak
+15|In which US city did James Naismith devise basketball in 1891?|Springfield|Boston|New York|Chicago
+1|Which bird completes the British phrase as sick as a what?|Parrot|Goose|Owl|Raven
+2|What document sets out who should inherit a person's possessions?|Will|Passport|Invoice|Lease
+3|What colour was the gun in the title of a 1974 James Bond film?|Golden|Silver|Black|Blue
+4|Which purple fruit becomes a prune when dried?|Plum|Grape|Fig|Cherry
+5|In which contest do opposing teams pull the ends of a rope?|Tug of war|Polo|Fencing|Darts
+6|What do leather chaps protect when worn by a cowboy?|Legs|Hands|Ears|Shoulders
+7|Which zodiac sign is represented by a water bearer?|Aquarius|Pisces|Leo|Gemini
+8|The Sherpa people are especially associated with which country?|Nepal|Egypt|Chile|Canada
+9|Which British prime minister was born in Edinburgh in 1953?|Tony Blair|John Major|Gordon Brown|David Cameron
+10|Who wrote the autobiography Long Walk to Freedom?|Nelson Mandela|Desmond Tutu|Kofi Annan|Barack Obama
+11|Which country contains the town that gave the duffel bag its name?|Belgium|Sweden|Ireland|Portugal
+12|Which animal pursues Antigonus offstage in Shakespeare's The Winter's Tale?|Bear|Wolf|Lion|Boar
+13|What is a young pigeon called in culinary terminology?|Squab|Cygnet|Poult|Leveret
+14|The cathedral in Santiago de Compostela traditionally houses the remains of which apostle?|James the Greater|Andrew|Thomas|Matthew
+15|Which English king married Eleanor of Aquitaine in 1152?|Henry II|Henry I|Richard I|John
+1|Which drink is often served with a ladle from a large party bowl?|Punch|Espresso|Milkshake|Lemon tea
+2|What does a portable cassette player use to store music?|Magnetic tape|Paper|Glass|Vinyl grooves
+3|A short-lived success is a flash in the what?|Pan|Jar|Spoon|Cup
+4|Which of these is worn on the head?|Bowler hat|Cravat|Cufflink|Belt
+5|What do you usually stick on an envelope to pay postage?|Stamp|Button|Bookmark|Ribbon
+6|Which comedian was the longtime stage partner of Eric Morecambe?|Ernie Wise|Ronnie Barker|Peter Cook|Dudley Moore
+7|In Quidditch, which position defends the three goal hoops?|Keeper|Seeker|Beater|Chaser
+8|Which city hosted the 2001 FA Cup final while Wembley was being rebuilt?|Cardiff|Liverpool|Manchester|Glasgow
+9|Which London professionals traditionally study a street test called the Knowledge?|Taxi drivers|Firefighters|Tour guides|Train drivers
+10|In which English lake did Donald Campbell make his final water speed record attempt?|Coniston Water|Windermere|Ullswater|Derwentwater
+11|Who wrote the play Amadeus, about the rivalry between Salieri and Mozart?|Peter Shaffer|Tom Stoppard|Harold Pinter|Alan Bennett
+12|Which constituency did British Home Secretary Jack Straw represent from 1979 to 2015?|Blackburn|Sedgefield|Dudley North|Islington South
+13|Grackles and New World orioles belong to which bird family?|Icteridae|Corvidae|Anatidae|Hirundinidae
+14|The Newlyn school of painters flourished in which English county?|Cornwall|Devon|Sussex|Norfolk
+15|Which species is known botanically as Quercus robur?|English oak|European beech|Silver birch|Common ash
+1|Which of these animals is a snake?|Adder|Badger|Otter|Heron
+2|A drink ordered on the rocks is served with what?|Ice|Pepper|Milk|Honey
+3|Which time of day is 12 pm?|Noon|Midnight|Dawn|Sunset
+4|Which material is used to make a traditional Scottish tweed jacket?|Wool|Rubber|Plastic|Nylon
+5|Which British chamber is elected directly by voters?|House of Commons|House of Lords|Privy Council|Supreme Court
+6|What kind of vehicle was the Saturn V?|Rocket|Submarine|Airship|Train
+7|Which musical features Eliza Doolittle learning to speak like a lady?|My Fair Lady|Cats|West Side Story|Chicago
+8|Which profession specialises in making and studying secret codes?|Cryptographer|Cartographer|Calligrapher|Choreographer
+9|Which car maker produced the DB5?|Aston Martin|Bentley|Rolls-Royce|Jaguar
+10|Which designer was nicknamed Capability and shaped many English gardens?|Lancelot Brown|Christopher Wren|William Morris|John Nash
+11|Which poet dedicated The Waste Land to Ezra Pound?|T. S. Eliot|W. B. Yeats|Robert Frost|W. H. Auden
+12|Which plant group includes the variety known as a cranesbill?|Geranium|Dahlia|Begonia|Primrose
+13|The town of Walnut Grove associated with Laura Ingalls Wilder is in which US state?|Minnesota|Wisconsin|Kansas|Iowa
+14|Which country shares Victoria Falls with Zimbabwe?|Zambia|Namibia|Botswana|Angola
+15|What physical quantity is measured in a unit named for Alessandro Volta?|Potential difference|Electrical resistance|Capacitance|Current
+1|Which planet is famous for its spectacular rings?|Saturn|Mars|Venus|Mercury
+2|Where would you play ice hockey?|Rink|Pitch|Court|Track
+3|In a common saying, what do you use to fight fire when you copy your opponent's tactics?|Fire|Sand|Snow|Water
+4|In which US state is Graceland, the former home of Elvis Presley?|Tennessee|Texas|Florida|Ohio
+5|Which part of an egg helps emulsify traditional mayonnaise?|Yolk|Shell|Air pocket|Membrane
+6|Which British author wrote the original seven Harry Potter novels?|J. K. Rowling|Roald Dahl|Enid Blyton|Philip Pullman
+7|In which country did the clothing retailer Uniqlo originate?|Japan|South Korea|China|Singapore
+8|The Black Death struck much of Europe in which century?|14th|11th|16th|18th
+9|Which of these marine animals breathes through lungs?|Dolphin|Tuna|Shark|Octopus
+10|Which word describes a metal that can be hammered into thin sheets?|Malleable|Brittle|Soluble|Volatile
+11|Which playwright originally wrote Waiting for Godot in French?|Samuel Beckett|Eugène Ionesco|Jean Genet|Albert Camus
+12|The Rhône rises in a glacier in which Swiss canton?|Valais|Geneva|Ticino|Bern
+13|Which animal fatally wounded Adonis in a common version of the Greek myth?|Wild boar|Lion|Stag|Bull
+14|Who won the inaugural Nobel Prize in Physics for investigating X-rays?|Wilhelm Röntgen|Henri Becquerel|Max Planck|J. J. Thomson
+15|Which brewery registered the red triangle as the first UK trade mark in 1876?|Bass|Guinness|Carlsberg|Heineken
+1|What do we call the first light of day?|Dawn|Dusk|Midnight|Noon
+2|What is a group of senior government ministers called in Britain?|Cabinet|Wardrobe|Cupboard|Bookshelf
+3|What is baked on The Great British Bake Off?|Cakes|Shoes|Furniture|Newspapers
+4|Which of these is a type of curry?|Korma|Lasagne|Sushi|Paella
+5|On which continent is Cambodia?|Asia|Africa|Europe|South America
+6|What do honeybees collect from flowers to make honey?|Nectar|Sapwood|Petals|Seeds
+7|Which English school is located across the Thames from Windsor?|Eton College|Harrow School|Rugby School|Winchester College
+8|Which Brontë sister wrote Wuthering Heights?|Emily|Charlotte|Anne|Elizabeth
+9|Who played Han Solo in the original Star Wars film?|Harrison Ford|Mark Hamill|Alec Guinness|James Earl Jones
+10|In Genesis, who lived for 969 years?|Methuselah|Noah|Abraham|Moses
+11|Which European country hosted the men's football World Cup in both 1934 and 1990?|Italy|France|Germany|Spain
+12|Which currency is legal tender in the Cook Islands alongside local issues?|New Zealand dollar|Australian dollar|US dollar|Fijian dollar
+13|Which French diplomat promoted and oversaw the construction of the Suez Canal?|Ferdinand de Lesseps|Georges Haussmann|Gustave Eiffel|Jean Monnet
+14|Which geological period takes its name from the Latin word for chalk?|Cretaceous|Jurassic|Triassic|Permian
+15|Which British prime minister also served as Chancellor of the Exchequer from 1924 to 1929?|Winston Churchill|Anthony Eden|Harold Macmillan|Alec Douglas-Home
+1|What is another name for the navel?|Belly button|Kneecap|Elbow|Earlobe
+2|Which keyboard key usually moves the cursor to the next form field?|Tab|Caps Lock|Escape|Shift
+3|Which large dog is famous for Alpine rescues?|Saint Bernard|Chihuahua|Poodle|Pug
+4|Which nickname is associated with Mumbai's Hindi film industry?|Bollywood|Hollywood|Broadway|West End
+5|Which skill would you learn in a culinary class?|Cooking|Dancing|Painting|Sailing
+6|Which of these sea creatures belongs to the phylum Porifera?|Sponge|Starfish|Octopus|Jellyfish
+7|Who steers a racing eight in rowing?|Coxswain|Bowler|Pitcher|Hooker
+8|Which inventor patented dynamite in 1867?|Alfred Nobel|Michael Faraday|Thomas Edison|James Watt
+9|Which two Titanic stars reunited in Revolutionary Road?|DiCaprio and Winslet|Pitt and Jolie|Hanks and Ryan|Gere and Roberts
+10|Which diarist recorded the Great Fire of London in 1666?|Samuel Pepys|Samuel Johnson|Charles Dickens|Geoffrey Chaucer
+11|Which Shakespeare play opens with the Duke of Gloucester reflecting on a winter of discontent?|Richard III|Richard II|Henry V|King Lear
+12|Which country shares the island of New Guinea with Indonesia?|Papua New Guinea|Timor-Leste|Brunei|Malaysia
+13|Which leader challenged the Roman general Aetius at the Catalaunian Plains in 451?|Attila|Alaric|Hannibal|Odoacer
+14|Which film producer inspired the first names of Sheldon and Leonard in The Big Bang Theory?|Sheldon Leonard|Leonard Nimoy|Sheldon Harnick|Leonard Bernstein
+15|Which writer coined serendipity in a letter about three princes in 1754?|Horace Walpole|Jonathan Swift|Thomas More|John Milton
+1|What does the H in Britain's NHS stand for?|Health|Home|House|Help
+2|What did Cinderella lose as she left the ball?|Glass slipper|Crown|Scarf|Necklace
+3|Where do arriving air passengers normally collect checked bags?|Baggage carousel|Cockpit|Boarding gate|Control tower
+4|Which object is designed to open a door lock?|Key|Coin|Comb|Brush
+5|Which tool appears alongside a sickle on the former Soviet flag?|Hammer|Saw|Drill|Axe
+6|Which toy line features vehicles that turn into robots?|Transformers|Hot Wheels|Barbie|Play-Doh
+7|Someone described as loquacious tends to do what?|Talk a lot|Sleep deeply|Walk slowly|Forget names
+8|Which branch of medicine concerns pregnancy and childbirth?|Obstetrics|Dermatology|Neurology|Cardiology
+9|What long striped accessory was a hallmark of Tom Baker's Doctor Who costume?|Scarf|Tie|Belt|Cape
+10|Which religious observance involves fasting from dawn to sunset for a lunar month?|Ramadan|Lent|Advent|Hanukkah
+11|Which island group, just off Florida, includes Bimini?|Bahamas|Bermuda|Cayman Islands|Azores
+12|Which London landmark was completed in 1894 after eight years of construction?|Tower Bridge|St Paul's Cathedral|The Shard|London Eye
+13|Which cetacean is a toothed whale rather than a baleen whale?|Sperm whale|Blue whale|Fin whale|Humpback whale
+14|Who became the first British politician to hold all four Great Offices of State?|James Callaghan|Harold Wilson|Margaret Thatcher|Edward Heath
+15|Which pirate died in a 1718 battle near Ocracoke Island?|Blackbeard|Captain Kidd|Henry Morgan|Calico Jack

@@ -38,8 +38,13 @@ private val Nickel = Brush.horizontalGradient(listOf(Color(0xFF435375), White, C
 internal fun StudioStage(award: AwardMotion?) {
     val lights = LocalLights.current
     val image = ImageBitmap.imageResource(R.drawable.intro_frame)
-    val filter = emblemFilter()
-    val treeWidth = 183.u
+    val targetFilter = emblemFilter()
+    // Keep the fade alive across REVEAL -> ASK/MOVE, even on the short first cues.
+    val tier = lights == Lighting.BLUE || lights == Lighting.VIOLET || lights == Lighting.ULTRAMARINE
+    val recovery = animateFloatAsState(if (lights == Lighting.EMERALD) 0f else 1f,
+        if (tier) tween(720, easing = FastOutSlowInEasing) else snap(), label = "Stage lights")
+    val sky = ImageBitmap.imageResource(R.drawable.studio_sky)
+    val ladder = treeWidth
     val panelHeight = 272.u
     val controls = 160.u
     val insets = stageInsets()
@@ -48,16 +53,26 @@ internal fun StudioStage(award: AwardMotion?) {
     Canvas(Modifier.fillMaxSize().semantics { contentDescription = "Quiz stage" }) {
         val wide = award?.wide ?: 0f
         val h = size.height
-        val w = insets.width(size.width, treeWidth.roundToPx(), wide)
+        val w = insets.width(size.width, ladder.roundToPx(), wide)
         val cx = w / 2 - insets.left * wide
         val header = (h - panelHeight.toPx()).coerceIn(.24f*h, .39f*h)
         val floor = header + (.60f*h - header)*wide
-        val radius = minOf(header*.377f, w*.083f) * (1f - wide*.14f)
-        val logoY = header*.445f + wide*(h*.285f - header*.445f)
-        val led = lights.line
-        val glow = lights.glow
-        val ambient = if (dark) .32f else 1f
-        val band = minOf(w*.147f, radius*1.86f)
+        val deckY = floor - h*.02f
+        val depth = h*(.082f+.047f*wide)
+        val backEdge = deckY - depth
+        // Keep the rig and monitors fixed when fitting the logo to the rear screen.
+        val rig = minOf(header*.377f, w*.083f) * (1f - wide*.14f)
+        val band = minOf(w*.147f, rig*1.86f)
+        val strip = h*.026f
+        val screenHalf = band - strip*.66f
+        val logoY = backEdge*.5f
+        // Zoom with the jackpot camera while keeping clear of the floor and both LED strips.
+        val radius = minOf(logoY*.78f, screenHalf*.86f, rig*(.74f + .62f*wide))
+        val t = if (tier) recovery.value else 1f
+        val led = lerp(Lighting.EMERALD.line, lights.line, t)
+        val glow = lerp(Lighting.EMERALD.glow, lights.glow, t)
+        val ambient = if (dark) 1f - .68f*t else 1f
+        val filter = if (t == 1f) targetFilter else lights.filter(t)
         val chair = minOf(w/2 - controls.toPx() - h*.064f, w*.202f)
             .coerceAtLeast(w*.17f) * (1f - wide*.14f)
         val unit = minOf(h/400, header/127, w/610) * (1f - wide*.18f)
@@ -68,6 +83,16 @@ internal fun StudioStage(award: AwardMotion?) {
         drawRect(Blackout, bleed, full)
         drawRect(Brush.radialGradient(listOf(glow.copy(.74f*ambient), glow.copy(.18f*ambient),
             Color.Transparent),Offset(cx,logoY),w*.61f), bleed, full)
+        translate(cx-band,0f) {
+            inset(0f,0f,size.width-2*band,size.height-floor) { starField(sky,filter) }
+        }
+        // Composite the logo and the lower wash into the screen before drawing the set.
+        clipRect(cx-screenHalf, 0f, cx+screenHalf, floor) {
+            for (side in listOf(-1f,1f)) {
+                uplight(cx + side*radius*.56f, backEdge, radius*.75f, led)
+            }
+            medallion(image, filter, led, Offset(cx,logoY),radius)
+        }
         // A ring of stepped audience galleries, ribbed walls and lit aisle edges.
         for (s in listOf(-1f,1f)) {
             fun x(f: Float) = cx + s*w*f
@@ -90,20 +115,17 @@ internal fun StudioStage(award: AwardMotion?) {
             val lampX = cx + s*band
             drawRect(Brush.horizontalGradient(listOf(Color.Transparent,led.copy(.52f),Color.Transparent),
                 lampX-h*.088f,lampX+h*.088f),Offset(lampX-h*.088f,0f),Size(h*.176f,floor))
-            val strip = h*.026f
             drawRect(Blackout, Offset(lampX-strip*.66f,0f),Size(strip*1.32f,floor))
             val count = max(12,(floor/(h*.009f)).roundToInt())
             val step = floor/count
             repeat(count) { i ->
                 drawRect(led,Offset(lampX-strip/2, i*step),Size(strip,step*.79f))
-                drawRect(White.copy(if (dark) .14f else .46f),Offset(lampX-strip*.15f,i*step),
+                drawRect(White.copy(if (dark) .46f - .32f*t else .46f),Offset(lampX-strip*.15f,i*step),
                     Size(strip*.3f,step*.79f))
             }
             drawLine(led, Offset(lampX-strip*.64f,0f), Offset(lampX-strip*.64f,floor),h*.0016f)
             drawLine(led, Offset(lampX+strip*.64f,0f), Offset(lampX+strip*.64f,floor),h*.0016f)
         }
-        val deckY = floor - h*.02f
-        val depth = h*(.082f+.047f*wide)
         val deckR = w*(.53f-.136f*wide)
         // Dark risers separate the lit elliptical lips. The outer apron enters the wide shot.
         for (i in 3 downTo 0) {
@@ -129,14 +151,12 @@ internal fun StudioStage(award: AwardMotion?) {
             drawRect(Brush.verticalGradient(listOf(led.copy(.42f),Color.Transparent),deckY,deckY+h*.19f),
                 Offset(x-h*.013f,deckY),Size(.026f*h,.19f*h))
             uplight(cx + s*chair, seatY-11*unit, 78*unit, led)
-            uplight(cx + s*radius*.50f, logoY+radius*1.13f, radius*.96f, led)
         }
-        medallion(image, filter, lights, Offset(cx,logoY),radius)
         for (s in listOf(-1f,1f)) {
             translate(cx+s*chair,seatY) {
                 scale(-s*unit,unit,Offset.Zero) { hotSeat(led) }
             }
-            val monitorX = (band + radius)*.5f
+            val monitorX = (band + rig)*.5f
             translate(cx + s*monitorX,seatY) {
                 scale(s*unit,unit,Offset.Zero) { terminal(led) }
             }
@@ -148,24 +168,27 @@ internal fun StudioStage(award: AwardMotion?) {
         }
     }
 
-    // Pulse only the small lamp heads and their beams, without redrawing the set or the GIF.
     val cycle = if (jackpot) rememberInfiniteTransition(label="rig").animateFloat(
         initialValue=0f, targetValue=1f, animationSpec=infiniteRepeatable(tween(1300,easing=LinearEasing)),
         label="alternating lamps") else null
     Canvas(Modifier.fillMaxSize().graphicsLayer()) {
         val wide = award?.wide ?: 0f
-        val w = insets.width(size.width, treeWidth.roundToPx(), wide)
+        val w = insets.width(size.width, ladder.roundToPx(), wide)
         val h = size.height
-        val led = lights.line
         val beat = cycle?.value ?: 0f
+        val t = if (tier) recovery.value else 1f
+        val base = lerp(Lighting.EMERALD.line, lights.line, t)
         for (s in listOf(-1f,1f)) {
             repeat(8) { i ->
                 val x = w*(.5f+s*(.175f+i*.043f)) - insets.left * wide
                 val y = h*(.012f + wide*(.045f + .045f*i/7))
                 val lamp = Offset(x,y)
+                val chase = award?.chase(i) ?: 0f
+                val led = lerp(base, Color(0xFFBDFFD6),chase)
                 val power = when {
+                    award?.green == true && award.clock.value in 140f..1250f -> .22f + .78f*chase
                     jackpot -> .18f + .82f * (.5f+.5f*cos(2f*PI.toFloat()*beat + i*PI.toFloat() + s*.55f))
-                    dark -> .24f
+                    dark -> .78f - .54f*t
                     else -> .78f
                 }
                 val beam = Path().apply {

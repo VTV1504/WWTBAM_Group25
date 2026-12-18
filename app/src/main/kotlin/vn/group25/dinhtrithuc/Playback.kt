@@ -16,7 +16,7 @@ import androidx.media3.exoplayer.analytics.AnalyticsListener
 import kotlinx.coroutines.delay
 
 @Composable
-internal fun Playback(studio: Studio, foreground: Boolean, canAdvance: Boolean) {
+internal fun Playback(studio: Studio, foreground: Boolean) {
     val mix = Soundtrack.mix(studio.game)
     val gain = if (studio.muted) 0f else 1f
     // Independent slots keep the background decoder alive across effects and dialog changes.
@@ -24,13 +24,13 @@ internal fun Playback(studio: Studio, foreground: Boolean, canAdvance: Boolean) 
         Track(mix.music, foreground && !mix.pauseMusic, gain * mix.musicVolume, loop = true)
     }
     if (mix.effect != null) {
-        Track(mix.effect, foreground, gain * mix.effectVolume, loop = false, studio = studio, canAdvance = canAdvance)
+        Track(mix.effect, foreground, gain * mix.effectVolume, loop = false, studio = studio)
     }
 }
 
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, studio: Studio? = null, canAdvance: Boolean = true) {
+private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, studio: Studio? = null) {
     val context = LocalContext.current.applicationContext
     val player = remember(path) { ExoPlayer.Builder(context, QuizRenderers(context, loop)).build() }
     var ended by remember(player) { mutableStateOf(false) }
@@ -102,7 +102,7 @@ private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, stu
         player.volume = gain
         player.playWhenReady = active
     }
-    if (studio != null) MonitorTrack(studio, player, active && canAdvance, ended)
+    if (studio != null) MonitorTrack(studio, player, active, ended)
 }
 
 @Composable
@@ -111,22 +111,10 @@ private fun MonitorTrack(studio: Studio, player: Player, active: Boolean, ended:
     LaunchedEffect(player, active, ended, g.phase, g.number, g.help) {
         if (!active) return@LaunchedEffect
         if (ended) {
-            val current = studio.game
-            if (current.phase != g.phase || current.number != g.number || current.help != g.help)
-                return@LaunchedEffect
-            when (g.phase) {
-                Phase.HELP -> if (g.help == Help.HALF) studio.next() else studio.tick(0, true)
-                Phase.INTRO, Phase.LOADING, Phase.MOVE, Phase.LOCKED, Phase.REVEAL -> studio.next()
-                else -> Unit
-            }
+            studio.effectEnded(g.phase, g.number, g.help)
         } else if (g.phase == Phase.LOADING) {
             while (true) {
                 if (player.duration > 0) studio.updateLoading(player.currentPosition.toInt(), player.duration.toInt())
-                delay(80)
-            }
-        } else if (g.phase == Phase.HELP && g.help != Help.HALF) {
-            while (!studio.canClose) {
-                studio.tick(player.currentPosition.toInt())
                 delay(80)
             }
         }

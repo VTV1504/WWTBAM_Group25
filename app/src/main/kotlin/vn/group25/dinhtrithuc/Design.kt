@@ -20,7 +20,7 @@ import androidx.compose.ui.text.font.*
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.*
 import kotlin.math.*
-import kotlin.random.Random
+
 
 val LocalScale = staticCompositionLocalOf { 1f }
 val Int.u: Dp @Composable get() = (this * LocalScale.current).dp
@@ -37,7 +37,7 @@ val Honey = Brush.verticalGradient(listOf(Color(0xFFFFECAC), Color(0xFFFFB337)))
 val Steel = Brush.verticalGradient(0f to Color.White, .32f to Color(0xFF9DAFD4),
     .48f to Color(0xFFF5FAFF), .68f to Color(0xFF7788B5), 1f to Color(0xFFD5E8FF))
 
-private val moneyFace = FontFamily(Font(R.font.copperplate_cc, FontWeight.Bold))
+internal val moneyFace = FontFamily(Font(R.font.copperplate_cc, FontWeight.Bold))
 private val bodyFace = FontFamily(Font(R.font.dejavu_sans), Font(R.font.dejavu_bold, FontWeight.Bold))
 private val moneyPattern = Regex("\\$[0-9,]+(?: MILLION)?")
 private val LocalLettering = staticCompositionLocalOf<Map<String,String>> { emptyMap() }
@@ -117,6 +117,7 @@ enum class Lighting(val glow: Color, val line: Color, val mix: FloatArray) {
     VIOLET(Color(0xFF6622A3), Color(0xFFE195FF), floatArrayOf(1.35f,.85f,1.46f)),
     ULTRAMARINE(Color(0xFF19228D),Color(0xFF586BFF),floatArrayOf(.84f,.92f,1.54f)),
     GOLD(Color(0xFFAD5806),Color(0xFFFFD451),floatArrayOf(1.75f,1.22f,.43f)),
+    EMERALD(Color(0xFF008549),Color(0xFF49FF90),floatArrayOf(.52f,1.65f,.64f)),
     RED(Color(0xFFA00720),Color(0xFFFF3344),floatArrayOf(1.6f,.58f,.6f));
 
     companion object {
@@ -132,35 +133,21 @@ val LocalLights = staticCompositionLocalOf { Lighting.BLUE }
 @Composable
 fun LobbyStage() {
     val lights = LocalLights.current
-    Canvas(Modifier.fillMaxSize().background(Color(0xFF010314))) {
-        val w = size.width
-        val h = size.height
-        val c = Offset(w*.5f,h*.39f)
-        drawRect(Brush.radialGradient(listOf(lights.glow, Color(0xFF080A32), Color(0xFF010314)), c, w*.65f))
-        val rand = Random(25)
-        repeat(122) {
-            drawCircle(White.copy(alpha = rand.nextFloat()*.42f), h*(.0005f + rand.nextFloat()*.0014f),
-                Offset(rand.nextFloat()*w, rand.nextFloat()*h*.82f))
-        }
-        for (side in listOf(-1f,1f)) {
-            fun x(d: Float) = w*(.5f + side*d)
-            for (i in 0..5) {
-                val a = .18f + .062f*i
-                polygon(lights.line.copy(alpha = .055f), x(a),0f,x(a+.009f),0f,x(a-.04f),h*.85f,x(a-.39f),h*.85f)
-                val lamp = Offset(x(a),.018f*h)
-                drawCircle(Brush.radialGradient(listOf(White.copy(.86f),lights.line.copy(.45f),Color.Transparent),
-                    lamp,h*.065f),h*.065f,lamp)
-                drawCircle(White,h*.005f,lamp)
-            }
-        }
-        repeat(18) { i ->
-            rotate(i*10f, c) {
-                drawOval(lights.line.copy(.108f),c-Offset(.62f*w,.15f*h),Size(1.24f*w,.3f*h),style=Stroke(.002f*h))
-            }
-        }
-        repeat(6) { i ->
-            drawOval(lights.line.copy(if (i==1) .55f else .19f), Offset(-w*.07f,h*(.74f+i*.039f)),
-                Size(w*1.14f,h*.35f),style=Stroke(h*.003f))
+    val sky = ImageBitmap.imageResource(R.drawable.studio_sky)
+    val filter = emblemFilter()
+    Canvas(Modifier.fillMaxSize()) {
+        starField(sky, if (lights == Lighting.BLUE) null else filter)
+    }
+}
+
+// Sample only the star field outside the supplied anniversary badge.
+internal fun DrawScope.starField(sky: ImageBitmap, tint: ColorFilter?) {
+    val half = (size.width / 2).roundToInt()
+    val height = size.height.roundToInt()
+    for (side in 0..1) {
+        scale(if (side == 0) 1f else -1f, 1f, center) {
+            drawImage(sky, srcOffset = IntOffset.Zero, srcSize = IntSize(560,1080),
+                dstSize = IntSize(half+1,height), colorFilter = tint)
         }
     }
 }
@@ -169,11 +156,13 @@ fun LobbyStage() {
 @Composable
 internal fun emblemFilter(): ColorFilter {
     val lights = LocalLights.current
-    return remember(lights) {
-        val (r,g,b) = lights.mix
-        ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(
-            r,0f,0f,0f,0f, 0f,g,0f,0f,0f, 0f,0f,b,0f,0f, 0f,0f,0f,1f,0f)))
-    }
+    return remember(lights) { lights.filter() }
+}
+
+internal fun Lighting.filter(progress: Float = 1f): ColorFilter {
+    fun channel(i: Int) = androidx.compose.ui.util.lerp(Lighting.EMERALD.mix[i],mix[i],progress)
+    return ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(
+        channel(0),0f,0f,0f,0f, 0f,channel(1),0f,0f,0f, 0f,0f,channel(2),0f,0f, 0f,0f,0f,1f,0f)))
 }
 
 @Composable
@@ -182,15 +171,15 @@ fun Emblem(modifier: Modifier) {
     val image = ImageBitmap.imageResource(R.drawable.intro_frame)
     val filter = emblemFilter()
     Canvas(modifier.aspectRatio(1f).semantics { contentDescription = "Who Wants to Be a Millionaire" }) {
-        medallion(image, filter, lights, center, size.minDimension/2)
+        medallion(image, filter, lights.line, center, size.minDimension/2)
     }
 }
 
-internal fun DrawScope.medallion(image: ImageBitmap, filter: ColorFilter, lights: Lighting,
+internal fun DrawScope.medallion(image: ImageBitmap, filter: ColorFilter, line: Color,
                                 point: Offset, r: Float) {
     translate(point.x - r, point.y - r) {
         val center = Offset(r,r)
-        drawCircle(Brush.radialGradient(listOf(lights.line,Color.Transparent), center,r*1.34f),r*1.34f)
+        drawCircle(Brush.radialGradient(listOf(line,Color.Transparent), center,r*1.34f),r*1.34f)
         val crop = Path().apply { addOval(Rect(center, r*.965f)) }
         clipPath(crop) {
             drawImage(image, srcOffset=IntOffset(411,126), srcSize=IntSize(468,468),
@@ -198,16 +187,16 @@ internal fun DrawScope.medallion(image: ImageBitmap, filter: ColorFilter, lights
                 filterQuality = FilterQuality.High)
         }
         drawCircle(Steel,r*.966f,center,style=Stroke(r*.014f))
-        drawCircle(lights.line.copy(.73f),r*.999f,center,style=Stroke(r*.006f))
+        drawCircle(line.copy(.73f),r*.999f,center,style=Stroke(r*.006f))
     }
 }
 
 @Composable
-fun Modal(title: String, close: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+fun Modal(title: String, close: () -> Unit, width: Int = 475, content: @Composable ColumnScope.() -> Unit) {
     Box(Modifier.fillMaxSize().background(Color(0xC004071B)).clickable(
         interactionSource = null, indication = null, onClick = close), Alignment.Center) {
         val shape = RoundedCornerShape(20.u)
-        Column(Modifier.width(475.u).heightIn(max = 380.u).enterPanel().clip(shape).background(Panel)
+        Column(Modifier.width(width.u).heightIn(max = 380.u).enterPanel().clip(shape).background(Panel)
             .border(1.dp, Rim, shape).clickable(interactionSource = null, indication = null) {}
             .verticalScroll(rememberScrollState()).padding(22.u),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.u)) {

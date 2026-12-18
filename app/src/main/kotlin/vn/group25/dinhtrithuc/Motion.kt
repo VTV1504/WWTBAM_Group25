@@ -7,7 +7,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 
 // A timer tick, a new draft or a dialog keeps the stage in place.
 internal val Phase.scene: Phase get() = when (this) {
-    Phase.CONFIRM, Phase.WALK, Phase.HELP, Phase.LOCKED, Phase.REVEAL -> Phase.ASK
+    Phase.MOVE, Phase.PING, Phase.WALK_REVEAL, Phase.CONFIRM, Phase.WALK, Phase.HELP, Phase.LOCKED, Phase.REVEAL -> Phase.ASK
     else -> this
 }
 
@@ -70,17 +70,29 @@ internal fun Modifier.approach(time: State<Float>, row: Int) = graphicsLayer {
     rotationX = 15f * (1f - depth)
 }
 
-// One clock for the answer, award, money tree and camera. Keep a visible beat
-// for the prize even when a short SFX ends early or the player taps Back.
+// The Q1–4 clip runs for 2.04 s. Fit the same sequence into that shorter track.
+internal const val PRIZE_START = 1480
+internal const val PRIZE_HOLD = PRIZE_START + 950
+internal const val PRIZE_EXIT = PRIZE_HOLD + 2000
+internal const val AWARD_END = PRIZE_EXIT + 490
+
 internal class AwardMotion(val clock: State<Float>, val jackpot: Boolean) {
     private fun progress(start: Int, duration: Int) =
         ((clock.value - start) / duration).coerceIn(0f, 1f)
-    val exit get() = FastOutSlowInEasing.transform(progress(460, 390))
-    val prize get() = LinearOutSlowInEasing.transform(progress(850, 460))
-    val tree get() = if (jackpot) FastOutSlowInEasing.transform(progress(1830, 760)) else 0f
-    val wide get() = if (jackpot) FastOutSlowInEasing.transform(progress(1830, 1660)) else 0f
-    val showingPrize by derivedStateOf { clock.value >= 850 }
-    val ready by derivedStateOf { clock.value >= if (jackpot) 3490 else 1880 }
+    val green by derivedStateOf { !jackpot && clock.value < PRIZE_EXIT }
+    val yellow by derivedStateOf { clock.value < 1250 && (clock.value / 220).toInt() % 2 == 1 }
+    fun chase(index: Int): Float {
+        if (jackpot) return 0f
+        val t = clock.value - 140 - (7 - index) * 95
+        return (1f - kotlin.math.abs(t - 210f) / 210f).coerceIn(0f,1f)
+    }
+    val exit get() = FastOutSlowInEasing.transform(progress(1100, 380))
+    val prize get() = LinearOutSlowInEasing.transform(progress(PRIZE_START, if (jackpot) 1700 else 950))
+    val fade get() = if (jackpot) 0f else FastOutSlowInEasing.transform(progress(PRIZE_EXIT, 490))
+    val tree get() = if (jackpot) FastOutSlowInEasing.transform(progress(3160, 760)) else 0f
+    val wide get() = if (jackpot) FastOutSlowInEasing.transform(progress(3160, 1660)) else 0f
+    val showingPrize by derivedStateOf { clock.value >= PRIZE_START }
+    val ready by derivedStateOf { clock.value >= if (jackpot) 4820 else AWARD_END }
     val treeGone by derivedStateOf { tree >= 1f }
 }
 
@@ -88,10 +100,11 @@ internal class AwardMotion(val clock: State<Float>, val jackpot: Boolean) {
 internal fun rememberAward(g: Game): AwardMotion? {
     val final = g.finish == Finish.JACKPOT
     if (!final && (g.phase != Phase.REVEAL || !g.correct)) return null
-    val duration = if (g.number == 15) 3490 else 1880
+    val duration = if (g.number == 15) 4820 else AWARD_END
     val clock = remember(g.number, final) { Animatable(if (final) duration.toFloat() else 0f) }
     LaunchedEffect(clock) {
-        if (!final) clock.animateTo(duration.toFloat(), tween(duration, easing = LinearEasing))
+        val playbackMs = if (g.number <= 4) 2040 else duration
+        if (!final) clock.animateTo(duration.toFloat(), tween(playbackMs, easing = LinearEasing))
     }
     return remember(clock) { AwardMotion(clock.asState(), g.number == 15) }
 }

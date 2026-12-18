@@ -22,6 +22,16 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 class MainActivity : ComponentActivity() {
     private val studio by viewModels<Studio>()
 
+    override fun onStart() {
+        super.onStart()
+        studio.setVisible(true)
+    }
+
+    override fun onStop() {
+        studio.setVisible(false)
+        super.onStop()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -57,7 +67,6 @@ class MainActivity : ComponentActivity() {
 fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
     val g = studio.game
     val award = rememberAward(g)
-    val canAdvance = award?.ready != false
     var settings by remember { mutableStateOf(false) }
     val owner = LocalLifecycleOwner.current
     var foreground by remember { mutableStateOf(false) }
@@ -72,27 +81,36 @@ fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
         if (settings) settings = false
         else when (g.phase) {
             Phase.ASK -> studio.walk()
-            Phase.LOADING -> Unit
-            Phase.REVEAL -> if (canAdvance) studio.next()
-            Phase.WALK, Phase.CONFIRM, Phase.HELP, Phase.RULES -> studio.cancel()
+            Phase.PING -> Unit
+            Phase.LOADING -> if (studio.online) studio.reset()
+            Phase.REVEAL -> if (!g.correct) studio.next()
+            Phase.HELP -> studio.backFromHelp()
+            Phase.WALK, Phase.CONFIRM, Phase.RULES -> studio.cancel()
             else -> studio.next()
         }
     }
     BoxWithConstraints(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black)) {
         val lights = when {
+            award?.green == true -> Lighting.EMERALD
             award?.jackpot == true -> Lighting.GOLD
+            award != null -> Lighting.at(g.number + 1)
             (g.phase == Phase.REVEAL && !g.correct) || g.finish == Finish.LOST -> Lighting.RED
             else -> Lighting.at(g.number)
         }
         val scale = minOf(maxWidth.value / 800, maxHeight.value / 400).coerceIn(.58f,1.65f)
-        CompositionLocalProvider(LocalScale provides scale, LocalLights provides lights,
-            LocalPlayMedia provides media) {
+        CompositionLocalProvider(LocalScale provides scale, LocalLights provides lights) {
             if (g.phase.scene in listOf(Phase.HOME, Phase.RULES, Phase.LOADING, Phase.END) &&
                 g.finish != Finish.JACKPOT) LobbyStage()
-            if (media) Playback(studio, foreground, canAdvance)
-            BoxWithConstraints(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.displayCutout)
+            if (media) Playback(studio, foreground)
+            // The ladder owns the right inset. Its background and touch targets share
+            // the same coordinate system, including in reverse landscape.
+            val fullPanel = g.phase.scene == Phase.ASK || g.phase == Phase.RULES || g.finish == Finish.JACKPOT
+            val cutout = WindowInsets.displayCutout
+            val safeArea = if (fullPanel) cutout.only(WindowInsetsSides.Left + WindowInsetsSides.Vertical) else cutout
+            BoxWithConstraints(Modifier.fillMaxSize().windowInsetsPadding(safeArea)
                 .enterScene(if (g.finish == Finish.JACKPOT) Phase.ASK else g.phase.scene)) {
-                val safeScale = minOf(scale, maxWidth.value / 800)
+                val extra = if (fullPanel) panelInset else 0.u
+                val safeScale = minOf(scale, (maxWidth - extra).value / 800)
                 CompositionLocalProvider(LocalScale provides safeScale) {
                     Typography {
                         when (g.phase) {
@@ -101,10 +119,18 @@ fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
                             Phase.RULES -> Rules(studio)
                             Phase.LOADING -> Column(Modifier.align(androidx.compose.ui.Alignment.Center),
                                 horizontalAlignment=androidx.compose.ui.Alignment.CenterHorizontally) {
-                                Emblem(Modifier.size(192.u))
+                                Emblem(Modifier.size(if (studio.online) 134.u else 192.u))
                                 Spacer(Modifier.height(20.u))
                                 Label("Welcome to the hot seat!",22,Gold,true)
-                                Label(if (studio.online) "Preparing online questions…" else "Loading questions…")
+                                if (studio.online) {
+                                    Label("Gemma · ${studio.prepared}/15 questions ready",17,Ice,true)
+                                    Label(studio.preparationError ?: "Searching Wikipedia and checking three difficulty levels. Allow 1–2 minutes.",13)
+                                    Row(horizontalArrangement=Arrangement.spacedBy(10.u)) {
+                                        Action("Main menu",onClick=studio::reset)
+                                        if (studio.preparationError != null && studio.ready)
+                                            Action("Retry",primary=true,onClick=studio::prepareOnline)
+                                    }
+                                } else Label("Loading questions…")
                                 Spacer(Modifier.height(14.u))
                                 Box(Modifier.width(256.u).height(5.u).background(Ink)) {
                                     Box(Modifier.fillMaxHeight().fillMaxWidth(studio.loadingProgress).background(Honey))

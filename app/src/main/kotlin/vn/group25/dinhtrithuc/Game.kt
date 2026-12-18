@@ -27,20 +27,41 @@ data class Question(val text: String, val options: List<String>, val correct: In
     }
 }
 
-fun newDeck(lines: List<String>, random: Random = Random.Default): List<Question> {
-    val groups = lines.filter { it.isNotBlank() }.map { it.split('|') }.groupBy { it.first().toInt() }
-    return (1..15).map { number ->
-        val row = groups.getValue(number).random(random)
-        val choices = row.drop(2).shuffled(random)
-        Question(row[1], choices, choices.indexOf(row[2]))
+class QuestionBank(lines: List<String>) {
+    // The number in the file records the source slot, not a fixed slot in a new game.
+    private val tiers = List(3) { mutableListOf<Question>() }
+
+    init {
+        val seen = mutableSetOf<String>()
+        for (line in lines.filter(String::isNotBlank)) {
+            val fields = line.split('|').map(String::trim)
+            require(fields.size == 6)
+            val slot = fields[0].toInt()
+            require(slot in 1..15 && seen.add(fields[1].lowercase()))
+            val options = fields.drop(2)
+            require(options.distinctBy { it.lowercase() }.size == 4)
+            tiers[(slot - 1) / 5] += Question(fields[1], options, 0)
+        }
+        require(tiers.all { it.size >= 5 })
     }
+
+    fun draw(random: Random = Random.Default): List<Question> = tiers.flatMap { tier ->
+        tier.shuffled(random).take(5).map { seed ->
+            val choices = seed.options.shuffled(random)
+            seed.copy(options = choices, correct = choices.indexOf(seed.options[seed.correct]))
+        }
+    }
+
+    fun contains(text: String) = tiers.any { tier -> tier.any { it.text.equals(text, true) } }
 }
+
+fun newDeck(lines: List<String>, random: Random = Random.Default) = QuestionBank(lines).draw(random)
 
 enum class Help(val label: String, val track: String) {
     HALF("50:50", "50-50"), FRIEND("Phone-A-Friend", "Phone-A-Friend"),
     POLL("Ask The Audience", "Ask The Audience"), WISE("Three Wise Men", "Three Wise Men")
 }
-enum class Phase { INTRO, HOME, RULES, LOADING, MOVE, ASK, CONFIRM, LOCKED, REVEAL, HELP, WALK, END }
+enum class Phase { INTRO, HOME, RULES, LOADING, MOVE, ASK, CONFIRM, LOCKED, REVEAL, PING, HELP, WALK, WALK_REVEAL, END }
 enum class Finish { LOST, WALKED, JACKPOT }
 data class Advice(val votes: List<Int>, val ai: Boolean = false)
 
@@ -77,7 +98,8 @@ data class Game(
             else -> copy(phase = if (number >= 5) Phase.MOVE else Phase.ASK,
                 number = number + 1, removed = emptySet(), selected = null)
         }
-        Phase.WALK -> copy(phase = Phase.END, finish = Finish.WALKED)
+        Phase.WALK -> copy(phase = Phase.WALK_REVEAL)
+        Phase.WALK_REVEAL -> copy(phase = Phase.END, finish = Finish.WALKED)
         Phase.HELP -> copy(phase = Phase.ASK, help = null, advice = null)
         else -> this
     }
@@ -93,6 +115,10 @@ data class Game(
         Phase.HELP -> next()
         else -> this
     }
+
+    fun ping(h: Help) = if (phase == Phase.ASK && h !in used) copy(phase = Phase.PING, help = h) else this
+
+    fun resolvePing() = if (phase == Phase.PING) copy(phase = Phase.ASK, help = null).use(checkNotNull(help)) else this
 
     fun use(h: Help, random: Random = Random.Default): Game {
         if (phase != Phase.ASK || h in used) return this

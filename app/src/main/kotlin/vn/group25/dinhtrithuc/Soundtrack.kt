@@ -29,7 +29,7 @@ object Soundtrack {
     }
 
     fun earlyBed(g: Game) = g.number <= 5 && when (g.phase) {
-        Phase.ASK, Phase.CONFIRM, Phase.HELP, Phase.WALK -> true
+        Phase.ASK, Phase.CONFIRM, Phase.PING, Phase.HELP, Phase.WALK -> true
         Phase.REVEAL -> g.correct && g.number < 5
         else -> false
     }
@@ -41,7 +41,11 @@ object Soundtrack {
         Phase.MOVE -> move(g.number)
         Phase.LOCKED -> lock(g.number)
         Phase.REVEAL -> result(g.number, g.correct)
-        Phase.HELP -> "Others/Lifelines/${g.help!!.track}.mp3"
+        Phase.WALK_REVEAL -> "Others/Walk Away.mp3"
+        Phase.PING, Phase.HELP -> checkNotNull(g.help).track.let { name ->
+            val suffix = if (g.phase == Phase.PING) " Ping" else ""
+            "Others/Lifelines/$name/$name$suffix.mp3"
+        }
         Phase.END -> "Others/Session End.mp3"
         else -> cue(g.number)
     }
@@ -56,7 +60,7 @@ object Soundtrack {
     fun mix(g: Game): Mix = when {
         g.phase == Phase.INTRO -> Mix(null, INTRO)
         g.phase == Phase.HOME || g.phase == Phase.RULES -> Mix(MENU, null)
-        g.phase == Phase.HELP -> Mix(cue(g.number), track(g), .14f, pauseMusic = g.number > 5)
+        g.phase == Phase.PING || g.phase == Phase.HELP -> Mix(cue(g.number), track(g), .14f, pauseMusic = g.number > 5)
         g.phase == Phase.REVEAL && earlyBed(g) -> Mix(cue(g.number), track(g), .28f)
         g.phase == Phase.ASK || g.phase == Phase.CONFIRM || g.phase == Phase.WALK ->
             Mix(cue(g.number), null)

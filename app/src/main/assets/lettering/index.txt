@@ -9,18 +9,42 @@ bdd8.png	1/6
 56569923.png	10,000
 bdf1.png	100
 5d1ff657.png	11 of 15 correct
+170c94.png	11th
 621.png	12
+a9e9e94b.png	12 January
 b6fb6098.png	12 of 15 correct
 be2f.png	120
+3e2e584c.png	13 January
 10d6cad9.png	13 of 15 correct
+623.png	14
+d272c74d.png	14 January
 6ab2351a.png	14 of 15 correct
+be71.png	144
+1717d7.png	14th
+624.png	15
+66b7364e.png	15 January
 6b4d0e51.png	15 questions
+625.png	16
+171f59.png	16th
+627.png	18
+1726db.png	18th
+948ffb1b.png	19 August
+1722eb.png	1969
+172306.png	1975
+172321.png	1981
+172329.png	1989
+9c4e2243.png	2 September
 8a0fe8e9.png	2 of 15 correct
 c196.png	2/3
 63e.png	20
+d08b84f4.png	20 November
 642.png	24
+178c36.png	24th
+178ff7.png	25th
+1793b8.png	26th
 e3eb532a.png	3 of 15 correct
 65d.png	30
+17f53f.png	31st
 b6151097.png	4 lifelines
 3dc6bd6b.png	4 of 15 correct
 97a227ac.png	5 of 15 correct
@@ -29,96 +53,754 @@ b6151097.png	4 lifelines
 9ca50676.png	50:50 lifeline
 f17d91ed.png	6 of 15 correct
 6ba.png	60
+6be.png	64
 4b58fc2e.png	7 of 15 correct
 6de.png	75
+19aa52c9.png	8 September
 a534666f.png	8 of 15 correct
+6f9.png	81
 ff0fd0b0.png	9 of 15 correct
 717.png	90
+a8a83ac9.png	A bit and reins are normally used with which animal?
+aad231c1.png	A bullet
+a3794784.png	A cinema address
+95c5eea0.png	A cobbler traditionally works with which items?
+6676aebe.png	A drink ordered on the rocks is served with what?
+7cb4f26d.png	A fish bone
+a836b7bc.png	A future customer
+41e18062.png	A girl with the same parents as you is your what?
+7009535e.png	A performer's final work is often called a swan what?
+81ffb67b.png	A plot development
+54affc37.png	A printing press
+584dee0d.png	A running time
+83991643.png	A sewing machine
+360c73a1.png	A short-lived success is a flash in the what?
+1c5b758c.png	A splinter
+5a22b8b4.png	A ticket price
+aba6ea29.png	A tooth
+58df01b4.png	A traditional quill pen is made from what?
+7932b56c.png	A typewriter
+edc1a8e1.png	A woodblock
+3b3258c.png	AC/DC
 88455b55.png	AI questions
+1a1b456e.png	Aalborg
+74774f94.png	Aarhus
+1c241a64.png	Abraham
 1fce90cb.png	Abraham Ortelius
+abd749a8.png	Absolute value
+9cb48a4b.png	Accelerator
+a987d8ec.png	According to an English saying, love is what?
+e7e1b214.png	According to the Primary Chronicle, which ruler moved his seat to Kyiv in 882?
+a5ce528.png	Accordion
+34cede72.png	Acetic acid
+4e5c60a7.png	Achaemenid
+829e0f14.png	Aconcagua
+1ddf69a3.png	Acronym
+36c21fd7.png	Acute angle
+cb9d408b.png	Ada Lovelace
+22e377d4.png	Adam Dalgliesh
+3c2f0ee.png	Adder
+c38b51d6.png	Adriatic Sea
+74a35b78.png	Advent
+dbb7f05e.png	Aegean Sea
+74aaa240.png	Aegeus
+74bdc69a.png	Africa
+2236cbe6.png	African lungfish
 985dcd67.png	Agatha Christie
+74e4da90.png	Aikhal
+bae9875.png	Air force
+7b2e394c.png	Air pocket
+281e3666.png	Airship
+fd35b771.png	Akira Kurosawa
+47485b39.png	Aksumite
+28a553f0.png	Al Gore
+2c455c89.png	Alabama
+5bedf2fa.png	Alan Bennett
+750abbd6.png	Alaric
+750abfd3.png	Alaska
+3cc54efd.png	Albert Camus
+3da69c49.png	Albert Sabin
+bb6acba0.png	Albino Luciani
+cde9b3e2.png	Alec Douglas-Home
+438093a1.png	Alec Guinness
+49527a60.png	Alexander Blok
+ca52572e.png	Alexander Griboyedov
+da3c3fef.png	Alexander I
+6d4bbe3a.png	Alexander II
+893a647c.png	Alexander Pushkin
+e1b78ad9.png	Alexander Radishchev
+1c76d934.png	Alexander von Humboldt
+192f0dfe.png	Alexei Tolstoy
+132ef9e.png	Alfred Nobel
+44f9b96f.png	Alfred Wallace
+1f2f8e.png	Alps
+b1bba156.png	Altair is the brightest star in which constellation?
+4d26ac8e.png	Alternator
 2a0e7b89.png	Altimeter
+3c700c3.png	Amber
+c03eb1ab.png	Amber forms when which substance becomes fossilised?
+d97225ec.png	Ambiguous
+93e93598.png	Ambrosia
+eb4b93a2.png	Amphipods such as sand hoppers belong to which group?
+75210914.png	Amstel
+1a4a46b7.png	An icy dip
+2fb1920b.png	Anagram
+c733d3bf.png	Anatidae
+ec0206bf.png	Anatoly Karpov
+7527aed5.png	Anchor
+3c77ca5.png	Andes
+9ad7ab7c.png	Andreas Vesalius
+64f08024.png	Andrei Sakharov
+459544b3.png	Andrei Tarkovsky
+7528478d.png	Andrew
 184f26f.png	Anemometer
 75296656.png	Angara
+19fbc5ec.png	Angelo Roncalli
+75299a2a.png	Angola
+960aa248.png	Animal bone
+3c797b7.png	Ankle
+1f36c0.png	Anna
+655b7b78.png	Anna Akhmatova
+1f36c4.png	Anne
+101c7.png	Ant
+7162460f.png	Anthony Eden
+fe0a5c56.png	Antoine Lavoisier
+821b104a.png	Anton Chekhov
+8becae7d.png	Antonio Salieri
+f2e28bab.png	Antonio Stradivari
+3781a3b5.png	Any player
+5e3f98ac.png	Aphrodite
+7549b9af.png	Appeal
+166caf8e.png	Appeal of 17 July 1966
 3c89a66.png	April
+12086170.png	April Fools' Day
+86ffdff1.png	Aquarius
+755a2759.png	Aquila
+755f0cca.png	Arabia
 e6f94af3.png	Arabian Sea
+a1bf879f.png	Arachnids
+50271b2c.png	Arbitrator
+a6d7d39b.png	Archaeologist
+1424fbd5.png	Architect
+1425f587.png	Archivist
 34e2d0da.png	Arctic Ocean
+257c2d00.png	Areca palm
+1f44bf.png	Ares
+e2e5e4c7.png	Argentina
 3c95a95.png	Argon
+539a9ece.png	Argument (Luan)
+36fe49e0.png	Arizona
+372d17bd.png	Armenia
+1f45bd.png	Army
+3c983e9.png	Arrow
+198c9889.png	Arsène Lupin
+378fb895.png	Artemis
 ddbd4998.png	Arthur Conan Doyle
+98c9e8be.png	Artichoke
 d5cca852.png	Asaph Hall
+1f48ea.png	Asia
 669d77a.png	Ask The Audience
+ef4fdb92.png	Asterisk
+ef4fdb94.png	Asterism
+9a44ffda.png	Aston Martin
+59e6fba.png	Astronomer
+27162e5a.png	At standard pressure water boils at 80 degrees on which scale?
+757e7643.png	Athena
 757e7655.png	Athens
 8860b926.png	Atlantic Ocean
+16554a78.png	Atlantis
+3ca546b.png	Atlas
+7583f97d.png	Attila
 3e014e24.png	Audience
+3caabbb.png	Audit
+43cf6801.png	Augustus
+1f511a.png	Aunt
+8a89820e.png	Australian dollar
 3ca70f35.png	Austria
+75923e36.png	Autumn
+7597ad79.png	Avatar
+102d6.png	Awl
+102ee.png	Axe
+3cc2663.png	Axles
 e662e013.png	Azerbaijan
+75d661aa.png	Azores
+10195.png	BOB
+4e7efe95.png	Babylon
+ac7d93a1.png	Babylonian
 1f7904.png	Bach
 1f7907.png	Back
+7625c54f.png	Badger
 ffe165e6.png	Badminton
+c6b9aa60.png	Baggage carousel
+268ad69a.png	Baggage tag
+4ec8a4c7.png	Bahamas
+762819ac.png	Baikal
+1f79c2.png	Bail
+7628ee00.png	Bakery
+1f7a09.png	Baku
+4f0106bc.png	Balance
+76297b0e.png	Ballet
+33990f56.png	Ballet shoes
+4f060c0f.png	Balloon
+acdec110.png	Baltic Sea
+ea102a4.png	Bank of England
+36b6d41.png	Bankim Chandra
+4f249642.png	Banquet
+e08845f8.png	Barack Obama
+762c102b.png	Barbie
 d32ed38b.png	Barcelona
 e8169a2d.png	Barometer
+1d855cce.png	Bartolomeo Cristofori
+1f7af1.png	Base
+1f7aff.png	Bass
+4f6bdf2f.png	Bassoon
+1f7b1e.png	Bats
+f148eb14.png	Battleship
+765cc702.png	Beagle
+1f87d4.png	Bear
+765cf703.png	Beater
+3b67e852.png	Beefeaters
+d5607cc0.png	Beep beep
+1f8851.png	Bees
 e030a426.png	Beethoven
+9f2c9299.png	Before calling at Cherbourg, Titanic began its maiden voyage in which English port?
+5594519b.png	Begonia
+55d712e3.png	Belgium
+6e492871.png	Bella Akhmadulina
+b9f97adc.png	Belly button
+1f892b.png	Belt
+2b2e7c58.png	Ben Hogan
+d7f2710e.png	Benedict XV
+7662ae87.png	Bengal
+30390f12.png	Benjamin Harrison
+3d1a372.png	Bennu
+55f93417.png	Bentley
 b8d74148.png	Bering Strait
+766493c2.png	Berlin
+562e8514.png	Bermuda
+1f89df.png	Bern
 9153156c.png	Bernhard Riemann
+3d1b323.png	Berth
+d8388848.png	Bertolt Brecht
+1f9781.png	Biga
+7b0b1fd3.png	Biography
+5d0d93d5.png	Bishkek
+769d57dd.png	Bishop
+5d100108.png	Bismuth
+3d387cb.png	Bison
 f6ee96a5.png	Bjornstjerne Bjornson
+3d49fdf.png	Black
 c6c3686e.png	Black Sea
+245e7342.png	Black beans
+1553d6b1.png	Blackbeard
+c6e1ea2e.png	Blackburn
+16472784.png	Blacksmith
+3d4bf35.png	Blind
+76c5e20a.png	Blonde
 1fa47a.png	Blue
+1de5a203.png	Blue whale
+ebcaa396.png	Bluebells
+6c5c368.png	Bo Diddley
+1fad5e.png	Boar
+f9e51b0f.png	Boarding gate
+f9e93255.png	Boarding pass
+948cae25.png	Boat-shaped Adjarian khachapuri is a speciality of which country?
+60ffb70f.png	Bob Dole
+989a604e.png	Bobby Fischer
+3d613ce.png	Bogey
+54945819.png	Bollywood
+75883865.png	Bolshoi Theatre
+1faeb5.png	Bolt
+1faee4.png	Bone
+7b620956.png	Bookmark
+f136acc1.png	Bookshelf
+76f16bfa.png	Borgia
+24b43308.png	Boris Pasternak
+fe0877ba.png	Borovitskaya
 827d0a4b.png	Bosporus
+76f211ed.png	Boston
+835debf6.png	Botanist
+845f8ba9.png	Botswana
+5949ac80.png	Bottle brush
+676b41b7.png	Bourbon
+105aa.png	Bow
+76f3c42f.png	Bowler
+9218332a.png	Bowler hat
+6784d0a0.png	Bowling
+76f42e57.png	Boxing
+7713fc7d.png	Brahms
 3d75ad6.png	Brain
+3d75b0b.png	Brake
+256b5f0.png	Branches
+3d75c11.png	Brass
+fc16d6d.png	Bratislava
+721c4fe6.png	Braveheart
+77143f8c.png	Brazil
+7715b46d.png	Breast
+6ba8ebc2.png	Breslau
+1fb98c.png	Brie
+ac6d75ec.png	Brigitte Bardot
+6be1dd72.png	Brittle
+1984094d.png	Broadway
+6c3312d2.png	Bromine
+771a71ba.png	Bronze
+3d7901d.png	Broom
+3d79116.png	Brown
+6c37b0b2.png	Brownie
+78b9f5b5.png	Bruce Willis
+771d292e.png	Brunch
+771d296d.png	Brunei
+3d7a71a.png	Brush
+24c55367.png	Brussels
+773f36d4.png	Buckle
+c2cf7678.png	Buddy Holly
+70cf8c13.png	Buffers
+77408062.png	Buffet
 f8e202b3.png	Built-in simulation
+1fc533.png	Bull
+b9877080.png	Buoyancy
+10660.png	Bus
+719381b3.png	Butcher
+77471220.png	Butter
+77471352.png	Button
+871.png	CT
+107a4.png	Cab
+835a9b01.png	Cabbage
+835dfa38.png	Cabinet
+3dddd1b.png	Cakes
 83e81a2c.png	Calcium
+32f54722.png	Calculator
+f9395f5e.png	Calendar
+e441c458.png	Calico Jack
+56f3e2d8.png	California
+f96ecfde.png	Caligula
+b611aa70.png	Calligrapher
+d93cb394.png	Camden Town
+3dde496.png	Camel
+77deaf45.png	Camera
+b8ae21.png	Camille Saint-Saëns
 83e583eb.png	Can Tho
 77df12ee.png	Canada
 3a54db4e.png	Cancel download
+77df1f2d.png	Candle
+8404c6e6.png	Candles
+77df43ec.png	Cannes
+77df451d.png	Cannon
 f0b7614e.png	Capacitance
+1feef3.png	Cape
+da65b3c7.png	Capitol Hill
+1519730a.png	Caps Lock
+84281304.png	Captain
+49a5ce1a.png	Captain Kidd
+668ad9cf.png	Captain Singleton
+107b4.png	Car
+e408fa0d.png	Carabinieri
 ea2efb29.png	Carbon dioxide
+fb8ff139.png	Carbon paper
+664b3e63.png	Carbon-14
+7b3e1256.png	Carboniferous
+843d19b9.png	Cardiff
+c2d79b0b.png	Cardiology
 f9c6988b.png	Carl Friedrich Gauss
+8733ff47.png	Carl Linnaeus
+778f7873.png	Carlsberg
+7a757b97.png	Carnivora
+7da33d1c.png	Carpenter
+77e125a3.png	Carrot
+8134d66c.png	Cartographer
+9af78c61.png	Cary Grant
 f3026faa.png	Caspian Sea
+b7a9c1bd.png	Casserole
+77e1a118.png	Castle
+107b6.png	Cat
+ce39ec49.png	Catalogue
 76d30c99.png	Catalytic activity
+6a8f038.png	Catapult
+d94dbf8d.png	Catherine Deneuve
+918427ca.png	Catherine I
+9f00d1bf.png	Catherine II
+1fef7d.png	Cats
+8731fdc.png	Caucasus
+8474276a.png	Cavalry
+a66d8d7d.png	Cayman Islands
+3df93d3.png	Cedar
 3dfb32d.png	Cello
+7817b6a5.png	Census
+1830bda0.png	Centre forward
+51458783.png	Centurion
+3dfc8de.png	Ceres
+d7c8e977.png	Certificate
+3e0e6fb.png	Chalk
+5931063f.png	Chamonix
 da9d3e0e.png	Change answer
+ef92729e.png	Charles Aznavour
+88edd103.png	Charles Darwin
+a19a30c1.png	Charles Dickens
 6f341446.png	Charles Hermite
+d549ba1c.png	Charles X
 dca8f6ee.png	Charles de la Vallee Poussin
+204cffcf.png	Charlie Chaplin
+d54e53cc.png	Charlotte
+13cfe85a.png	Charlotte Brontë
+9ee18a40.png	Charlton Heston
+8f45fceb.png	Charter
+783c1264.png	Chaser
+5f74875d.png	Check in
+783da88b.png	Checks
+783db0e6.png	Cheers
+2007e6.png	Chef
+8f7b0084.png	Chekhov
+604c2817.png	Cherries
+783de1b9.png	Cherry
+72d52cf4.png	Chester Arthur
+8fafa04a.png	Chicago
+6648ed7e.png	Chickens
+6be80104.png	Chihuahua
+3e104fd.png	Chile
+f9f4c11a.png	Chimborazo
+8fb45c99.png	Chimney
+3e10537.png	China
+18b1f7af.png	Chiroptera
+783fb556.png	Chisel
+6c13cef6.png	Chlorine
 92d1a622.png	Choose an answer, then lock it in.
 784264cb.png	Chopin
+7eabb669.png	Choreographer
+7fccdc8d.png	Christopher Wren
+7bb35dce.png	Chuck Berry
+905c64e9.png	Chukchi
+7851a8f0.png	Circle
+7852a769.png	Cities
+f89111ff.png	Citric acid
+2d0dae0e.png	Clarinet
+5a1a9683.png	Claude Debussy
 d4eb75b9.png	Claude Monet
+2d359de0.png	Claudius
 2c82d7f0.png	Claudius Ptolemy
+201681.png	Clay
+2016ea.png	Clef
 3e2edd8.png	Close
+d0d2464d.png	Close Encounters of the Third Kind
+ebcad20c.png	Closing (Ket)
+787ad4fe.png	Clouds
+2018d6.png	Club
+787d7307.png	Clumsy
+787d8b4d.png	Clutch
+9e05837b.png	Coal dust
+789ee893.png	Cobalt
+9b50db27.png	Cockpit
+9b52a695.png	Coconut
+ec9e81dd.png	Coconut palm
+202209.png	Coda
+78a0cbec.png	Coffee
+2022b1.png	Coin
+dd983f64.png	Colander
+ae838506.png	Coleoptera
+3e43f3f.png	Colon
+de5f4e89.png	Colorado
+deb19a02.png	Columbia
+adf82ee4.png	Columbus Day
 78a3e895.png	Comala
+202321.png	Comb
+3e441d0.png	Comet
+3e442b5.png	Comma
+bd541ee1.png	Common ash
+9bdfd4f2.png	Compass
+e11ff6a5.png	Concrete
 f580758d.png	Condensation
+3e445ca.png	Congo
+d520e75e.png	Coniston Water
+5e46831d.png	Constable
+e207c473.png	Contacts
+e209bf3a.png	Contents
+86dd1873.png	Contestant
 e20b90c7.png	Continue
+d4c5666.png	Control tower
+e33e6a51.png	Cookbook
+9bf9db7a.png	Cooking
 4bda06ca.png	Copenhagen
 78a57d39.png	Copper
+54bef0f7.png	Copying books
+2023c8.png	Corn
+78a65e64.png	Cornea
+e8e620dc.png	Cornerback
+e8909192.png	Cornwall
 e8c0c917.png	Correct!
+49aa1859.png	Cortina d'Ampezzo
+e8fafa4f.png	Corvidae
+78a75eeb.png	Cotton
+3e4616b.png	Court
+78a7cecf.png	Cousin
+3e46397.png	Cover
+1096b.png	Cow
+f3141a76.png	Coxswain
+a04f7fc7.png	Cracker
+3e572e9.png	Crane
+78c90837.png	Cravat
+c8b63998.png	Creativity
+b8e4627a.png	Crescendo
+95045ae8.png	Cretaceous
 3e582a7.png	Crete
+a0c03bd1.png	Cricket
+78cca1bc.png	Crisps
+78cca494.png	Critic
 a114024b.png	Croatia
+af3dbcea.png	Crocodile
+b9b9e27e.png	Croissant
+826961aa.png	Crossbow
+3e5a897.png	Crown
+d17873ea.png	Crustaceans
+3e5cce8.png	Cryo-
+63fac67a.png	Cryptographer
+10a10.png	Cub
+203851.png	Cuba
+11062fcc.png	Cufflink
+85c294c3.png	Cuirassiers
+10a1e.png	Cup
+21df8788.png	Cupboard
+a6645559.png	Current
+937a3e8f.png	Custard tart
+ac61ac03.png	Cycling
+792e496c.png	Cygnet
+792e4b5b.png	Cygnus
+ad1b896d.png	Cypress
 793271b6.png	Cyprus
+cd83cc8e.png	Cyrus McCormick
 b495b06f.png	Da Nang
+56ec0555.png	Daffodil
+79915b39.png	Dahlia
+3ebeed2.png	Daisy
+3118982.png	Dale Carnegie
+c8d9f77c.png	Dan Carter
+3ebff93.png	Dance
+7993f33f.png	Dancer
+b8ea8390.png	Dancing
+c5517c76.png	Daniel Jones
+79940b6d.png	Danish
+940166b4.png	Dante Alighieri
 79943667.png	Danube
+79944a07.png	Danzig
+3ec10b4.png	Darts
+65232044.png	Date palm
+837f61af.png	David Cameron
 9995a9e4.png	David Hilbert
+523325d1.png	David Hume
+bae49af5.png	David Lagercrantz
+5234b9d2.png	David Lean
+206434.png	Dawn
+bf1d20e5.png	Debussy
+25576045.png	December
+5762acd8.png	Dedication
+e0425376.png	Deep-frying
+bfa4968e.png	Delisle
+3edd1d1.png	Denim
+3edd1d7.png	Denis
+e2ce541d.png	Dense fog
+bfc5a103.png	Dentist
+6903835.png	Dermatology
+15f83b2.png	Derwentwater
+79cea035.png	Desert
+19aaf578.png	Desmond Tutu
+c00c15f2.png	Destiny
+56f41df4.png	Deuterium
+3edf094.png	Devon
+4650ed42.png	Devonian
+f5a6e643.png	Dexterous
+99b335a6.png	DiCaprio and Winslet
+3ef73a3.png	Diary
+91774cb6.png	Dictionary
+b6b0fbee.png	Didier Drogba
+c27f839b.png	Differential
+6f90dd63.png	Diffraction
+c6892412.png	Dimples
+6a2b9546.png	Ding dong
+7a04c6d9.png	Dining
+7a04cf40.png	Dinkus
+7c62b302.png	Dinosaurs
+c6b5234b.png	Diptera
+1284b7ac.png	Director
+7038a590.png	Discovery
+354a7524.png	Dispersion
+c6df5a61.png	Distant
+208214.png	Dive
+7a0869d1.png	Diving
+3f238bd.png	Dodos
+10d1c.png	Dog
+d0b811be.png	Dolphin
+b451a31d.png	Domenico Scarlatti
+cf500177.png	Domestic pigs descend from which wild animal?
+479f2a36.png	Dominoes
 47a1cd69.png	Domitian
+10d23.png	Don
+c3a37ce3.png	Dorothy Hodgkin
 29cec536.png	Dorothy L. Sayers
+92d8c30d.png	Dostoevsky
+3f27b18.png	Dover
+2098c2.png	Down
 58f52ca8.png	Download
 1519c7d9.png	Download cancelled
+20a154.png	Drag
+d1bbfaf9.png	Dragoons
+3f3a83b.png	Drill
+17f2a9da.png	Drip drop
 20a3c6.png	Drum
+20acd9.png	Duck
+48f9a36d.png	Dudley Moore
+4907c672.png	Dudley North
 7aafb0d5.png	Durian
+20aec9.png	Dusk
+860f5a38.png	Dust mites
+db59b88b.png	Dustpan
+3f579ea.png	Dvina
+da21d110.png	Dynamo Moscow
+3f9fde4.png	Eagle
+ee0d493c.png	Earlobe
+20d7fd.png	Ears
 3fa282a.png	Earth
+3fa2a1e.png	Easel
+20d81d.png	East
+f1211627.png	Eclipse
+d45e5efe.png	Economics
+1f3f3fb3.png	Edward Heath
+cc183a4d.png	Edward Jenner
+79e075f0.png	Eero Saarinen
+20ed2e.png	Eggs
+3fcfc3b.png	Egypt
+1d2dec3b.png	Egyptian
 3fda06f.png	Eight
+4c829fa2.png	Eighth grader
+3feeba3.png	Elbow
+30ba1626.png	Eldar Ryazanov
+2d4f839.png	Election
+1d3302f7.png	Electric charge
+8d7c872a.png	Electric eels
+24197d31.png	Electrical resistance
 3869731.png	Elephant
+6d4c4f62.png	Elephants
+ae8b36a8.png	Eli Whitney
+519360a0.png	Elizabeth
+11086.png	Elm
+42eff2a9.png	Elvis Presley
+6eb98593.png	Emanuel Lasker
+3ff79ee.png	Emily
 c0b51c62.png	Enceladus
+7bfb2be8.png	Encore
+f50a0a2d.png	Endeavour
+113d91e7.png	Endurance
+3a113a9.png	England
+3a13250.png	English
+102fc309.png	English oak
+90cbc5a0.png	Enid Blyton
+2116a9.png	Erie
+2116b7.png	Eris
+2526da21.png	Ernest Shackleton
+e1ba0ce7.png	Ernie Wise
+211771.png	Eros
+7c416ca1.png	Escape
+88b29ada.png	Espresso
+cba6faa.png	Esquire
+211bbf.png	Este
+c3b7e645.png	Eton College
+81bf8b62.png	Eugene McCarthy
+36676d0a.png	Eugène Ionesco
+7c64a1c2.png	Europe
+917eba76.png	European beech
 13d96632.png	Evaporation
+40802a0.png	Fable
+28550685.png	Factorial
+229ee267.png	Falling
+b6fc5ecb.png	Faroe Islands
+59173754.png	Fast runner
+371f0972.png	Father Brown
+214cf2.png	Fawn
+28dae083.png	Feather
 f41fb3c2.png	February
+2970d36c.png	Felidae
+6df3611c.png	Felix Mendelssohn
+298a5c8e.png	Fencing
+a54a67cf.png	Ferdinand de Lesseps
 ec91667c.png	Ferdinand von Lindemann
+215b8c.png	Feta
+7d687938.png	Fiacre
+2168c4.png	Fief
 615f9163.png	Fifty-fifty
+113e4.png	Fig
+7ecc325b.png	Figure skating
+56ec4ced.png	Fijian dollar
+d7d5f2f6.png	Filament
+1e57f8b4.png	Fin whale
 5d76c062.png	Final answer locked
 404b6f77.png	Final answer?
+305ce7ba.png	Finance
+305f820a.png	Fingers
+3061b856.png	Finland
+3062bfbb.png	Finnish
+113ef.png	Fir
+216a56.png	Fire
+3feddbac.png	Firefighters
+f4d9bf0b.png	First grader
+60cea7ba.png	Fish of the genus Protopterus survive drought in a cocoon of mucus. What are they?
+8425ad40.png	Fishmonger
 216ad2.png	Five
+21738c.png	Flag
+40d0cb1.png	Fleas
+7baa6c26.png	Floating
 7c933b94.png	Florence
+359130bd.png	Florida
+359132a1.png	Florist
+40d34a6.png	Flour
 35936958.png	Flowers
 40d4b00.png	Flute
+7d9dbeaf.png	Flying
+b49739a7.png	Flying foxes belong to which order of mammals?
+59ea2153.png	Flying kites
+217ed4.png	Foal
+1149e.png	Fog
+c7fa0a5b.png	Foggy Bottom
+218021.png	Fold
+21808e.png	Foot
+1b608f8d.png	Football
+7dc4bb47.png	Forbes
+3ad43fd6.png	Forests
+4afa3b75.png	Forget names
+2180e2.png	Fork
+a5da1438.png	Fortified citadel
+3adc2aa5.png	Forward
 218146.png	Four
+114af.png	Fox
+218a18.png	Fram
 7de7743b.png	France
+7e312c18.png	Francis Poulenc
+a6da72c3.png	Frank Gehry
+dbf3c5ac.png	Frank Sinatra
+c0a05cd1.png	Franz Liszt
+ac419281.png	Franz Schubert
+a8177b59.png	Freckles
+516bc7c.png	Fredrik Backman
 a83a71b4.png	Freezing
+7de945ba.png	French
+6ebf00cd.png	Fridtjof Nansen
+cfb06c55.png	Friedrich Nietzsche
+7217e306.png	Friedrich Schiller
+3852cfcb.png	Fritz Lang
+4b723cf0.png	Friuli Venezia Giulia
+218bc4.png	Frog
+7dedfec0.png	Frozen
+b3f3642c.png	Fruitcake
+54d977d2.png	Furniture
+e484f862.png	Fyodor Dostoevsky
+85607c6f.png	Fyodor Tyutchev
+3093de57.png	Gabriel Fauré
+adb64fe0.png	Gaff topsail
+afa4a822.png	Game over
+579f39dc.png	Gangway
+7eb45255.png	Garden
+7eb491fa.png	Garuda
+da32b51a.png	Gary Hart
+26940340.png	Gary Player
+25e6e115.png	Gatehouse
+58474320.png	Gazelle
+7eea7e55.png	Gemini
 5e66e457.png	Gemma 4
 4d2e760c.png	Gemma 4 E2B
 58d3dc31.png	Gemma 4 · On
@@ -126,106 +808,802 @@ b792db36.png	Gemma is off
 1e72b1aa.png	Gemma is ready
 74e8bcfd.png	Gemma is thinking…
 f6253944.png	Gemma simulation
+f84f316a.png	Generalissimo
+7eeae4a0.png	Geneva
+59c2c46c.png	Geoffrey Chaucer
+c0dc975c.png	Geography
+c93d2d37.png	Geologist
+b7d96686.png	George Eliot
+878b26a4.png	George Lazenby
+ccad6738.png	George Wallace
+2f40a316.png	George Weah
+28859e16.png	Georges Bizet
+5bd77564.png	Georges Haussmann
+8e0fdb11.png	Georgetown
+5e8578be.png	Georgia
+765bcac0.png	Geranium
 65effa02.png	Gerardus Mercator
+a58453d9.png	Gere and Roberts
+7eecd1a6.png	German
 5ead6393.png	Germany
+419544a.png	Ghent
+631726a2.png	Gherkin
+16a6328c.png	Giacomo Puccini
+419cd23.png	Gifts
+7f22e690.png	Gimlet
+9f4aeb4d.png	Giovanni Montini
+fc822569.png	Giovanni Paisiello
 657b6354.png	Giraffe
+9985f18d.png	Giuseppe Guarneri
+aaf74628.png	Giuseppe Verdi
+cbbee0c4.png	Glaciers
+add04657.png	Gladiator
+69b29138.png	Glasgow
+41b175c.png	Glass
+332b35a7.png	Glass dome
+a585d719.png	Glass slipper
+7f4b3d8d.png	Glider
+6755a24.png	Globe Theatre
+7f4e3b5a.png	Gloves
+21ea55.png	Glue
+73d2ebe5.png	Goalkeeper
+21f33b.png	Goat
+21f480.png	Gold
+7f76e129.png	Golden
+21f482.png	Golf
 9ee6a3c9.png	Golgi apparatus
+21f4c1.png	Gong
+6f8f80f1.png	Goodbye
+84d2345e.png	Goods shed
+41ca8f9.png	Goose
+64e0aacf.png	Gordon Brown
+41cbdaa.png	Gouda
+3f33a725.png	Grackles and New World orioles belong to which bird family?
+5459057.png	Grains of salt
+21fe77.png	Gram
+6cf63396.png	Gramophone
+fbd4df6a.png	Grand Admiral
+2ea4938b.png	Grant Fox
+41dd12b.png	Grape
+7f9dfc8d.png	Greece
 41ddee3.png	Green
+e22ad214.png	Gregory Peck
+745a73a3.png	Griffin
+174b4864.png	Grilling
+a1b04e95.png	Grover Cleveland
 1a47eefc.png	Guaranteed
+41f4bd3.png	Guild
+2ebf68e0.png	Guillotine
+b61b038a.png	Guinness
+5132d62d.png	Gulliver's Travels
+8e8640aa.png	Gustave Eiffel
+76955cca.png	Gymnastics
+11673.png	HAL
 fd32e7a0.png	Hai Phong
+1f516c2d.png	Halloween
+80670327.png	Hamlet
+806706e6.png	Hammer
+8c7cc742.png	Hamster
+22348f.png	Hand
+80675a48.png	Handle
+4245dc4.png	Hands
+8c854f88.png	Hangman
+794bbfa0.png	Hanks and Ryan
+485771d.png	Hannibal
 4245f0f.png	Hanoi
+4e92627.png	Hanukkah
+8cbb71a3.png	Harbour
+22350c.png	Hare
+8cc070e6.png	Harmony
+981de6a6.png	Harold Macmillan
+84f3fdde.png	Harold Pinter
+90e4feea.png	Harold Wilson
 223517.png	Harp
 6560b6cf.png	Harpsichord
+4246e42.png	Harpy
+3d5b5d19.png	Harrison Ford
+d91b23d3.png	Harrow School
+8cd7f8cf.png	Hatchet
+223558.png	Hats
+806aa9cd.png	Haumea
+806b6603.png	Hawaii
+224200.png	Head
+8099ee7c.png	Health
+92a67314.png	Hearing
 4260026.png	Heart
+4936f91e.png	Heavy water contains which isotope of hydrogen in place of protium?
+560b34a8.png	Hector Berlioz
+809d7d47.png	Height
+cf9479d1.png	Heineken
+3f576de1.png	Heinrich Heine
+d473d498.png	Helium-3
+42628b2.png	Hello
+224361.png	Help
+11af0.png	Hem
+224380.png	Hemp
+11af1.png	Hen
+6ee8a699.png	Henning Mankell
+58928d60.png	Henri Becquerel
 168758cd.png	Henri Poincare
+d89d4ea6.png	Henrik Ibsen
+935dd721.png	Henry I
+d85d0d48.png	Henry II
+26256a0c.png	Henry Morgan
+935dd72e.png	Henry V
+22440c.png	Hera
+80a1aac6.png	Hermes
+4263f94.png	Heron
+225261.png	Hill
+8047c381.png	Himalayas
+428010b.png	Hinge
+11b6f.png	Hip
+cddb8d7e.png	Hirundinidae
+6262dcbf.png	His testament
+e3d05bfa.png	Hokkaido
+332b60ff.png	Hollow horns
+ce2ef21f.png	Hollywood
+2268ff.png	Home
+7ae1205.png	Homophone
+42abb1b.png	Honey
+226943.png	Hook
+812d3130.png	Hooker
+42ac02b.png	Hoops
+626ac5d2.png	Horace Walpole
+42acbbd.png	Horse
+812eac56.png	Horses
+2269c8.png	Host
+47824beb.png	Hot Wheels
+42ad700.png	House
+32faf9f.png	House of Commons
+9b013595.png	House of Lords
 752dc171.png	How many days are there in a week?
+bc6423b2.png	How many faces does a hexahedron have?
+9a91589.png	How many lines form a standard musical staff?
 2c90f50e.png	How many metres make up a kilometre?
 294e6d1e.png	How many minutes are in an hour and a half?
+f6d5e90f.png	How many red balls start a standard snooker frame?
 3cc1a0b0.png	How many sides does a triangle have?
 aafb76bf.png	How many vertices does a regular dodecahedron have?
+e6c1579c.png	How many wheels did a traditional racing chariot usually have?
+c7aa79e1.png	How many wheels does a standard passenger car have on the road?
 6bd3c9c9.png	How to play
+24373c2.png	Huascarán
+817bc072.png	Hubert
+83e7b6bc.png	Hubert Humphrey
+55e3536e.png	Hummingbird
+8180deeb.png	Hummus
+2aa78840.png	Humpback whale
+5d53e41b.png	Humphrey Bogart
+aa104481.png	Humphry Davy
 aea61102.png	Hungary
+42d8584.png	Huron
+aef1faf5.png	Hussars
 e6b95156.png	Hygrometer
+14be4550.png	I. M. Pei
 c186edc5.png	Iapetus
+22abac.png	Ibex
+11e6b.png	Ice
+8eb0e68d.png	Ice cream
+62da6fff.png	Ice storms
+c45882d6.png	Iceland
+1ebc07a6.png	Icteridae
+22bfa1.png	Igor
+b35623a8.png	Igor Kurchatov
+d1fabc15.png	Ikebana
+ae9cd84f.png	Illimani
+95c8f58d.png	Ilya Repin
+78cb716.png	Immanuel Kant
 b77a98f7.png	Import file
+fcd131d8.png	In American football, which player usually receives the snap to start a passing play?
+822d62ef.png	In Genesis, who lived for 969 years?
+6642772a.png	In Macbeth, what does Shakespeare liken to a chief nourisher in life's feast?
+c4940d1.png	In Naples, who drinks the extra coffee paid for by a customer ordering a caffè sospeso?
+19ef9d68.png	In Pig Latin, what English greeting becomes ello-hay?
+abf30be7.png	In Quidditch, which position defends the three goal hoops?
+49626dc0.png	In a common saying, what do you use to fight fire when you copy your opponent's tactics?
+20984c3b.png	In a criminal trial, which term means a formal finding of guilt or innocence?
 eab4ab5b.png	In a eukaryotic cell, where does most aerobic respiration occur?
+d19f929c.png	In a film review, what does a spoiler reveal?
+d04c6f31.png	In a medieval monastery, what was the main purpose of the dorter?
+64202db.png	In a proverb, an Englishman's home is his what?
 c7bd5f6.png	In base ten, what is the last digit of 7 raised to the power of 2026?
+1fc5457b.png	In cartoons, which animal typically howls at the moon?
+d25c3df3.png	In folklore, which country is associated with leprechauns?
+cec9cb0c.png	In international draughts, how many squares form the board?
+cfda0933.png	In metric units, which prefix means one billionth?
 a3cf315d.png	In most plants, which part carries out most of the photosynthesis?
 4fb64c6c.png	In music, which interval spans six semitones in equal temperament?
+9ec5f2b2.png	In the Book of Exodus, Moses leads the Israelites out of which land?
 a345e4da.png	In the SI system, what quantity is measured in katals?
+70461eef.png	In the abbreviation UFO, what does F stand for?
+d7435243.png	In the name ISS, what does the final S stand for?
+39b370fd.png	In the tale collected by the Brothers Grimm, what colour is Snow White's hair?
+ba657502.png	In water polo, who may normally handle the ball with both hands inside their own six-metre area?
+63ab94a0.png	In which Danish city was Hans Christian Andersen born?
+485d34eb.png	In which English lake did Donald Campbell make his final water speed record attempt?
 a0037b08.png	In which Italian city was the first printed edition of Euclid's Elements published in 1482?
+d219fd18.png	In which London district was model Naomi Campbell born?
+c59edbe7.png	In which Spielberg film do aliens land near Devils Tower in Wyoming?
+1bbcc8b.png	In which US city did James Naismith devise basketball in 1891?
+69cb5d6a.png	In which US state is Graceland, the former home of Elvis Presley?
+e04c936f.png	In which US state is Tombstone, site of the 1881 OK Corral gunfight?
 283bf999.png	In which Vietnamese province is Ha Long Bay located?
+4cc8193a.png	In which art form would you perform a grand battement?
+cd995a73.png	In which contest do opposing teams pull the ends of a rope?
 d18c6a3c.png	In which country did the Renaissance begin?
+d99e1d3f.png	In which country did the clothing retailer Uniqlo originate?
+8d6d464d.png	In which country did the modern mandolin develop?
+18418aa3.png	In which country is the Ural city of Chelyabinsk?
+2bfda1c5.png	In which country is the ancient monastery of Geghard?
+910b9eff.png	In which dialogue does Plato describe time as a moving image of eternity?
+68c547a3.png	In which guessing game do players try to sink a fleet on a grid?
 7edeab25.png	In which modern country was Nikola Tesla born?
+89ff210d.png	In which season does Sydney celebrate New Year's Day?
+103a600.png	In which sport did Mike Tyson become world heavyweight champion?
+592193ea.png	In which sport do competitors await scores in the kiss and cry area?
+966f3990.png	In which state is the fictional town of Mayberry in The Andy Griffith Show?
+25341d9c.png	In which text did Ho Chi Minh promise to rebuild a more beautiful country after victory?
+c239c10b.png	In which year did the Apollo and Soyuz spacecraft first dock together?
 23339785.png	Incorrect
+40fe7196.png	Independence declaration
 bb1101b5.png	Indian Ocean
 cf07bd56.png	Inductance
+6f0a49c3.png	Innsbruck
+d7dff46b.png	Insects
+694af2b9.png	Inspector Morse
+698ca0c4.png	Inspector Rebus
+25da19d0.png	Interior
+25da48e5.png	Interval
+f15b8c06.png	Into which larger river does the Bystraya Sosna flow?
+d80edb0d.png	Invoice
+82dd0342.png	Iodine
+f370f67d.png	Ionian Sea
+22de90.png	Iowa
 22e736.png	Iran
 22e739.png	Iraq
+ddf13427.png	Ireland
+22e833.png	Iris
 22e8e8.png	Iron
+de7f25fa.png	Ironing
+6be87ba3.png	Isaac Babel
+2ca5a3ae.png	Isaac Levitan
+cf2aabea.png	Isabelle Adjani
+43a9a50.png	Iskra
+8318e635.png	Island
+511ae860.png	Islington South
 43ae883.png	Italy
+a09e49f9.png	Ivan Aivazovsky
+522fdf5a.png	Ivan Bunin
+a99bd54.png	Ivan Pavlov
+858297d6.png	Ivan Turgenev
+2aa59cad.png	Ivan Yefremov
+84249758.png	Ivan the Terrible
+43c0689.png	Ivory
+a40f2ef9.png	Izvestia
+41611e60.png	J. J. Thomson
+d840274f.png	J. K. Rowling
+1bf0f7d7.png	Jack Nicklaus
+ad7c2239.png	Jacques Brel
+83ce1b76.png	Jaguar
+f60e7247.png	Jainism
+ca6f4cf5.png	James Callaghan
+b4d3f831.png	James Clear
 aafea0e4.png	James Cook
+6ad3f5e9.png	James Earl Jones
+f7407ebc.png	James Murray
+ab078466.png	James Watt
+e818fe2f.png	James the Greater
+5d871c30.png	Jane Austen
+9b615949.png	Jane's Addiction
+f657f84a.png	January
+44093e6.png	Japan
+121fb.png	Jar
+231e42.png	Java
+231e73.png	Jaws
+6e2d2087.png	Jean Genet
+62410f89.png	Jean Monnet
+e7e43f16.png	Jellyfish
+840b33dd.png	Jerboa
+1b6d07f5.png	Jethro Tull
 af439c07.png	Joan Miro
+dd8f4834.png	Joaquin Phoenix
+c90761f6.png	Johann Goethe
+23512b.png	John
+218ca058.png	John Gray
+a1b1b859.png	John Hancock was the first elected governor under which state's constitution of 1780?
 2421483f.png	John Herschel
+104c8945.png	John Locke
+10545e64.png	John Major
+fa41ec3e.png	John McCrae
+faa925b8.png	John Milton
+218f913d.png	John Nash
+10e18191.png	John Wayne
+5fccd0fd.png	Johnny Cash
+5b0c03d2.png	Jonas Salk
+ada1168c.png	Jonathan Swift
+a8cfab10.png	Jonny Wilkinson
+b0956613.png	Journalist
+236736.png	Judo
+84e7be44.png	Juggle
+a36ea05d.png	Jules Massenet
+6cae82a0.png	Juliette Binoche
 236862.png	June
 188fe4fd.png	Jupiter
+fc656f54.png	Jurassic
+f5e7cd56.png	Jurassic Park
+18bf01ff.png	Justice
+85827bf1.png	Kaftan
+23916f.png	Kale
+23918a.png	Kama
+13ceb25.png	Kamchatka
+85861b2d.png	Kansas
+682fd35.png	Karakoram
+8587ab56.png	Karate
+4b1b01a5.png	Karol Wojtyla
+44ed0f1.png	Kazan
 1cea96b3.png	Keep playing
+85ba5712.png	Keeper
+85c13873.png	Kettle
+1263f.png	Key
+23a214.png	Keys
 70417c38.png	Khanh Hoa
+adc8d2df.png	Kidney beans
+23af86.png	Kilt
+85f65561.png	Kimono
+77ff8e53.png	King Lear
+884526fb.png	King Ranch
+23b0d0.png	Kiwi
+23c163.png	Knee
+40e71f8f.png	Kneecap
+4547a85.png	Knife
+863adaad.png	Knight
+23c2a8.png	Knot
+2bb92995.png	Kofi Annan
+23c5f9.png	Kola
+455108a.png	Korea
+4551182.png	Korma
+23eb3b.png	Kyiv
+16bc312a.png	Königsberg
+1d70f2db.png	La Scala
+64859f6c.png	Labor Day
+45c9728.png	Ladle
+873659ba.png	Ladoga
+2405af.png	Lake
+a275a685.png	Lampreys
+7b83ea4c.png	Lancelot Brown
+601c4f1c.png	Lancers
+24060b.png	Land
+ecef41c2.png	Large ears
+45ccb25.png	Largo
+6061e2db.png	Lasagne
+8b317a29.png	Last Friday
+96fb65da.png	Last Monday
 adcb87cd.png	Later Le
+6083effd.png	Laundry
+8c44f4fe.png	Laurel and Hardy
+873f2224.png	Lawyer
+24137e.png	Leaf
+24138a.png	Lear
+45e5e3a.png	Lease
 876d74bc.png	Leaves
+241427.png	Left
+129ee.png	Leg
+876fe1ee.png	Legato
+241445.png	Legs
+45e8ad3.png	Lemon
+49b73543.png	Lemon tea
 24150c.png	Lena
+24151e.png	Lens
+24151f.png	Lent
+129f6.png	Leo
+f9cdc092.png	Leo Tolstoy
+7504abbb.png	Leo XIII
+f9f0d405.png	Leonard Bernstein
+b3ef1917.png	Leonard Nimoy
 a6c4f0c.png	Leonhard Euler
+7be44993.png	Lepidoptera
+674c331e.png	Lettuce
+a9a3302.png	Lev Landau
+67618599.png	Leveret
+6d20bc9b.png	Library
+24231c.png	Life
+fc37f8b0.png	Life account (Thich thuc)
+24232b.png	Lift
+46044f6.png	Light
+a05c72aa.png	Lightning
+6d68cddf.png	Liguria
+6dbb0aae.png	Limpopo
+843638e8.png	Linebacker
+4605eda.png	Linen
 24243c.png	Lion
+72b6d5a8.png	Liquid Paper
 87adb78b.png	Lisbon
+87ae422f.png	Litho-
+46076ea.png	Litre
+a6640cd.png	Little Richard
 4607ce6.png	Liver
+b4a03202.png	Liverpool
+87b0e2b6.png	Lizard
+4622909.png	Liège
+7749791c.png	Loading
+77646cd2.png	Locarno
 7767c41a.png	Lock in
+1f62f442.png	Lokomotiv Moscow
 88000638.png	London
+dfb1c829.png	London Eye
+e1cc8837.png	Long John Silver is a character in which novel?
+f8117c76.png	Long tusks
+b8b0b540.png	Long-tailed
+f624b52f.png	Lord Byron
+9ee92eab.png	Lord Peter Wimsey
+2e78a00c.png	Louis Pasteur
+f5bdc541.png	Louis XIV
+945071c2.png	Louis XV
+f5bdc6c7.png	Louis XVI
+243b92.png	Love
+18135ba7.png	Luigi Cherubini
 9e0981e5.png	Luminous flux
+2451da.png	Lute
 9ad.png	Ly
+8887fef2.png	Lychee
+24609c.png	Lyra
 a51e5ed6.png	Lysosomes
+12944.png	MAX
+12b44.png	MRI
+946713a6.png	Macbeth
 946d1c59.png	Macondo
+2c6f6118.png	Macropodidae
 88eb3ddd.png	Madrid
+316c462d.png	Magnetic flux density
+75aa7d9e.png	Magnetic tape
 6500cb46.png	Main menu
 934b0820.png	Major third
+7d1fb5b.png	Malaysia
+247a31.png	Mali
+410a18b.png	Malleable
+88eec9e3.png	Mallet
+a2b6604.png	Mammoths
+770c94f4.png	Manchester
 46ad3a2.png	Mango
+baa12e9.png	Manitoba
+247a7e.png	Manx
+247ab7.png	Maps
+22bdf591.png	Marble tile
+73d57e1f.png	Marcus Aurelius
+a3a12550.png	Margaret Thatcher
+a6d19b1.png	Marie Antoinette was born in which capital city?
+13c9fa76.png	Marie Curie
+a5c9ce28.png	Mariinsky Theatre
+f55403b3.png	Marina Tsvetaeva
+e7633148.png	Mark Hamill
+41f830d0.png	Mark Twain
+b9523de7.png	Market tax
 247af5.png	Mars
+83b4f184.png	Marshmallows
+88f1a29b.png	Martin
+4cc8fec6.png	Martin Klaproth
+9542b12e.png	Martini
+ed28727e.png	Massachusetts
+955edb66.png	Matthew
+933a6ce8.png	Maurice Ravel
 84fce3cd.png	Max Planck
+34cc12a0.png	Maxim Gorky
+a9eddfe0.png	Mayflower
+89237963.png	Medici
+e7fb29de.png	Mel Gibson
 9bc186a2.png	Melting
+dd2a66f3.png	Membrane
+8927a803.png	Memoir
+fbd66e58.png	Memorial Day
+24897f.png	Menu
 9c0e86f3.png	Mercury
+38699e02.png	Metallica
+d977a0a9.png	Meteorologist
+56d253d8.png	Methuselah
+46cbcef.png	Metre
+46cc0cf.png	Meuse
+7f6181f9.png	Michael Faraday
+4135c53a.png	Michael Lynagh
+46e4ea4.png	Micro
+c8b07630.png	Microscope
+46e505a.png	Midas
+a20ccef0.png	Midnight
+47de03b4.png	Mikhail Bulgakov
+48e52ab3.png	Mikhail Lermontov
+eb68d46a.png	Mikhail Tal
 46e6e5d.png	Milan
+24983b.png	Milk
+422da3ab.png	Milkshake
+895f85eb.png	Millet
+46e6fad.png	Milli
+249875.png	Ming
+b05890b2.png	Minnesota
+8960796a.png	Minoan
 869ae28b.png	Minor sixth
+46e7796.png	Minos
+12e36.png	Mir
+d645c7a7.png	Miranda, with a cliff known as Verona Rupes, orbits which planet?
+a2f71946.png	Missing
 ca731361.png	Mitochondria
+896617a5.png	Mizzen
+24ad75.png	Moat
+b46f8b81.png	Moby-Dick
 85d2ef23.png	Model installed
 918f9596.png	Model not installed
+89b320bc.png	Mojito
+dfeb1c33.png	Moll Flanders
+ed026950.png	Molluscs
+f022d130.png	Mongolia
+24af07.png	Mons
+24af21.png	Moon
+4713f97.png	Morel
+89b720fa.png	Moscow
+471435f.png	Moses
+952f849d.png	Mosquitoes
+fc797ead.png	Mountain
 89ba486b.png	Mozart
+d9035491.png	Mudskippers
+e1e8bca9.png	Muhammad Iqbal
+64f05764.png	Mung beans
+34a9cfc8.png	Murmansk
+473fe05.png	Music
+b771978a.png	Mustard
+979b72f2.png	My Fair Lady
+7564dbb3.png	Nabataean
 c9bbb78b.png	Nam Cao
+c9dd5beb.png	Namibia
+478e917.png	Namur
+24eed4.png	Nano
+8aa573fd.png	Naples
+7d1d2f97.png	National resistance call
+24efd6.png	Navy
+24fc7f.png	Neck
+34773596.png	Necklace
+8ad806b9.png	Nectar
+3f5b68cd.png	Nelson Mandela
+47ac364.png	Nepal
+8addc301.png	Nephew
+d0e04cf1.png	Neptune
 24fe54.png	Nero
+24fe96.png	Nets
+d1183639.png	Netsuke
+1ec10870.png	Neurology
+8ae062bf.png	Nevada
+3da25657.png	Neverland
+5ac403bb.png	New Siberian Islands
+bbc0dfc5.png	New Year's Day
+526ed28f.png	New York
+311472fb.png	New Zealand dollar
+d5f871e7.png	Newfoundland and Labrador
+b9b29701.png	News report
+bf22dd1a.png	Newspapers
 748d6253.png	Next question
+9b7c7037.png	Ngay Nay
 d3d12c17.png	Nghe An
 5236377e.png	Ngo Tat To
 8afc77a6.png	Nguyen
 f9e81f6b.png	Nguyen Du
+d2c8172f.png	Nguyen Van Troi
+3951d484.png	Niccolò Amati
+7e4bf12.png	Nichiren
+c769c891.png	Nicholas II
+8b10436a.png	Nickel
+47c6bcc.png	Niece
 5189a006.png	Niels Bohr
+47c7399.png	Niger
+1c8ed870.png	Nightingale
+d18e5351.png	Nikolai Gogol
+e816642.png	Nikolai Karamzin
+be03b25d.png	Nikolay Pirogov
+58358224.png	Nikolskaya
+15760ab.png	Nitrates are salts of which acid?
+5e64c04a.png	Nitric acid
 25769d9a.png	Nitrogen
+2ea25b16.png	Nizhny Novgorod
 7655ac47.png	No time limit
+2521c8.png	Noah
+5b4315aa.png	Noah Webster
+252380.png	Noon
+e2067e39.png	Norfolk
+c08e19f8.png	Norges Bank
+3e4ba62e.png	Norman Foster
+47f58e5.png	North
+eb864286.png	North Carolina
+91be2e74.png	North Sea
+96d30a4e.png	Norwegian
+30081b1d.png	Nostradamus
+2d749e81.png	Nova Scotia
+dff96ffe.png	Novaya Zemlya
+47f661c.png	Novel
+658d8552.png	November
+65aada4a.png	Novgorod
+c7ad44bf.png	Novorossiysk
+8bc11f42.png	Nutmeg
+483cd80.png	Nylon
+134b9.png	Oak
+2563f1.png	Oats
+9f3.png	Ob
+8c6365f8.png	Obelus
+256709.png	Oboe
+7a47eeaa.png	Obstetrics
+990e8939.png	Obtuse angle
+28c5d85.png	Octagon
+292dd3f.png	Octopus
+8c7f9c30.png	Odense
+3fab069.png	Odoacer
+400937a.png	Odonata
+30e9d68f.png	Of one colour
+3b60042e.png	Of the mountains
+8c9c2adc.png	Office
+257cdf.png	Ohio
+135b2.png	Oil
+7b2ddce0.png	Oil palm
+135e5.png	Oka
+258b5f.png	Oleg
+48bf1bb.png	Olive
+2b7afed9.png	On a quiz show, who normally asks the questions?
+4c670269.png	On an overnight train, which word describes a bunk for sleeping?
+4e84cd75.png	On what Gregorian date does 1 January in the Julian calendar fall in 2026?
+dca2a4d9.png	On which continent is Cambodia?
+ebda6947.png	On which river was the Kariba Dam built?
+7bb70209.png	On which shuttle did John Glenn return to space at age 77?
 4c7f73e4.png	On-device AI
+13646.png	One
+48cd9a9.png	Onion
+1551d4ec.png	Ontario
+c133bdd4.png	Opening (Lung khoi)
+48db3b3.png	Opera
+8d44ca84.png	Oregon
+1b8cafbc.png	Origami
+48eab25.png	Orion
+25a462.png	Oryx
+2c76b8eb.png	Oscar Wilde
+48f4808.png	Ostia
 1de1a7cc.png	Ostrich
+1ee789ed.png	Othello
+48fbbfc.png	Otter
+d311a268.png	Ottonian
+25ae0f.png	Oulu
+23729768.png	Overture
+13764.png	Owl
 8da26dc0.png	Oxygen
 85be00c.png	Pablo Picasso
 989da067.png	Pacific Ocean
+8e0a25ed.png	Paella
+495083e.png	Paint
+3b0bbee4.png	Painting
+b39e58ca.png	Painting eggs
+767ab8bc.png	Palaiologos
+339a260a.png	Palermo
+339a2e5b.png	Palette
+cbba6819.png	Palindrome
+25d752.png	Palm
+8e0dd6a6.png	Pampas
+1387d.png	Pan
+33b52c35.png	Pancake
+8e0efe4a.png	Papaya
+495216c.png	Paper
+37268524.png	Papua New Guinea
+8115b9c7.png	Paracelsus
 495296b.png	Paris
+d37598a3.png	Parking brake
+4a529767.png	Parmesan
+33f431d4.png	Parquet
 8e1025b6.png	Parrot
+33f500c3.png	Parsnip
+4c60f032.png	Passport
 8a76af97.png	Paul Dirac
+8e116291.png	Paul I
+d539ce92.png	Paul Newman
+8b49ff1e.png	Paul Simon
+8e11854e.png	Paused
+138ec.png	Pea
+496ba51.png	Peach
+39d190c0.png	Peacock
+25e506.png	Pear
+3a6f203e.png	Pelican
 3a8aab0c.png	Penguin
+8e479242.png	Pepper
+5b7378d9.png	Percussion
 14f3abc4.png	Perfect fifth
+3ac59546.png	Permian
+8e4886ae.png	Persia
+3ac84f80.png	Persian
+496fc56.png	Perun
+8e492c49.png	Petals
+8b3c651c.png	Peter Cook
+3ade3b15.png	Peter I
+4ae5f9c5.png	Peter Shaffer
+a09788ca.png	Peter the Great
+8e6addc7.png	Phaedo
+9fe5a8d3.png	Pharmacy
+d4d5a257.png	Philip Pullman
+3fb6496f.png	Phoenix
 61fc1dcf.png	Phone a friend
 66661369.png	Phone-A-Friend
+3a20cd4a.png	Phong Hoa
+53e2770a.png	Physician
+4988d29.png	Piano
+40c12359.png	Piccolo
+8e7a005e.png	Picnic
+25f445.png	Pico
+1396e.png	Pig
+25f4c5.png	Pigs
+4140028a.png	Pilcrow
+498b698.png	Pilot
+5d9087ca.png	Pineapple
+25f59e.png	Pins
+8e811c97.png	Pisces
+498d320.png	Pitch
+41b097cd.png	Pitcher
+9bdb3273.png	Pitt and Jolie
+8e8238ef.png	Pius X
+41c4e53a.png	Pius XI
+499ea3c.png	Plane
+45cad680.png	Plastic
+499eaf6.png	Plate
+7399264c.png	Platinum
 25ff54.png	Play
 7d187794.png	Play again
+73c3b724.png	Play-Doh
+2601b4.png	Plum
+49a3614.png	Pluto
+9c2da50a.png	Plymouth
+115bc07b.png	Poaching
+260b0e.png	Poet
+8ecf8dd5.png	Poetry
+8ed14903.png	Points
+8ed2748a.png	Poland
+4b7df083.png	Polenta
+247b0f81.png	Politics
+49b7043.png	Polka
+260be2.png	Polo
 8ed2f7ba.png	Pomelo
+4b90e503.png	Pompeii
+8ed3641b.png	Poncho
+cb5c003b.png	Ponderosa
+8ed3dcad.png	Poodle
+4bb56959.png	Popcorn
+8ed46dcc.png	Poplar
+49b8621.png	Pores
+2f31e458.png	Porridge
+2f53925e.png	Portugal
+887ea0a2.png	Postage stamp
+310027d0.png	Postcard
+8ed5e96d.png	Poster
+8ed61847.png	Potato
+5ed5e29f.png	Potential difference
+49b923e.png	Poult
+8ef7d258.png	Prague
+b06789ef.png	Prairies
+8ef80894.png	Pravda
 29fb78c2.png	Preparing…
+79e5a625.png	Press start
+b7d983c3.png	Pretzels
+49cc0f3.png	Priam
+be3f1be7.png	Primates
+be46c515.png	Primrose
+4e82e3eb.png	Privy Council
 bd31bb12.png	Prize money
+883a7bb.png	Projectionist
+49d3e8f.png	Pskov
+f95349fa.png	Psychologist
+154c6532.png	Ptolemaic
+d3794abc.png	Pudding rice
+13ae2.png	Pug
+49e310e.png	Punch
+d4080ee8.png	Punctuality
+49e3a34.png	Puppy
+c130213.png	Pure Land
+561ef956.png	Pushkin
+9a4e35b7.png	Pyotr Kapitsa
+4a012c7.png	Pyro-
+2669f1.png	Qing
+b6b4f338.png	Quadriga
 d76e219f.png	Quang Ninh
+dd421973.png	Quarterback
+4ac270a.png	Queen
+4ac28c2.png	Quest
 be5ca006.png	Question
 bfb4179e.png	Question 1 / 15
 3a744e44.png	Question 1 of 15
@@ -258,136 +1636,1098 @@ acbfed0b.png	Question 8 of 15
 cd5adc96.png	Question 9 / 15
 e1a6284c.png	Question 9 of 15
 eeb56a16.png	Question bank
+90daa62e.png	Quills
+9172543a.png	Rabbit
+d7830ae6.png	Rabindranath Tagore
+1f6ee6a.png	Radiator
+4b13701.png	Rails
+26bfb4.png	Rain
+1cfa0ce8.png	Rain in the Homeland
+9d403196.png	Rainbow
+ac67353.png	Raincoat
+13ffe.png	Ram
+9d72ac8e.png	Ramadan
+9d856414.png	Rankine
+26c0ec.png	Rasp
+625d95aa.png	Raspberry
+4b166f0.png	Raven
+9df378a3.png	Ravenna
 3b3e0e25.png	Raymond Chandler
+b480aff1.png	Receipt book
+5fc5cf25.png	Receiving visitors
+62a1e13a.png	Reciprocal
+ba47cd4f.png	Rectangle
 14071.png	Red
 a3a97000.png	Red Sea
+e19e7d89.png	Red poppies
+c95e8c53.png	Referendum
+2561c84b.png	Reflection
+1b2b6c7f.png	Reflex angle
+5bf3c955.png	Refraction
+27a90580.png	Refrigerator
+b57da169.png	Releasing lanterns
+eab3727c.png	Republic
+91b2fbbb.png	Retina
 91b3d3ed.png	Reveal
 26d972.png	Rhea
 4b465ca.png	Rhine
+91e310f6.png	Ribbon
+aa7f0e3d.png	Ribbons
 1d5c3b9b.png	Ribosomes
+26dcf9.png	Rice
+45541640.png	Richard I
+652eb209.png	Richard II
+40a78f60.png	Richard III
+b556f713.png	Richard Nixon
+46b0e27.png	Richard Wagner
+4b4cea8.png	Rifle
+26dd71.png	Riga
+f2dbf1af.png	Right angle
+26de54.png	Rink
+4b509ec.png	River
+46b65756.png	River crossing
+27fb7461.png	Roald Amundsen
+e32d4de5.png	Roald Dahl
+4912585f.png	Robert Bunsen
+7e3a7466.png	Robert Burns
+7e716aa6.png	Robert Frost
+4fe4d714.png	Robert Fulton
+b181c0a7.png	Robert Koch
+7184280f.png	Robert Schumann
+7f21cac1.png	Robert Scott
+e6c14d5b.png	Robinson Crusoe
+141a6.png	Roc
+923832f4.png	Rocket
+b4ce3932.png	Rockies
+4b77d8e.png	Rocks
+e65bb5fc.png	Rodentia
+a08921c.png	Roger Milla
+a0b5857.png	Roger Moore
+70d6251a.png	Rolling pin
+11e59207.png	Rolls-Royce
+4b7a1dd.png	Roman
+c476784e.png	Roman Jakobson
+1949c69a.png	Roman Polanski
 26f4b5.png	Rome
+8cae08cc.png	Ronnie Barker
+26f4f9.png	Rook
+b57b1f80.png	Rooster
 4b7abb1.png	Roots
+4b7ada1.png	Ropes
+efc7fde1.png	Rosalind Franklin
+26f56f.png	Rose
+6e9bba72.png	Roundhouse
+9672c45e.png	Rovaniemi
+924143e8.png	Rowing
+92419a39.png	Roxana
+c8c29964.png	Roy Orbison
+ca2d5698.png	Royal Marines
+928c29d0.png	Rubber
+904dc571.png	Rubber boots
 240523a3.png	Rudyard Kipling
+14264.png	Rug
+d8a79199.png	Rugby School
+67833cb0.png	Russell Crowe
+9294245b.png	Russia
+92c46d0d.png	Ryazan
+142de.png	Rye
+84e5e29f.png	Réaumur
+4f5e934.png	Rømer
+13fbf.png	SAM
+9826cd9c.png	Sabre-toothed cats
 2733ad.png	Safe
 e0cd7dd3.png	Safe haven
+93290af2.png	Safety
+273411.png	Sail
+d2259e31.png	Sailing
+c97d49b5.png	Saint Bernard
+75bbd15b.png	Sakhalin
+4bf5a8c.png	Salsa
+273476.png	Salt
 1f4363fc.png	Salvador Dali
+932c2a31.png	Samara
 78ca8e91.png	Samarium
+d25f8897.png	Samovar
+2d0f0457.png	Samuel Beckett
+3761bc85.png	Samuel Eto'o
+e5995b24.png	Samuel Johnson
+37d0471f.png	Samuel Morse
+37f5fb32.png	Samuel Pepys
+2734a4.png	Sand
+d2685284.png	Sandals
+d269ef03.png	Sangria
 e3ac4323.png	Santa Maria
+d28d596f.png	Sapwood
 81790a1d.png	Sardinia
+1d90db0c.png	Sarojini Naidu
+8305ce64.png	Sasanian
+1952e91b.png	Satellite
+932fa3eb.png	Saturn
+d2d1c7f3.png	Sausage
+143c9.png	Saw
 cecdb1fa.png	Scandium
+4c019e5.png	Scarf
+d558ecac.png	Sceptre
+d57e136f.png	Scheldt
+f0d80c6e.png	Sculptor
+2a29983d.png	Sculpture
+1a21619f.png	Sean Connery
+274224.png	Seas
+4c102ee.png	Seats
+3917c648.png	Seawater
+418eee6a.png	Sedgefield
 4c11002.png	Seeds
+93610945.png	Seeker
 4c1202e.png	Seine
 d9202a7d.png	Selenga
 4ae52f7e.png	Selenium
+4ae84614.png	Seleucid
 fe7514b1.png	September
 9366d0ba.png	Serbia
+d56fae0b.png	Serge Gainsbourg
+dacf2466.png	Sergei Eisenstein
+ecf31.png	Sergei Ozhegov
+edd276c0.png	Sergei Yesenin
+952496a9.png	Service station
+595d2043.png	Settings
 4c14fed.png	Seven
+d9cfe639.png	Sextant
+9373c93d.png	Sforza
+4c25e0d.png	Shade
+dda34333.png	Shadows
+5a266beb.png	Shallow water
+4c25fc5.png	Shark
+4c26d3b.png	Sheep
+905cac23.png	Sheldon Harnick
+6a9e98e2.png	Sheldon Leonard
+4c26e10.png	Shell
+6e5f909.png	Sherlock Holmes
+938d0b89.png	Shield
+4c27c62.png	Shift
+e4b4505c.png	Shiitake
+938d2e55.png	Shinto
+4c292c8.png	Shoes
+345d2b3.png	Shoulders
 5fe58e21.png	Show answer
+dec47099.png	Shuttle
+df5c0d15.png	Siamese
+df69bea2.png	Sibling
 939877e9.png	Sicily
+4c2e39e.png	Sieve
+4c2e97d.png	Sight
+35efc073.png	Signal box
+dfe6c150.png	Sikhism
+1e7e0411.png	Silencer
+939c8075.png	Silent
+275275.png	Silk
+939cbf2d.png	Silver
+bd7b6ffd.png	Silver birch
+e008f975.png	Simurgh
+2752af.png	Sing
+1dc78304.png	Singapore
+222298ff.png	Sinister
+939fe644.png	Sister
 144c2.png	Six
+c84e2025.png	Sixth grader
+4c3bd1a.png	Skate
+e23f6cc5.png	Ski jumping
 27599d.png	Skin
 2915e0ab.png	Skip intro
+4c4073d.png	Skull
+4c43179.png	Slate
+4c43eb7.png	Sleep
+eebbfd02.png	Sleep deeply
+b13fbb4f.png	Sleepers
+b13fc9cb.png	Sleeping
+4c44ec9.png	Sling
+b8ae2056.png	Slippers
+4c4b3eb.png	Smell
+4c4d94f.png	Smoke
+4c518e9.png	Snail
+93de0b53.png	Snakes
+2765a3.png	Snow
+75686291.png	Snowballs
+a9db233f.png	Snowflakes are made from crystals of what?
+2767ab.png	Soap
+edb8a39a.png	Soapstone
+4c594a8.png	Sochi
+4b572c02.png	Sociology
+93ed7a59.png	Sodium
+276883.png	Soho
+ea2ede8b.png	Solaris
+ea301962.png	Soldier
+ea37ba36.png	Soluble
+7b12955d.png	Someone described as loquacious tends to do what?
+276935.png	Song
+ea8601af.png	Sorghum
+eaafcbb6.png	Soufflé
+4c5d9ad.png	South
+ce7b6e7b.png	South America
+bfc54857.png	South Korea
+308fe4fc.png	Southampton
+15e747ef.png	Southfork
+71e40366.png	Soybeans
+9f5357fa.png	Space station
+3ea528f3.png	Spacesuit
+4c60105.png	Spade
 4c601a9.png	Spain
+3d3415aa.png	Spartak Moscow
+5ab40fc2.png	Spasskaya
+4c60fb9.png	Spear
+4c61027.png	Speed
+aaed348c.png	Sperm whale
+ebba9e0e.png	Spiders
+ebbf18e4.png	Spinach
+4c62043.png	Spine
+f912d0a3.png	Spinnaker
+ebc0eb82.png	Spirals
+276c68.png	Spit
+9400a2fa.png	Sponge
+ec13eafa.png	Sponsor
+4c636f1.png	Spoon
+4c63791.png	Spots
+9400beb5.png	Spouse
+9401ee2d.png	Spring
+66e8be92.png	Spring on the Mekong
+389b86ed.png	Springfield
+4c6c018.png	Squab
+9411453d.png	Square
+7701e9e5.png	Square root
+d5077350.png	Squeegee
+4ab67e3e.png	St Moritz
+aaaf611f.png	St Paul's Cathedral
+fd6c954e.png	St Petersburg
+517c0c3c.png	Staccato
+f21d53dd.png	Stadium
+277a67.png	Stag
+4c7d3a3.png	Stamp
+f222d1a9.png	Stapler
+277a72.png	Star
+5250e7ca.png	Starfish
+4c7d441.png	Stars
 158fc110.png	Start game
 7ac5f204.png	Start question
 8dd72343.png	Starting Gemma…
+f2249914.png	Station
+4c7e130.png	Steam
+5837e8b2.png	Steaming
+4c7e1ab.png	Steel
+9c66c863.png	Stephen Covey
+f25b3eb2.png	Steppes
+f25d1fa9.png	Stettin
+47cb69c6.png	Stieg Larsson
+94365cd1.png	Stitch
 c31090be.png	Stockholm
+4c80845.png	Stone
+dca4a32c.png	Storm jib
 1cfffd64.png	Strait of Gibraltar
 72e47794.png	Strait of Malacca
+6e99e04d.png	Streamer
+64a5618d.png	Streatham
+f30f0e42.png	Stribog
+f30f3a62.png	Strings
+f30f41a6.png	Stripes
+753457d1.png	Strong wind
 766d0f7d.png	Strontium
+8bc8bbe2.png	Submarine
+94421cb7.png	Sudoku
+4c85d16.png	Sugar
 9973c324.png	Sully Prudhomme
+407b9764.png	Sulphuric acid
+94462bcf.png	Summer
+f47f7392.png	Summons
+1462c.png	Sun
+94467ddc.png	Sundae
+9446b6b6.png	Sunset
+a01e16d1.png	Superior
+98a300c4.png	Supreme Court
+f4c3096d.png	Surgeon
+4c88af2.png	Sushi
+9448fc95.png	Sussex
+bbc6e19f.png	Svalbard
+944ee2cc.png	Svarog
+ce492b9f.png	Sveriges Riksbank
 2785b1.png	Swan
+945e960c.png	Sweden
+f7743b7b.png	Swedish
+f7245596.png	Sweeping
+fe69fdb5.png	Swimsuit
+4ca91a2a.png	Swiss Guard
+e27d4012.png	Switchboard
+9eee2383.png	Switzerland
+4c965dd.png	Sword
+94635636.png	Swords
+77164354.png	Symposium
+94815e4f.png	System
+b2c526c8.png	T. S. Eliot
+14775.png	Tab
 6641558d.png	Table tennis
+94de6626.png	Tagine
+94df5a53.png	Tailor
+94df81e8.png	Taiwan
+dd553676.png	Take off
+81430abe.png	Talk a lot
+745fa68.png	Tampere
+27a906.png	Tang
+4cd781b.png	Tanga
+4cd7829.png	Tango
+4cd8c77.png	Taste
+94e430d6.png	Tatami
+27aa3e.png	Taxi
+b20c9569.png	Taxi drivers
+7ca72de.png	Tay Son
+94e6a53a.png	Taymyr
+8c0b2ae.png	Tbilisi
+fbd76e58.png	Tchaikovsky wrote his Melancholic Serenade for orchestra and which solo instrument?
+4cf2968.png	Teeth
+27b711.png	Teff
+a648d4ca.png	Telescope
 147fd.png	Ten
+1eb2f374.png	Tennessee
 951a04fb.png	Tennis
+27b817.png	Tent
+f18e8f4a.png	Tenth grader
+1f53707c.png	Terra Nova
+4cf6e79.png	Texas
 a6a96341.png	Thanh Hoa
+953e62e9.png	Thanks
+11ecc6b8.png	The Aleutian Islands extend west from which US state?
+eaa70016.png	The Appassionata is a piano sonata by which composer?
+71f26ba9.png	The Ascent
+79505fd9.png	The Black Death struck much of Europe in which century?
+e9ae7b42.png	The Cranes Are Flying
+bdaf43b1.png	The Hindenburg airship was named after a president of which country?
+218340a5.png	The Newlyn school of painters flourished in which English county?
+54117c50.png	The Parthenon was dedicated to which goddess?
+64678b47.png	The Phantom of the Opera is set in which city?
+3854d91d.png	The Prince was dedicated to Lorenzo of which Florentine family?
+ab91f91e.png	The Rhône rises in a glacier in which Swiss canton?
+59876d4d.png	The Santa Gertrudis cattle breed was developed on which Texas ranch?
+a8a4557e.png	The Sea Beggars fought against which power in the Dutch Revolt?
+f4217b2f.png	The Shard
+f006ba0c.png	The Sherpa people are especially associated with which country?
+2c90e2b9.png	The Tipitaka in Pali is the principal canon of which school of Buddhism?
+2fd0d844.png	The cathedral in Santiago de Compostela traditionally houses the remains of which apostle?
+8326b9de.png	The cougar's scientific name is Puma concolor. What does concolor mean?
+1949f44c.png	The dark feature informally called Cthulhu lies on which dwarf planet?
 e6bf5749.png	The element with atomic number 72 takes its name from the Latin name of which city?
 ff09eee4.png	The file does not match this version of Gemma.
+a778447b.png	The name punch is commonly linked to a Hindi word for which number?
+39d5350f.png	The old Cyrillic name tverdo corresponded to which sound in the Latin alphabet?
+f5b30e24.png	The owner
+4c7dccc9.png	The same customer
+587da42e.png	The textile name camlet was historically associated with the hair of which desert animal?
+2f9449f4.png	The town of Walnut Grove associated with Laura Ingalls Wilder is in which US state?
+cd1d6791.png	The waiter
 727aff63.png	Theodor Mommsen
+80da82a8.png	Theravada
+12c830ea.png	Thermo-
+9544bb24.png	Thomas
+e5e5a644.png	Thomas Edison
+6aac50d2.png	Thomas Hardy
+6ece3af1.png	Thomas More
 4d0b57e.png	Three
 e0af54bc.png	Three Wise Men
+95462148.png	Throne
+95463878.png	Thrust
+954d50bc.png	Ticino
+6f68a0a6.png	Tick tock
+954d572c.png	Ticket
+14870.png	Tie
+c7c93efd.png	Tieu Thuyet Thu Bay
+7aa90085.png	Tiger Woods
+954f13b4.png	Tigers
+14e5ee3a.png	Timaeus
+27c6ed.png	Time
+7ac0c101.png	Timetable
+189eddf9.png	Timor-Leste
+e32e01b6.png	Timothy Dalton
 4d130ec.png	Titan
+1548b306.png	Titanic
+4d131bc.png	Tithe
+94394c06.png	Titicaca
 4d1335d.png	Titus
 1adab5f4.png	To Hoai
+a734bd4b.png	To which insect order do dragonflies belong?
+1e824cf4.png	Toaster
+27dc89.png	Toes
+1f1d50bc.png	Tolstoy
+c23eb3a3.png	Tom Cruise
+71dd8e2f.png	Tom Hanks
+b63ce33.png	Tom Stoppard
+c6086325.png	Tomorrow
+4fc83da6.png	Tony Blair
+4d3d9bb.png	Tools
+4d3ef1f.png	Touch
+1f9bf79f.png	Tour guides
+4d3f6e9.png	Tower
+78bc18c0.png	Tower Bridge
+392ea794.png	Town assembly
+4d5012b.png	Track
+95cb24a8.png	Tracks
+a3007eb8.png	Tracksuit
+170b350a.png	Traditional writing quills were often taken from which bird?
+4d501e8.png	Train
+70e4a313.png	Train drivers
 27e74b.png	Tran
+9b23aa9a.png	Transformers
+bf4150a6.png	Treasure Island
 e5378523.png	Treaty of Paris
 286e41fd.png	Treaty of Rome
 f8790eee.png	Treaty of Versailles
 cc6118b7.png	Treaty of Vienna
+756a06ee.png	Trebuchet
+464fd2e3.png	Tree resin
+23eb5f6c.png	Tri Tan
+5d206e28.png	Triangle
+5d22e0b0.png	Triassic
+4d51fa5.png	Triga
+2411dfd8.png	Tritium
 2411f57d.png	Tritone
+b81c24d5.png	Troitskaya
+680145c0.png	Trombone
+27e9ad.png	Trud
+24b49050.png	Truffle
+24b7e3a9.png	Trumpet
+724491ea.png	Trumpets
+95d4655f.png	Trunks
+4d66b06.png	Tudor
+16d7f099.png	Tug of war
+4d68852.png	Tulip
+27f414.png	Tuna
+4b25de4.png	Tungsten
+4d69ed6.png	Turin
 95fd42ce.png	Turkey
+4d69f1b.png	Turku
 bc2976c.png	Turn off
 29ab7042.png	Turn on
+95fd4e84.png	Turnip
+29b57b9b.png	Tuscany
+27f6cf.png	Tver
+96138eb9.png	Twelve
 14a2c.png	Two
 b094a92c.png	Two safe havens
 15a93bdc.png	Two wrong answers have been removed.
+5f533c4d.png	Typewriter
+b7d15009.png	Typewriter ribbon
+5150cc99.png	Tyrrhenian Sea
+3675587e.png	US dollar
+88c7a3f2.png	Udachnaya
+29d0dd59.png	Ullswater
+f5def903.png	Ultrasound
+975c4e47.png	Ulysses S. Grant
+973a3420.png	Umbria
+74229252.png	Under the laws of badminton, how many feathers form a regulation feather shuttlecock?
+3ae57df0.png	Under which dynasty was the tenth day of the third lunar month designated for the Hung Kings commemoration?
+4e16755.png	Unity
+abb.png	Up
+285ba8.png	Ural
+978027c8.png	Uranus
 6e2ce33f.png	Urbain Le Verrier
+597ff0d5.png	Ursidae
 e9d2bae3.png	Use each lifeline once. Advice can be wrong.
 bfbeb8bd.png	Use offline hint
+4e3a797.png	Usher
+984a3eaa.png	Valais
+b3417b5e.png	Valentine's Day
+984a677f.png	Valley
+28b94c68.png	Vasily Aksyonov
+daffa247.png	Vasily Surikov
+28a087.png	Veld
 9883a2ac.png	Venice
 4eb7a5d.png	Venus
+7826e1b9.png	Verdict
+98858bff.png	Verona
 52ec26f8.png	Vespasian
+93cacb10.png	Veterans Day
+7e0ae1b0.png	Viaduct
+53b44bee.png	Victor Hugo
+4799fabf.png	Victoria
 98b7fd6f.png	Vienna
+71d0ba9e.png	Vietnam’s Stance
+98b81e32.png	Viewer
+7ea93c8c.png	Village
+7eaa4512.png	Vilnius
+f5fd4f27.png	Vincenzo Bellini
+7ec252ce.png	Vinegar
+535b75e7.png	Vinyl grooves
 98bc8115.png	Violin
+7f0a8852.png	Visible
+e1feb646.png	Vladimir
+b81997fb.png	Vladimir Dahl
+fb09e258.png	Vladimir Nabokov
+57cfbc46.png	Vladivostok
+935161bc.png	Volatile
+88e239d2.png	Volcano
 4effccd.png	Volga
 31a8a80c.png	Volleyball
+8174e4e0.png	Vombatidae
+8c95ce49.png	W. B. Yeats
+fa91f6c8.png	W. H. Auden
+4f7ad60.png	Waist
 c93c16c5.png	Walk away
 ad9b3fa8.png	Walk away to keep your current winnings.
 5e46c21a.png	Walk away?
+88b41565.png	Walk slowly
+f3deb7d0.png	Walt Whitman
+4f7b8c8.png	Waltz
+152c8.png	War
+2101d7dc.png	Wardrobe
+9a021421.png	Warsaw
+41dd11ea.png	Washing machine
+13fe41b0.png	Washington
+4f7d28c.png	Wasps
+a655719d.png	Watches
+4f7d4f7.png	Water
+158508f6.png	Water buffaloes
+94437230.png	Water droplets
+e83f4d53.png	Water lily
+6ab6ce42.png	Watergate
 ec793c1c.png	Watermelon
+2906ea.png	Watt
+4f7dc7a.png	Waves
+152ce.png	Wax
+9a32c390.png	Weaver
+c84e121.png	Webbed feet
+2915cf.png	West
+f70b32ea.png	West End
+961213dd.png	West Side Story
+c8e37d26.png	What Japanese toggle traditionally secured a small container to an obi?
+777597f7.png	What animals does a shepherd usually tend?
+3ea3af11.png	What are the fine lines that appear in skin with age called?
+91ee1449.png	What are the great grasslands around Buenos Aires called?
 45bf7d2b.png	What colour is the star on the flag of Vietnam?
+cade4c01.png	What colour was the gun in the title of a 1974 James Bond film?
+a234e341.png	What comes next when counting one, two, three and four?
+b67a7bd7.png	What cooking method involves submerging food in hot oil?
+7d83d7da.png	What creatures formed Medusa's hair in Greek myth?
+f6d67dc9.png	What date is Christmas Eve in December?
+e4f56693.png	What did Bette Nesmith Graham invent to correct typing errors?
+96855bc9.png	What did Cinderella lose as she left the ball?
+ba3bf1c3.png	What did Le Ngoc use to produce his 1951 portrait of Ho Chi Minh?
+e71c478c.png	What did an early telephone operator use to connect callers?
+9b853c52.png	What did early astronomers imagine the Moon's dark maria to be?
+71fe4e0c.png	What did the Old East Slavic word detinets refer to?
+56d4df7a.png	What do airline passengers normally do before boarding a plane?
+f437a8d1.png	What do babies use to chew after teething?
+8445418d.png	What do dairy farmers collect from cows?
+74919968.png	What do deciduous trees typically shed in autumn?
+a5ed4e4c.png	What do honeybees collect from flowers to make honey?
+ffe582ba.png	What do hopeful people see at the end of the tunnel?
+79c2b3be.png	What do leather chaps protect when worn by a cowboy?
+7c50d40b.png	What do performers mostly do in an opera?
+9bf315.png	What do streetcars usually run on?
+d37f52e3.png	What do vertical bars around a real number usually denote?
+2d7b18ba.png	What do we call land surrounded by water?
+3b71b9a.png	What do we call the first light of day?
+ac069519.png	What do you call a person who writes poems?
+b0f1371c.png	What do you call an angle of exactly 90 degrees?
+6e1c8364.png	What do you knock down in tenpin bowling?
+cb8aaa54.png	What do you normally use with water to wash your hands?
+1e5a172d.png	What do you tie in a shoelace?
+e9869f5a.png	What do you usually stick on an envelope to pay postage?
+63b1076.png	What document sets out who should inherit a person's possessions?
+7b5756f.png	What does Santa traditionally carry in his sack?
+1fb4c79e.png	What does a freelance news photographer primarily use?
+e960e82d.png	What does a portable cassette player use to store music?
+ba244ed1.png	What does a potter centre on a wheel before throwing a bowl?
+dd4c90e4.png	What does an astronaut wear during a spacewalk?
+4fbe1442.png	What does an entomologist study?
+4be9de79.png	What does the H in Britain's NHS stand for?
+6a17075a.png	What does the medical assistant attempt to extract in Chekhov's story Surgery?
+9ddb4713.png	What food was associated with immortality among the Greek gods?
+a0c6455.png	What frozen dessert is served in a cone?
+8584def2.png	What household task involves cleaning clothes?
+d2d808bf.png	What is Earth's natural satellite?
+bcf034fd.png	What is a cluster of three asterisks arranged in a triangle called in typography?
+b9c50dac.png	What is a group of senior government ministers called in Britain?
+1fb4abf.png	What is a large printed advertisement on a wall called?
+7328ec39.png	What is a scheduled break between two parts of a concert called?
+ada2d651.png	What is a young deer called?
+f5c16882.png	What is a young pigeon called in culinary terminology?
+acbbff19.png	What is another name for the navel?
+49f9a5b5.png	What is another word for maize?
+5bf25046.png	What is baked on The Great British Bake Off?
+14b3e277.png	What is crossed beneath the tiara on the Vatican City coat of arms?
+fbb33afc.png	What is the capital of Georgia, the country in the Caucasus?
 27ecec91.png	What is the change from liquid water to solid ice called?
+79c237b2.png	What is the coloured ring around the pupil called?
+ac208c5.png	What is the longest continental mountain range above sea level?
+4b194c12.png	What is the name for a word that reads identically in reverse?
+e121c734.png	What is the name of an ice cream dessert topped with syrup and often a cherry?
 7868a10a.png	What is the probability of rolling a prime number on a fair die numbered 1 to 6?
+a667fe6a.png	What is the scientific family name for wombats?
+2f6b2388.png	What is traditionally blown out on a birthday cake?
+5a2de70d.png	What kind of animal was Humphrey, a resident of 10 Downing Street from 1989 to 1997?
+253602e9.png	What kind of geographical feature is Siberia's Lena?
+aeaf2eab.png	What kind of place in Malaysia gave the Nipah virus its name?
+ee194aeb.png	What kind of vehicle was the Saturn V?
+87305125.png	What kitchen vessel whistles when water boils in some models?
+1f23e0d5.png	What long striped accessory was a hallmark of Tom Baker's Doctor Who costume?
+553072a2.png	What might a hunter follow in fresh snow?
 f86554ff.png	What number does the Roman numeral X represent?
+b31fb903.png	What optical effect produces your image in a flat mirror?
+4e1489d7.png	What physical quantity has the SI unit tesla?
+bca5e399.png	What physical quantity is measured in a unit named for Alessandro Volta?
+8c992ec1.png	What profession does Tom Hanks portray in the film Sully?
+e04c895c.png	What railway structure arranges locomotive stalls around a central turntable?
+a08c6496.png	What rotates meat above a fire?
+131dda57.png	What snack is made by heating kernels until they burst?
+bdc57c0b.png	What striking feature helps a fennec fox shed heat?
+49fbf534.png	What structure often surrounds a medieval castle with water?
+3eccfa88.png	What tiny drops in the air can split sunlight into a rainbow?
+8e253037.png	What type of chariot crowns Berlin's Brandenburg Gate?
+d1844a68.png	What usually grants you admission to a theatre performance?
+f1a22671.png	What usually rises from a lit wood fire?
+dfc4ddf0.png	What was Mir, launched by the Soviet Union in 1986?
+c578acf2.png	What was the German name of Szczecin, birthplace of Catherine the Great?
+8812cfce.png	What was the birth name of Pope John Paul I?
+77a3dbe9.png	What was the first kimberlite pipe discovered in Yakutia in 1954 called?
+ffeb42cb.png	What was the name for a feudal estate held in return for service?
+bbd54828.png	What was the profession of Hippocrates?
+4facac7.png	Wheat
+9a5e9c98.png	Wheels
+484acdfa.png	Where do arriving air passengers normally collect checked bags?
+ca605c5f.png	Where is a top hat worn?
+3c01e3be.png	Where would a driver normally buy petrol?
+efc5e83f.png	Where would you buy a freshly baked loaf?
+f040d0b5.png	Where would you find your metatarsals?
+1cffa9c0.png	Where would you play ice hockey?
+e7f492a8.png	Which African footballer won the Ballon d'Or in 1995?
+a870ff4b.png	Which Alpine town hosted the inaugural Winter Olympics in 1924?
+df80b7ae.png	Which American inventor patented a mechanical reaper in 1834?
+d3ee3e05.png	Which Belgian city is closely associated with the stew called waterzooi?
+9326c3a9.png	Which British TV detective was created by Colin Dexter?
+b3e3dc17.png	Which British author wrote the original seven Harry Potter novels?
+315d5faf.png	Which British chamber is elected directly by voters?
+e41014fe.png	Which British prime minister also served as Chancellor of the Exchequer from 1924 to 1929?
+6e1f6cf7.png	Which British prime minister was born in Edinburgh in 1953?
+157ad4d0.png	Which Brontë sister wrote Wuthering Heights?
+7e82fe28.png	Which Byzantine dynasty used a double-headed eagle during its last centuries in power?
+136049a8.png	Which Canadian province includes the region that gave the Labrador retriever its name?
+8fcbc41a.png	Which Defoe protagonist was born in Newgate Prison?
+2d7ec1d.png	Which Egyptian sacred bird is often linked with the Greek phoenix?
+35b3076d.png	Which English king married Eleanor of Aquitaine in 1152?
+e53f841a.png	Which English school is located across the Thames from Windsor?
+b2b834d9.png	Which European country hosted the men's football World Cup in both 1934 and 1990?
+dc10673b.png	Which Finnish city on the Arctic Circle is home to Santa Claus Village?
+ea778360.png	Which French actress established an animal welfare foundation in 1986?
+f0fbe270.png	Which French diplomat promoted and oversaw the construction of the Suez Canal?
+a5448487.png	Which French monarch was executed in January 1793?
+1ec6123a.png	Which Greek god corresponds to the Roman Cupid?
+7c282f15.png	Which Italian cheese is traditionally grated over pasta?
+dffa7f10.png	Which Italian craftsman is credited with inventing the piano around 1700?
+b6cfb19d.png	Which Italian region includes the city of Udine?
+163f72cf.png	Which Kremlin tower houses the chimes heard at Moscow's New Year celebrations?
+a269b676.png	Which London landmark was completed in 1894 after eight years of construction?
+9b9b44c7.png	Which London professionals traditionally study a street test called the Knowledge?
+f00db83.png	Which New Zealand fly-half scored the only drop goal of the 1987 Rugby World Cup final?
 a86982d2.png	Which Roman emperor commissioned the original construction of the Colosseum?
+99f8b9c6.png	Which Roman emperor wrote the Meditations while campaigning along the Danube?
+fb8a4a49.png	Which Roman god famously wielded a thunderbolt?
+60f67949.png	Which Russian city inherited the Makaryev Fair after the fire of 1816?
+f7ca6d52.png	Which Russian football club toured Britain in 1945?
+b00619c6.png	Which Russian novelist wrote The Island of Crimea?
+9951944e.png	Which Russian poet married American dancer Isadora Duncan?
+4d5ac821.png	Which Russian poet wrote the cycle Requiem about Stalinist repression?
+b9c5bf70.png	Which Russian poet wrote the philosophical lyric Silentium! in the 19th century?
+a46f4a84.png	Which Russian port on the Kola Peninsula lies north of the Arctic Circle?
+5f1668ee.png	Which Russian revolutionary newspaper had a name meaning spark?
+90affaf6.png	Which Russian surgeon pioneered the use of plaster casts during the Crimean War?
+dcbce401.png	Which Russian writer collaborated with Ilya Ilf on The Twelve Chairs?
+9d0fcb48.png	Which Shakespeare hero is called the Prince of Denmark?
+18ea9d47.png	Which Shakespeare play opens with the Duke of Gloucester reflecting on a winter of discontent?
+318f0583.png	Which Siberian peninsula contains Cape Chelyuskin?
+91901917.png	Which Slavic deity is traditionally associated with spring and fertility?
+17fb72d8.png	Which Soviet director made the 1972 film Solaris?
+b94701c4.png	Which Soviet film follows a soldier named Sukhov across Central Asia?
+10366383.png	Which Soviet writer and palaeontologist published The Razor's Edge in 1963?
+b7118c4c.png	Which Swedish novelist co-wrote a famous autobiography with footballer Zlatan Ibrahimovic?
+3c1a02f5.png	Which US federal holiday falls on the first Monday of September?
+f1a19ba9.png	Which US president presided over the dedication of the Statue of Liberty in 1886?
+cb110acb.png	Which US senator's 1987 presidential campaign was linked to the yacht Monkey Business?
+18a4cfb7.png	Which US-built airlock was installed on the International Space Station in 2001?
+61940af4.png	Which United Nations observance falls on 19 November?
+addefa63.png	Which Washington complex gave its name to a scandal involving a 1972 break-in?
+cf12cf58.png	Which academic field takes its name from a Greek term for household management?
+762921a5.png	Which activity is a martial art?
+440b08b6.png	Which actor played John McClane in Die Hard?
+965e4eac.png	Which adjective comes from the Latin for right-handed and means skilful?
+67af75ad.png	Which ancient Roman city was buried by Vesuvius in AD 79?
+901b85fc.png	Which ancient civilisation built the temples at Abu Simbel?
+213cb913.png	Which animal famously spends much of winter asleep in a den?
+e4f84a40.png	Which animal fatally wounded Adonis in a common version of the Greek myth?
+243008ab.png	Which animal has a bushy tail and is famous for cunning in fables?
 9ff369b9.png	Which animal is famous for its black and white stripes?
+5b71a988.png	Which animal joins the donkey, dog and cat in the Bremen Town Musicians?
+b4c7c3b5.png	Which animal normally maintains a higher body temperature than humans?
+a0f4a087.png	Which animal pursues Antigonus offstage in Shakespeare's The Winter's Tale?
+a5687fcf.png	Which animal traditionally faces a matador?
+66e2ee07.png	Which animals are brought back to life in Jurassic Park?
+34850b96.png	Which animals compete in the traditional festival of Do Son in Hai Phong?
+980762fd.png	Which appliance can run a spin cycle?
+dfd4dc45.png	Which architect designed both the Louvre Pyramid and the East Building of Washington's National Gallery of Art?
+671f9b7e.png	Which art form made Vasily Polenov famous?
 6b0e93f2.png	Which artist painted Guernica?
 688fb24d.png	Which author created the fictional detective Hercule Poirot?
+2ee9b02e.png	Which author created the governess Becky Sharp?
+e1b9664a.png	Which author created the student Raskolnikov?
+f220a4e5.png	Which author died after a duel with Georges d'Anthès?
+268c1169.png	Which band won the 1989 Grammy for hard rock or metal with Crest of a Knave?
+2480119c.png	Which beans are traditionally used in Hanoi’s sweet dish che kho?
+50b28b53.png	Which bird completes the British phrase as sick as a what?
+5feed9e9.png	Which bird inspired a famous ode by John Keats?
 a1fad2c4.png	Which bird is known for its ability to mimic human speech?
+eaaad23e.png	Which bird is one of the twelve Chinese zodiac animals?
+5c8e022c.png	Which body part connects your head to your shoulders?
+d40384f4.png	Which book explains the meanings of words?
+74bbc6eb.png	Which branch of medicine concerns pregnancy and childbirth?
+d119cc4.png	Which branch of the armed forces traditionally operates destroyers?
+cc161143.png	Which brewery registered the red triangle as the first UK trade mark in 1876?
+45bb2648.png	Which car maker produced the DB5?
+7d7c887e.png	Which cat breed is famous for sometimes having no tail?
+8815837f.png	Which cereal is traditionally used to make some Polish vodkas?
+eb933661.png	Which cetacean is a toothed whale rather than a baleen whale?
+f008c591.png	Which chess piece can jump over others in a normal move?
+709b34d1.png	Which city became Russia's capital again in 1918?
+b2d91084.png	Which city hosted the 2001 FA Cup final while Wembley was being rebuilt?
+caef0e41.png	Which city hosted the first international film festival in 1932?
 97d54061.png	Which city hosted the first modern Olympic Games in 1896?
+cb580feb.png	Which city is home to Red Square?
+72d8807c.png	Which city is home to the Golden Gate built under Andrei Bogolyubsky in the 12th century?
+949c5912.png	Which city is home to the Hermitage Museum?
 18b4b800.png	Which city is home to the Prado Museum?
 34340825.png	Which city is the capital of Vietnam?
+503fcbd1.png	Which city provides the setting for Eduardo De Filippo's play Filumena Marturano?
+b34de651.png	Which coarse tool shapes wood using raised individual teeth?
+8c26c837.png	Which colour is associated with first place at the Olympics?
+d5f608a4.png	Which colourful sail is designed to balloon out ahead of a yacht when sailing downwind?
+38282c56.png	Which comedian was the longtime stage partner of Eric Morecambe?
+10d2f0b8.png	Which commodity was targeted by the Arab embargo of 1973?
+a8e0609.png	Which composer directed the Paris Conservatoire when Liszt was refused admission in 1823?
 9c6fbd31.png	Which composer wrote the Moonlight Sonata?
+90ca83d6.png	Which constituency did British Home Secretary Jack Straw represent from 1979 to 2015?
+26020254.png	Which country contains the town that gave the duffel bag its name?
 82d1bd25.png	Which country gave the Statue of Liberty to the United States?
 e8360b58.png	Which country has coastlines on both the Caspian Sea and the Persian Gulf?
+66f7ee7c.png	Which country shares Victoria Falls with Zimbabwe?
+19eca830.png	Which country shares the island of New Guinea with Indonesia?
+f3834c0e.png	Which country's national police include the Carabinieri?
+68274d23.png	Which creature is proverbially slow and carries a spiral shell?
+e481e479.png	Which currency is legal tender in the Cook Islands alongside local issues?
+abb78e7d.png	Which dance lends its name to a pattern of round dots?
+ef10dae3.png	Which date celebrates the Vietnamese language among Vietnamese communities abroad?
+b8f6cadc.png	Which day comes immediately after today?
+c0a0c953.png	Which designer was nicknamed Capability and shaped many English gardens?
+836340d4.png	Which detective shares lodgings with Dr Watson?
+6450f77d.png	Which device lets a car's drive wheels turn at different speeds in a bend?
+38863b53.png	Which device with a falling blade became associated with the French Revolution?
+63ee5ae5.png	Which diarist recorded the Great Fire of London in 1666?
+857d760e.png	Which direction is opposite to right on a map page?
+380f5383.png	Which direction lies at 270 degrees on a compass?
+a0e62ba9.png	Which document formally attests that a product meets a required standard?
+99eb2999.png	Which dramatist wrote the trilogy Wallenstein?
+43555f74.png	Which drink is often served with a ladle from a large party bowl?
+10aa6193.png	Which drink traditionally combines fruit and red wine in Spain?
+56c4e4ab.png	Which dynasty established China's Order of the Double Dragon?
+b58cb936.png	Which dynasty founded the great library of ancient Alexandria?
 71448f68.png	Which dynasty issued the Vietnamese legal code known as the Hong Duc Code?
+c3b8c6d2.png	Which element did Bernard Courtois discover while processing seaweed ash?
 618298fc.png	Which element gives blood its red colour as part of haemoglobin?
 8d1aa7f9.png	Which element was named after the Scottish village of Strontian?
+ef64d197.png	Which emperor was married to Catherine I, after whom Yekaterinburg was named?
+9879fb63.png	Which empress ruled Russia throughout 1726?
+467af44c.png	Which event marks the start of January in the Gregorian calendar?
+f2a332c1.png	Which expedition ship took Fridtjof Nansen into the Arctic ice in 1893?
+a8b8804d.png	Which fabric is made from the fleece of sheep?
+b42906d8.png	Which farm animal is famous for eating almost anything and sporting a beard?
+be7826c2.png	Which fibre comes from the cocoons of certain moths?
 e4595cde.png	Which fictional town is the main setting of One Hundred Years of Solitude?
+766b5709.png	Which figure opens the traditional sequence in the Russian skittles game gorodki?
+12d7d070.png	Which film director made the comedy The Irony of Fate?
+a28592a4.png	Which film producer inspired the first names of Sheldon and Leonard in The Big Bang Theory?
+682071b7.png	Which film won eleven Oscars at the 1998 Academy Awards?
+da31f990.png	Which floor covering can you roll up?
+46ffd525.png	Which flower is famously depicted in Monet's Giverny pond paintings?
+34e08717.png	Which flower typically grows on a prickly stem?
+30661f54.png	Which flowers traditionally symbolise remembrance in the British Commonwealth after World War I?
+57985e83.png	Which food is traditionally stuffed into a casing?
+b7af12d4.png	Which footwear protects your feet in deep puddles?
+ed59e6e7.png	Which force opposes an aircraft's motion through the air?
+72496f48.png	Which fruit contains a single hard stone?
+112218e2.png	Which fruit gives its name to an oval type of tomato?
 e7bf448f.png	Which fruit is central to the Vietnamese legend of Mai An Tiem?
+de953097.png	Which garment is a Scottish tartan skirt?
 676d8075.png	Which gas accounts for the greatest volume of dry air near Earth's surface?
+65849d56.png	Which geological period immediately preceded the Jurassic?
+4c7edc9f.png	Which geological period takes its name from the Latin word for chalk?
+dec8191d.png	Which giant bird carries Sinbad away from an island in the Arabian Nights?
+5db3665a.png	Which guards traditionally protect the pope at the Vatican?
+267e18f8.png	Which insects were targeted by William Gorgas during construction of the Panama Canal?
+8c9af22e.png	Which institution established the economics prize in memory of Alfred Nobel?
+acb37182.png	Which instrument belongs to the woodwind family?
+cfe7bb64.png	Which instrument is a metal disc struck with a mallet?
 e00f4f01.png	Which instrument is played by blowing air across a hole?
 5d3fc22.png	Which instrument measures atmospheric pressure?
 22032513.png	Which instrument plays the extensive solo cadenza in the first movement of Bach's fifth Brandenburg Concerto?
+b35a1fce.png	Which inventor patented dynamite in 1867?
 66730eae.png	Which is the largest ocean on Earth?
+e03ae1a9.png	Which island did Anton Chekhov visit to study a penal colony in 1890?
+6a92c04f.png	Which island group lies between the Laptev and East Siberian seas?
+da4beca3.png	Which island group, just off Florida, includes Bimini?
 f334d691.png	Which island has the largest area in the Mediterranean Sea?
+63b74d76.png	Which joint links your upper arm to your forearm?
+eeabd433.png	Which keyboard key usually moves the cursor to the next form field?
+c0d8714c.png	Which kingdom had its capital at the rock-cut city of Petra?
+54e4dd.png	Which lake is home to the nearly transparent fish called the golomyanka?
+d5162b28.png	Which lake straddles Peru and Bolivia?
+12d996e9.png	Which language did the first Nobel literature laureate primarily write in?
+26797952.png	Which large dog is famous for Alpine rescues?
+a6d70afe.png	Which leader challenged the Roman general Aetius at the Catalaunian Plains in 451?
+76a2c8e8.png	Which leafy green is a classic ingredient in spanakopita?
+59509d5f.png	Which legendary king gave the Aegean Sea its name?
+81283eca.png	Which magazine first published its list of the 400 richest Americans in 1982?
+b4a9db74.png	Which material is traditionally carved to make Bogorodsk toys?
+2d9bc039.png	Which material is used to make a traditional Scottish tweed jacket?
+2906f841.png	Which material might a sculptor carve with a chisel?
+e60e4263.png	Which material traditionally strikes sparks from flint?
 3568260f.png	Which mathematician proved the prime number theorem independently of Jacques Hadamard in 1896?
+efe42ec7.png	Which message means a video game has ended?
+ef13e6da.png	Which metal is the main ingredient of ordinary steel?
+5c7c3fbc.png	Which metal owes its name to the miners' mischievous kobold of German folklore?
+e700b2cb.png	Which military title was granted to Alexander Suvorov in 1799?
+2e45dfa.png	Which ministry did Pyotr Stolypin lead while serving as Russian prime minister?
+e4ad2574.png	Which month ends the calendar year?
 2e65818.png	Which month has exactly 28 days in a non-leap year?
 cf12b2ac.png	Which moon of Saturn has lakes of liquid methane and ethane on its surface?
+76743812.png	Which musical direction calls for short, detached notes?
+e668a06b.png	Which musical features Eliza Doolittle learning to speak like a lady?
+3823131e.png	Which musical instrument has bellows and keys?
+363165fe.png	Which nation did Uruguay defeat in the 1930 World Cup final?
+cbdf6611.png	Which nation won the 1994 World Cup final on penalties?
+effc02b5.png	Which national capital was once known in English as Tiflis?
+739c3723.png	Which nationality was Alfred Nobel?
+50d04e1a.png	Which naturalist belonged to the Glutton Club while at Cambridge?
+ed1b25b.png	Which nickname is associated with Mumbai's Hindi film industry?
+dea760dd.png	Which object is designed to open a door lock?
+8a11e22b.png	Which object is raised on a flagpole?
+34ac8027.png	Which object is traditionally placed on a king's head at a coronation?
+baee4648.png	Which of these animals is a snake?
+c4223b7d.png	Which of these cities is in Ukraine?
+cf5c791e.png	Which of these foods is a flower bud rather than a fungus?
+cee0cc8d.png	Which of these is a type of curry?
+19d9df88.png	Which of these is worn on the head?
+6f0e4ff7.png	Which of these marine animals breathes through lungs?
+6aec428b.png	Which of these nations is landlocked?
+f6d84a86.png	Which of these sea creatures belongs to the phylum Porifera?
+ff59ec0c.png	Which of these seas is named after a colour?
+8e8a1412.png	Which of these was a ship on Columbus's 1492 voyage?
+24a26f7c.png	Which orchestral family includes the French horn?
 9465be5a.png	Which organ forms the largest external barrier of the human body?
+665a496f.png	Which outdoor meal is often carried in a basket?
+97944e05.png	Which papal name was chosen by Cardinal Giacomo della Chiesa in 1914?
+189e6030.png	Which part of a book lists the chapters and their page numbers?
+2120dc49.png	Which part of a chicken provides the drumstick?
+185c2612.png	Which part of a screw-in light bulb fits into the socket?
+dc0cce96.png	Which part of an aeroplane supplies most of its lift?
+48bc27.png	Which part of an egg helps emulsify traditional mayonnaise?
+f177f599.png	Which party decoration may burst when pricked with a pin?
+a6959b6c.png	Which pattern consists of long parallel bands?
+84e7c5fc.png	Which pedal increases engine speed in a conventional manual car?
+61281ad3.png	Which peninsula lies outside Asia?
+c544c4d8.png	Which periodical first published Nam Cao’s short story Doi Thua in 1943?
+71119d17.png	Which philosopher composed the piano piece Ermanarich?
+91d9a7b4.png	Which physician published a collection of prophetic quatrains in Lyon in 1555?
+2853324a.png	Which physicist directed the construction of the Soviet F-1 reactor?
 1e111f74.png	Which physicist introduced the exclusion principle in 1925?
+dfd1f9f4.png	Which pirate died in a 1718 battle near Ocracoke Island?
+749a79b3.png	Which planet has a hotter average surface than Mercury?
+41a9fffc.png	Which planet is famous for its spectacular rings?
 88790017.png	Which planet is home to the human race?
 24db7afe.png	Which planet rotates on its axis more slowly than it travels around the Sun?
+60e33781.png	Which plant group includes the variety known as a cranesbill?
+29148fcc.png	Which playwright originally wrote Waiting for Godot in French?
+d4de8965.png	Which poem by Le Anh Xuan links the Truong Son range to paternal ambition and the Mekong to maternal love?
+f736a9b5.png	Which poet created the character of Vladimir Lensky?
+64cc442a.png	Which poet dedicated The Waste Land to Ezra Pound?
+ddb49c8c.png	Which poet wrote the First World War poem In Flanders Fields?
+f85f759d.png	Which precious metal is traditionally associated with a 50th wedding anniversary?
+b627cf1a.png	Which prefix comes from the Greek for icy cold?
+7c2accfe.png	Which presidential candidate appeared on Rowan and Martin's Laugh-In in September 1968?
+5ec6655.png	Which profession specialises in making and studying secret codes?
+a9a11ee1.png	Which professional designs buildings?
+3a2c91b8.png	Which professional represents clients in court?
+ca69daf1.png	Which pupil is usually youngest in a school?
+4c84ecf5.png	Which purple fruit becomes a prune when dried?
+9125ef51.png	Which quality helps an artist invent new ideas?
+d789c4dc.png	Which railway components support the rails and keep them the correct distance apart?
+f857ed5.png	Which range includes the peak K2?
+ab34d31e.png	Which regular survey counts a country's inhabitants?
+c29ba427.png	Which religion traditionally recognises the line of 24 Tirthankaras?
+1890d57e.png	Which religious observance involves fasting from dawn to sunset for a lunar month?
+1f41956a.png	Which repeated sound often represents a car horn in cartoons?
+52dbcd9a.png	Which ritual is associated with Russian Orthodox celebrations of Epiphany in January?
 2a5eb1f.png	Which river flows through Vienna, Bratislava, Budapest and Belgrade?
+24e27055.png	Which river flows through the Russian city of Oryol before joining the Volga at Nizhny Novgorod?
+64956917.png	Which river gave Amsterdam the first part of its name?
 41bad4a.png	Which river is the only natural outflow of Lake Baikal?
+aa6d2378.png	Which ruler is portrayed by the Bronze Horseman in St Petersburg?
+10059972.png	Which saint gave his name to a type of French horse-drawn cab?
+b9b856f1.png	Which scan uses high-frequency sound waves?
+83ac61e0.png	Which sea receives the Ural River?
 178651e7.png	Which sea separates northeast Africa from the Arabian Peninsula?
+526bae44.png	Which sea separates the Balkan Peninsula from the west coast of Anatolia?
+ebd6f922.png	Which season follows winter?
+7c6dd08f.png	Which season normally arrives after autumn?
+839ae0dc.png	Which seasoning commonly shares a table with pepper?
+eeabda99.png	Which section of a regulated Vietnamese poem is absent from the classic four-part funeral oration?
+146f6c65.png	Which sense can warn you of burning toast in another room?
+192f0d32.png	Which sense do you use when something catches your eye?
+98393231.png	Which shape is used exclusively for stop signs among standard US regulatory road signs?
+43fb6cf4.png	Which silent film star played the Little Tramp in black-and-white comedies?
+8f9ca382.png	Which singer lived at Graceland in Memphis?
+b74d5b4e.png	Which singer was born Shahnour Varinag Aznavourian in Paris?
+6838b2be.png	Which skill would you learn in a culinary class?
+e008b7d4.png	Which sliding metal bar can secure a door?
+5353ed56.png	Which small object fastens a shirt through a matching hole?
+a815289c.png	Which smartphone menu usually lets you adjust screen brightness?
+e1bb4d96.png	Which snow-covered peak overlooks the Bolivian city of La Paz?
+4d732118.png	Which soldiers originally rode to battle but typically fought on foot?
+56c234e8.png	Which specialist studies behaviour and mental processes?
+ab3ec8f5.png	Which species is known botanically as Quercus robur?
+33023e98.png	Which sport features goalkeepers and penalty kicks?
+99caf480.png	Which sport involves pinning an opponent's shoulders to a mat?
 472bfcf6.png	Which sport uses a shuttlecock?
 6165dd7c.png	Which strait separates Spain from Morocco?
+87e5ee0b.png	Which substance is used to season food and melt ice on roads?
+edaad37e.png	Which symbol appears at the start of a musical staff to specify pitch?
+180e2a13.png	Which term means a person's husband or wife?
+4c5e765b.png	Which theatre employed Fyodor Fedorovsky, designer of the Kremlin's ruby stars?
+97490316.png	Which three-letter name belongs to the computer in 2001: A Space Odyssey?
+abb981c.png	Which time of day is 12 pm?
+77b5faa7.png	Which tool appears alongside a sickle on the former Soviet flag?
+c265f5b.png	Which tool holds an artist's canvas upright?
+39fcbd5a.png	Which tool is best for scrubbing the inside of a narrow bottle?
+54591974.png	Which tool is buried in a phrase meaning to make peace?
+ac91867d.png	Which toy line features vehicles that turn into robots?
 461e84a7.png	Which traffic light colour means stop?
+6750a3c.png	Which travel document usually carries a photograph and your nationality?
 910529ed.png	Which treaty formally ended the state of war between Germany and the Allied Powers after World War I?
+f94e8d55.png	Which tree appears at the centre of Lebanon's flag?
+88a63c7.png	Which tree is often decorated with lights at Christmas?
+ea4b80df.png	Which tree supplies the leaf sheath used for a traditional Vietnamese mo fan?
+3e0dc879.png	Which tropical fruit contains both white flesh and a drinkable liquid in its hard shell?
+1305973d.png	Which two Titanic stars reunited in Revolutionary Road?
+7cebbbc0.png	Which type of story often ends with a moral?
+1a722fbb.png	Which unit appears on electrical appliances to show their power rating?
+4dbc5db3.png	Which utensil has several prongs?
+f7724cf0.png	Which vegetable is fermented to make traditional sauerkraut?
+952ae172.png	Which vegetable nickname is used for London's 30 St Mary Axe?
+5ca79b4c.png	Which vegetable often makes people cry when chopped?
+1433653c.png	Which vehicle carries several passengers along a scheduled road route?
+3ae578c1.png	Which vessel traditionally heats water at a Russian tea table?
+3ba00d29.png	Which weapon do biathletes carry while skiing?
+2bf92d40.png	Which weapon has a blade and a hilt?
+b83ce013.png	Which weather phenomenon has red on the outside and violet on the inside of its main arc?
+5cb53998.png	Which wood forms the panel beneath Leonardo's Mona Lisa?
+f3c6c524.png	Which woodwind has a name derived from the French hautbois?
+878cc520.png	Which word describes a metal that can be hammered into thin sheets?
+1ec938d1.png	Which word means the opposite of hidden?
+bcee5e5f.png	Which world chess champion wrote a book called Common Sense in Chess?
+cf72de04.png	Which writer coined serendipity in a letter about three princes in 1754?
+9370bee0.png	Which writer created the knight Ruslan and his bride Lyudmila?
+69a44af9.png	Which writer left The Life of Klim Samgin unfinished?
+55609e5a.png	Which zodiac sign is represented by a water bearer?
+4fadbf0.png	Whisk
 4fadc09.png	White
+e222f162.png	White Sun of the Desert
+d24d55df.png	White lilies
+47550c44.png	Whitechapel
+f3407a97.png	Who became the first British politician to hold all four Great Offices of State?
+5993f6ab.png	Who became the first woman to win a Nobel Prize?
+93e4570b.png	Who became the principal editor of the Oxford English Dictionary project in 1879?
+cc6ae428.png	Who became the youngest golfer to complete the modern career Grand Slam in 2000?
+e56b8bb3.png	Who compiled the Explanatory Dictionary of the Living Great Russian Language?
 9778f829.png	Who compiled the world atlas Theatrum Orbis Terrarum, first published in 1570?
+d6bdedcb.png	Who composed the Concerto for Two Pianos and Orchestra in D minor, FP 61?
+51f94e8a.png	Who composed the four operas known as the Ring cycle?
+ccaad8f.png	Who composed the piano cycle Years of Pilgrimage?
+1da3ee50.png	Who developed the inactivated polio vaccine licensed in the US in 1955?
 1e87f70d.png	Who discovered Neptune's moon Triton in 1846?
 70f0d5cf.png	Who first proved that pi is transcendental, in 1882?
+6a6f6c5a.png	Who first recorded the rock and roll hit Johnny B. Goode?
+8404d4d4.png	Who led the first documented crossing of Greenland's ice sheet in 1888?
+6d372e5f.png	Who named the element uranium after a recently discovered planet?
+6b941ad.png	Who painted the monumental canvas Boyarina Morozova?
+b2c8ef64.png	Who played Han Solo in the original Star Wars film?
+1456ddaa.png	Who played James Bond in the 1962 film Dr. No?
+754cadb4.png	Who played the title character in the 1959 epic Ben-Hur?
 424babf1.png	Who received the first Nobel Prize in Literature in 1901?
+e81d2be4.png	Who steers a racing eight in rowing?
+8a1bd7a1.png	Who studies past societies by excavating their physical remains?
+83c5faca.png	Who traditionally shapes hot iron on an anvil?
+ac023385.png	Who usually calls action on a film set?
+cedd66f4.png	Who won a Best Actor Oscar for playing Maximus in Gladiator?
+544dafdd.png	Who won the inaugural Nobel Prize in Physics for investigating X-rays?
+b67c483e.png	Who wrote Men Are from Mars, Women Are from Venus?
 f4e6f005.png	Who wrote The Adventures of a Cricket?
+7c16e842.png	Who wrote the 1790 travelogue A Journey from St Petersburg to Moscow?
+78d2e533.png	Who wrote the autobiography Long Walk to Freedom?
+9117c838.png	Who wrote the novel Anna Karenina?
+2d080c4b.png	Who wrote the play Amadeus, about the rivalry between Salieri and Mozart?
+850c0c4e.png	Who wrote the songs adopted as the national anthems of both India and Bangladesh?
+db93d1b0.png	Who wrote the verse comedy Woe from Wit?
+86573e94.png	Whose Barber of Seville premiered in St Petersburg in 1782, decades before Rossini's?
+5f92acee.png	Why might a captain avoid a shoal marked on a chart?
+fc53e7b4.png	Wild boar
+7345613e.png	Wilhelm Röntgen
+2923f2.png	Will
+5da8c42e.png	William Harvey
 2b1567d3.png	William Lassell
+66f639c9.png	William Morris
+617a3ddd.png	William Thackeray
+9a6ffd5a.png	Willow
+5769bb89.png	Winchester College
+d48a6a20.png	Windermere
+b3a83a63.png	Windows
+292429.png	Wine
+29242b.png	Wing
+4fb61a8.png	Wings
 c1e92003.png	Winnings
+e5190f1e.png	Winston Churchill
+9a7102e5.png	Winter
+71497317.png	Wisconsin
 c9d1547a.png	Wise men
+15473.png	Wok
+293a72.png	Wolf
 5d4e4ea6.png	Wolfgang Pauli
+293acd.png	Wood
+7cbc55.png	Woodwind
+293ad5.png	Wool
+8e8f964a.png	World Bank
+17cf0321.png	World Environment Day
+7a651dc8.png	World Food Day
+81c84c77.png	World Toilet Day
+b2041a5.png	World Water Day
+4fe2ba0.png	Worms
+c28be764.png	Wrestle
+4f2fbb21.png	Wrestling
+9579db2f.png	Wrinkles
+4ff67af.png	Wrist
+4ee4135.png	X-ray
+513c487.png	Yacht
+513e930.png	Yamal
+9d6ba122.png	Yarilo
+f15f9d33.png	Yaroslav
 9da15094.png	Yellow
+e5954e78.png	Yellow roses
 16a3a110.png	Yenisei
+16da3864.png	Yerevan
+16c4ad62.png	Yesterday
+6e932c47.png	Yevgeny Petrov
+46166ad8.png	Yevgeny Zamyatin
 ebe84718.png	Yoknapatawpha
+2a2335.png	Yolk
 d173da14.png	You did it!
 72e78bbd.png	You walked away on question 1
 ea09ec13.png	You walked away on question 10
@@ -406,5 +2746,16 @@ ea09ec18.png	You walked away on question 15
 72e78bc5.png	You walked away on question 9
 27f59cf5.png	You won
 7c9f2205.png	Your prize
+f2f80b5a.png	Yves Montand
+44a501b8.png	Zambezi
+9f1e1934.png	Zambia
+592e46fc.png	Zarnitsa
 523aae6.png	Zebra
+15e83.png	Zen
+523d6ee.png	Zenit
+2a7329.png	Zeus
+afaec109.png	Zinaida Gippius
 2a8144.png	Zinc
+15f01.png	Zip
+d91d2b00.png	Zoologist
+52e5a66f.png	Zoroastrianism
