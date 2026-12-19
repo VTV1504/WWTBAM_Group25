@@ -1,20 +1,13 @@
 package vn.group25.dinhtrithuc
 
 object Prompts {
-    // The third round is a new question. Other rounds stay anchored to a bank fact.
     fun difficulty(level: Int) = when (level) {
         in 1..5 -> "Easy everyday knowledge."
         in 6..10 -> "Moderately challenging, widely known facts requiring some thought."
         else -> "Very difficult specialist trivia about a precise obscure detail. Avoid basic facts."
     }
 
-    fun compose(q: Question, level: Int) = if (level == 3) """
-        Create an English trivia question at difficulty $level/15 about the same topic as this one, but ask something different.
-        Reference question: ${q.text}
-        Output exactly one line with five fields separated by | in the following format.
-        Question?|Correct answer|Wrong answer|Wrong answer|Wrong answer
-        Use one unambiguous, stable fact. Keep each option under 26 characters. No explanations.
-    """.trimIndent() else """
+    fun compose(q: Question, level: Int) = """
         ${difficulty(level)}
         Rewrite this English trivia question at difficulty $level/15 using different wording.
         Keep all names, numbers, units, meaning and the correct answer. Do not reveal the answer.
@@ -26,21 +19,12 @@ object Prompts {
     fun parseQuestion(q: Question, raw: String, level: Int = 1): Question? {
         val parts = raw.trim().trim('"', '*', ' ').split('|').map { it.trim() }
         val text = parts.first()
-        if (level != 3 && parts.size != 1) return null
-        val candidate = if (level == 3) {
-            val fields = parts.drop(1)
-            if (fields.size != 4 || fields.any { it.length !in 1..26 || '\n' in it } ||
-                fields.distinctBy { it.lowercase() }.size != 4 || text.equals("Question?", true) ||
-                text.isBlank()) return null
-            val options = fields.shuffled()
-            Question(text, options, options.indexOf(fields.first()))
-        } else q
-        val answer = candidate.options[candidate.correct]
+        if (parts.size != 1) return null
+        val answer = q.options[q.correct]
         if (text.length !in 12..145 || !text.endsWith('?') || text.count { it == '?' } != 1 ||
             text.equals(q.text, true) || text.any { it in "\n|:{}$*" } ||
             Regex("(?<![\\p{L}0-9])${Regex.escape(answer)}(?![\\p{L}0-9])", RegexOption.IGNORE_CASE)
                 .containsMatchIn(text)) return null
-        if (level == 3) return candidate
         if (level == 0) return q.copy(text = text)
         fun numbers(s: String) = Regex("[0-9]+").findAll(s).map { it.value }.sorted().toList()
         if (numbers(q.text) != numbers(text)) return null

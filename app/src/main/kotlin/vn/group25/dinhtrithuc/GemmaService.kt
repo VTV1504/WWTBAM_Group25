@@ -13,6 +13,7 @@ private const val GENERATE = 2
 private const val CANCEL = 3
 private const val FAILURE = 4
 private const val REMARK = 5
+private const val DISCUSS = 6
 
 /** The native runtime lives only in :gemma. A failed worker must never take down the board. */
 class GemmaService : Service() {
@@ -36,7 +37,7 @@ class GemmaService : Service() {
                 try {
                     if (id <= cancelledThrough) return@execute
                     try {
-                        Process.setThreadPriority(if (operation == REMARK) Process.THREAD_PRIORITY_DEFAULT
+                        Process.setThreadPriority(if (operation == REMARK || operation == DISCUSS) Process.THREAD_PRIORITY_DEFAULT
                             else Process.THREAD_PRIORITY_BACKGROUND)
                     } catch (_: SecurityException) {
                         // Devices that restrict priority changes can still run inference.
@@ -49,7 +50,11 @@ class GemmaService : Service() {
                             Log.i("GemmaService", "Model ready on $threads CPU thread(s)")
                         }
                         "ready"
-                    } else checkNotNull(engine).reply(prompt, if (operation == REMARK) 32 else 128)
+                    } else checkNotNull(engine).reply(prompt, when (operation) {
+                        REMARK -> 32
+                        DISCUSS -> 52
+                        else -> 128
+                    })
                     if (id > cancelledThrough) respond(target, id, operation, result)
                 } catch (error: Throwable) {
                     if (id > cancelledThrough) {
@@ -117,7 +122,7 @@ class GemmaClient(private val context: Context, private val unavailable: () -> U
     }
 
     suspend fun reply(prompt: String) = request(GENERATE,prompt,90000L).orEmpty()
-    suspend fun remark(prompt: String) = request(REMARK,prompt,90000L).orEmpty()
+    suspend fun remark(prompt: String, discuss: Boolean = false) = request(if (discuss) DISCUSS else REMARK,prompt,90000L).orEmpty()
 
     private suspend fun request(op: Int, prompt: String, timeout: Long): String? {
         val server = remote ?: return null

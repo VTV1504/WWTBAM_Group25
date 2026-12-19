@@ -20,11 +20,25 @@ import java.io.File
 class ScreenTest {
     @get:Rule val ui = createAndroidComposeRule<ComponentActivity>()
 
+    @Test fun sharedStageArtContainsOnlyTheSampledRegions() {
+        val images = StageImages(ui.activity.resources)
+        check(images.sky.width == 560 && images.sky.height == 1080)
+        check(images.emblem.width == 468 && images.emblem.height == 468)
+        check(images.icons.width == 472 && images.icons.height == 71)
+        check(images.floor.width == 1254 && images.floor.height == 448)
+        check(images.straps === images.straps)
+    }
+
     private fun checkQuestionHeader(number: Int) {
         ui.onNodeWithText("Question $number / 15").assertIsDisplayed()
         for (text in listOf("Question bank", "Local fallback", "Gemma 4", "Wikipedia", "Wiki ·")) {
             ui.onNodeWithText(text, substring = true).assertDoesNotExist()
         }
+    }
+
+    private fun checkWinnings(amount: String) {
+        ui.onNodeWithText("TOTAL WINNINGS").assertIsDisplayed()
+        ui.onNodeWithText(amount).assertIsDisplayed()
     }
 
     private fun shot(name: String) {
@@ -55,6 +69,39 @@ class ScreenTest {
         }
     }
 
+    @Test fun moneyTreeMovesOneRowAcrossBothSafetyNets() {
+        val studio = Studio(RuntimeEnvironment.getApplication())
+        repeat(4) { studio.next() }
+        fun reveal() {
+            studio.choose(studio.game.question.correct)
+            studio.next()
+            if (studio.game.phase == Phase.LOCKED) studio.next()
+        }
+        showGame(studio)
+        fun markerY() = ui.onNodeWithTag("money-tree-marker").fetchSemanticsNode().positionInRoot.y
+        for (n in 1..10) {
+            ui.runOnIdle { reveal() }
+            if (n == 1 || n == 5 || n == 10) {
+                ui.waitForIdle()
+                ui.mainClock.autoAdvance = false
+                val start = markerY()
+                ui.runOnIdle { studio.next() }
+                ui.mainClock.advanceTimeByFrame()
+                ui.waitForIdle()
+                ui.mainClock.advanceTimeBy(280)
+                val midway = markerY()
+                if (n == 5) shot("tree-moving")
+                ui.mainClock.advanceTimeBy(550)
+                val end = markerY()
+                check(start > midway && midway > end) { "Marker: $start -> $midway -> $end" }
+                val row = ui.onNodeWithTag("money-tree-marker").fetchSemanticsNode().size.height
+                check(kotlin.math.abs(start - end - row) <= 1f)
+                ui.mainClock.autoAdvance = true
+            } else ui.runOnIdle { studio.next() }
+            if (n >= 5) ui.runOnIdle { studio.next() }
+        }
+    }
+
     @Test fun awardAfterCorrectAndStakesAtEachMilestone() {
         val studio = Studio(RuntimeEnvironment.getApplication())
         repeat(4) { studio.next() }
@@ -64,22 +111,56 @@ class ScreenTest {
             studio.next()
             if (studio.game.phase == Phase.LOCKED) studio.next()
         }
-        ui.runOnIdle { win() }
         ui.waitForIdle()
+        ui.mainClock.autoAdvance = false
+        ui.runOnIdle { win() }
+        ui.mainClock.advanceTimeByFrame()
+        ui.waitForIdle()
+        ui.mainClock.advanceTimeBy(255)
+        shot("correct-flash")
+        ui.mainClock.advanceTimeBy(970)
         shot("prize")
+        ui.mainClock.advanceTimeBy(2200)
+        ui.mainClock.autoAdvance = true
+        shot("prize-out")
         ui.onNodeWithText(studio.game.question.text).assertDoesNotExist()
         ui.onNodeWithText("Correct!").assertIsDisplayed()
+        ui.onNodeWithText("Continue").assertDoesNotExist()
         for (n in 2..15) {
-            ui.runOnIdle { studio.next() }
+            ui.runOnIdle {
+                studio.effectEnded(Phase.REVEAL,n-1,null)
+                studio.effectEnded(Phase.REVEAL,n-1,null)
+                check(studio.game.number == n)
+            }
             if (n >= 6) {
                 val atStake = stakes(n)
                 ui.onNodeWithText("Gain ${dollars(atStake.gain)}").assertIsDisplayed()
                 ui.onNodeWithText("Lose ${dollars(atStake.loss)}").assertIsDisplayed()
+                check(studio.moveProgress.value == 0f)
+                if (n == 6 || n == 11) shot("move$n-waiting")
+                ui.runOnIdle {
+                    studio.updateMove(n - 1, 2000)
+                    check(studio.moveProgress.value == 0f)
+                    studio.updateMove(n, 1000)
+                    studio.updateMove(n, 100)
+                    check(studio.moveProgress.value == .5f)
+                }
+                if (n == 6 || n == 11) shot("move$n-half")
+                // Skip Q7 halfway through its music, then ignore its late callback.
+                if (n != 7) ui.runOnIdle {
+                    studio.updateMove(n, 2400)
+                    check(studio.moveProgress.value == 1f)
+                }
                 if (n == 6 || n == 11 || n == 15) shot("stakes$n")
                 ui.runOnIdle { studio.next() }
+                if (n == 7) ui.runOnIdle {
+                    studio.updateMove(n, 2000)
+                    check(studio.moveProgress.value == .5f)
+                }
             }
             if (n == 15) break
             ui.runOnIdle { win() }
+            if (n == 5 || n == 10) shot("safety$n")
         }
         ui.runOnIdle {
             studio.choose(studio.game.question.correct)
@@ -91,17 +172,20 @@ class ScreenTest {
         ui.mainClock.advanceTimeByFrame()
         ui.waitForIdle()
         ui.mainClock.advanceTimeBy(690)
+        shot("gold-reveal")
+        ui.mainClock.advanceTimeBy(550)
         shot("retreat")
         ui.onNodeWithText("MILLIONAIRE").assertDoesNotExist()
-        ui.mainClock.advanceTimeBy(840)
+        ui.mainClock.advanceTimeBy(1680)
         shot("millionaire")
         ui.onNodeWithText("MILLIONAIRE").assertIsDisplayed()
         ui.onNodeWithText("Continue").assertDoesNotExist()
-        ui.mainClock.advanceTimeBy(740)
+        ui.mainClock.advanceTimeBy(640)
         shot("tree-exit")
-        ui.mainClock.advanceTimeBy(1500)
+        ui.mainClock.advanceTimeBy(1750)
         shot("wide")
-        ui.onNodeWithText("Continue").assertIsDisplayed()
+        ui.onNodeWithText("MILLIONAIRE").assertIsDisplayed()
+        ui.onNodeWithText("Continue").assertDoesNotExist()
         ui.onNodeWithText("$250,000").assertDoesNotExist()
         ui.mainClock.advanceTimeBy(650)
         shot("lights")
@@ -136,7 +220,7 @@ class ScreenTest {
         option(2).assertDoesNotExist()
         ui.mainClock.advanceTimeBy(240)
         option(2).assertExists()
-        ui.runOnIdle { studio.use(Help.HALF) }
+        ui.runOnIdle { studio.use(Help.HALF); studio.resolvePing() }
         composeScene()
         ui.mainClock.advanceTimeBy(250)
         ui.runOnIdle { studio.next() }
@@ -156,6 +240,47 @@ class ScreenTest {
         option(0).assertExists()
     }
 
+    @Test fun bothCallsSurviveFrozenAudio() {
+        val studio = Studio(RuntimeEnvironment.getApplication())
+        repeat(4) { studio.next() }
+        showGame(studio)
+        for (h in listOf(Help.FRIEND,Help.WISE)) {
+            ui.runOnIdle {
+                studio.use(h)
+                studio.advanceLifeline(2999)
+                check(studio.game.phase == Phase.PING)
+                studio.advanceLifeline(3000)
+                studio.advanceLifeline(5000)
+                studio.effectEnded(Phase.HELP,1,h)
+            }
+            ui.onNodeWithText("Dialing...").assertIsDisplayed()
+            ui.runOnIdle { studio.advanceLifeline(h.delayMs) }
+            ui.onNodeWithText("Dialing...").assertDoesNotExist()
+            ui.onNodeWithText(if (h==Help.WISE) "Expert 1 ·" else "Friend ·",substring=true).assertIsDisplayed()
+            ui.runOnIdle {
+                studio.advanceLifeline(h.delayMs+30000)
+                check(studio.dialogue.size == 3 && !studio.canClose)
+                studio.advanceLifeline(h.reportMs)
+            }
+            ui.onNodeWithText("Final answer:",substring=true).assertIsDisplayed()
+            ui.onNodeWithText("Continue").performClick()
+        }
+    }
+
+    @Test fun backEndsEitherCallDuringDialing() {
+        val studio = Studio(RuntimeEnvironment.getApplication())
+        repeat(4) { studio.next() }
+        showGame(studio)
+        for (h in listOf(Help.FRIEND,Help.WISE)) {
+            ui.onNodeWithContentDescription(h.label).performClick()
+            ui.runOnIdle { studio.effectEnded(Phase.PING,1,h) }
+            ui.onNodeWithText("Dialing...").assertIsDisplayed()
+            ui.runOnIdle { ui.activity.onBackPressedDispatcher.onBackPressed() }
+            ui.onNodeWithText("Dialing...").assertDoesNotExist()
+            check(studio.game.phase == Phase.ASK && h in studio.game.used)
+        }
+    }
+
     @Test fun lifelineTiming() {
         val studio = Studio(RuntimeEnvironment.getApplication())
         studio.next()
@@ -168,6 +293,8 @@ class ScreenTest {
         for (h in listOf(Help.FRIEND,Help.WISE,Help.POLL)) {
             ui.runOnIdle {
                 studio.use(h)
+                check(studio.game.phase == Phase.PING && !studio.canClose)
+                studio.resolvePing()
                 studio.tick(h.delayMs-1)
                 studio.cancel()
                 check(!studio.canClose && studio.dialogue.isEmpty())
@@ -180,31 +307,41 @@ class ScreenTest {
                     studio.tick(h.delayMs + 9999)
                     check(studio.dialogue.size == 1)
                 }
+                studio.tick(h.delayMs + if (h==Help.POLL) 10000 else 9999)
+            }
+            if (h==Help.POLL) ui.onNodeWithText("Poll The Audience").assertIsDisplayed()
+            ui.runOnIdle {
                 studio.tick(h.delayMs+10000)
                 if (h != Help.POLL) {
                     check(studio.dialogue.size == 2)
                     studio.tick(h.delayMs+20000)
                     check(studio.dialogue.size == 3)
                 }
-                studio.tick(h.delayMs+if(h == Help.POLL) 20500 else 29999)
+                studio.tick(h.delayMs+if(h == Help.POLL) 15999 else 21000)
                 check(!studio.canClose)
             }
             shot(h.name)
             ui.runOnIdle {
-                studio.tick(h.delayMs+30000,h==Help.POLL)
+                studio.tick(h.reportMs-1)
+                check(!studio.canClose)
+                studio.tick(h.reportMs)
                 check(studio.canClose)
                 val votes = studio.game.advice!!.votes
                 val right = studio.game.question.correct
                 if (h == Help.POLL) check(votes.sum()==100 && votes.indices.maxBy { votes[it] }==right)
                 else check(votes.all { it==right })
-                studio.next()
             }
+            shot(h.name+"-result")
+            ui.runOnIdle { studio.next() }
         }
         ui.runOnIdle {
             studio.choose((studio.game.question.correct+1)%4)
             studio.next()
         }
         shot("wrong")
+        ui.runOnIdle { studio.next() }
+        checkWinnings("$0")
+        shot("lost")
     }
 
     @Test fun play() {
@@ -219,22 +356,30 @@ class ScreenTest {
         ui.runOnIdle { studio.next() }
         checkQuestionHeader(1)
         shot("board")
-        click("50:50")
+        ui.onNodeWithContentDescription("50:50").performClick()
+        ui.onNodeWithText("The kept answers are").assertDoesNotExist()
+        ui.runOnIdle { studio.resolvePing() }
+        ui.onNodeWithText("The kept answers are").assertIsDisplayed()
         click("Continue")
-        click("Audience")
-        ui.runOnIdle { studio.tick(15000); studio.tick(35660,true) }
+        ui.onNodeWithContentDescription("Ask The Audience").performClick()
+        ui.runOnIdle { studio.resolvePing(); studio.tick(16000); studio.tick(32000) }
         shot("poll")
         click("Continue")
         ui.onNode(hasClickAction() and hasText(studio.game.question.options[studio.game.question.correct])).performClick()
         ui.onNodeWithText("Lock in").performClick()
         checkQuestionHeader(1)
-        click("Continue")
+        ui.onNodeWithText("Continue").assertDoesNotExist()
+        ui.runOnIdle { studio.effectEnded(Phase.REVEAL,1,null) }
         ui.waitForIdle()
         check(studio.game.number == 2)
         click("Walk away")
         ui.onNodeWithText("Walk away").performClick()
         ui.waitForIdle()
+        check(studio.game.phase == Phase.WALK_REVEAL)
+        shot("walk-answer")
+        click("Continue")
         check(studio.game.paid == 1 && studio.game.phase == Phase.END)
+        checkWinnings("$100")
         shot("end")
     }
 
@@ -259,8 +404,9 @@ class ScreenTest {
         ui.onNodeWithText("Lock in").performClick()
         ui.onNodeWithText("Show answer").performClick()
         shot("correct")
-        ui.onNodeWithText("Continue",substring = true).performClick()
-        ui.onNodeWithText("$1 MILLION").assertIsDisplayed()
+        ui.onNodeWithText("Continue").assertDoesNotExist()
+        ui.runOnIdle { studio.effectEnded(Phase.REVEAL,15,null) }
+        checkWinnings("$1 MILLION")
         shot("jackpot")
     }
 }

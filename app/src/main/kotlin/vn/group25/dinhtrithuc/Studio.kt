@@ -2,6 +2,7 @@ package vn.group25.dinhtrithuc
 
 import android.app.Application
 import android.net.Uri
+import android.os.SystemClock
 import androidx.compose.runtime.*
 import androidx.core.content.edit
 import androidx.lifecycle.AndroidViewModel
@@ -9,7 +10,7 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.*
 
 class Studio(app: Application) : AndroidViewModel(app) {
-    private val bank = app.assets.open("questions.txt").bufferedReader().use { it.readLines() }
+    private val bank = app.assets.open("questions.txt").bufferedReader().use { QuestionBank(it.readLines()) }
     private val model = ModelFile(app)
     private val prefs = app.getSharedPreferences("studio", 0)
     private var ai: GemmaClient? = null
@@ -17,7 +18,13 @@ class Studio(app: Application) : AndroidViewModel(app) {
     private var answering: Job? = null
     private var transfer: Job? = null
     private var drafted = 0
-    var game by mutableStateOf(Game(newDeck(bank)))
+    private var welcomeEnded = false
+    private var webDeck = WebDeck(bank = bank)
+    var prepared by mutableIntStateOf(0)
+        private set
+    var preparationError by mutableStateOf<String?>(null)
+        private set
+    var game by mutableStateOf(Game(bank.draw()))
         private set
     var muted by mutableStateOf(prefs.getBoolean("mute", false))
         private set
@@ -39,6 +46,14 @@ class Studio(app: Application) : AndroidViewModel(app) {
         private set
     var loadingProgress by mutableFloatStateOf(0f)
         private set
+    private val moveLight = mutableFloatStateOf(0f)
+    internal val moveProgress: State<Float> get() = moveLight
+
+    // The five Move To clips share a two-second opening hit followed by a quieter tail.
+    internal fun updateMove(number: Int, positionMs: Long) {
+        if (game.phase != Phase.MOVE || game.number != number) return
+        moveLight.floatValue = (positionMs / 2000f).coerceIn(moveLight.floatValue, 1f)
+    }
     var dialogue by mutableStateOf(listOf<Remark>())
         private set
     fun toggle() {
@@ -48,9 +63,12 @@ class Studio(app: Application) : AndroidViewModel(app) {
     fun play(web: Boolean) {
         if (game.phase != Phase.HOME || (web && !ready)) return
         loadingProgress = 0f
+        welcomeEnded = false
         online = web
         game = game.copy(phase = if (tutorial) Phase.RULES else Phase.LOADING)
-        draft()
+        if (web) {
+            prepareOnline()
+        } else draft()
     }
 
     fun mute() {
@@ -114,7 +132,8 @@ class Studio(app: Application) : AndroidViewModel(app) {
         answering?.cancel()
         ai?.close()
         ai = null
-        online = false
+        if (online && prepared < 15) preparationError = "Gemma stopped. Return to the menu to restart it."
+        else online = false
         message = "Gemma stopped. Using the question bank. You can retry from the main menu."
         prefs.edit { putBoolean("enabled", false) }
     }
@@ -132,9 +151,34 @@ class Studio(app: Application) : AndroidViewModel(app) {
 
     private suspend fun reply(prompt: String) = ai?.reply(prompt).orEmpty()
 
+    // The music and the question generator finish independently, in either order.
+    fun prepareOnline() {
+        if (!online || !ready || drafting?.isActive == true || prepared == 15) return
+        preparationError = null
+        drafting = viewModelScope.launch {
+            val deck = webDeck
+            val problem = deck.prepare(
+                fetch = { topic -> withContext(Dispatchers.IO) {
+                    runCatching { Research.lookup(topic) }.getOrNull()
+                } },
+                generate = { prompt -> reply(prompt).also { ensureActive() } }
+            ) { count ->
+                prepared = count
+                loadingProgress = count / 15f
+            }
+            ensureActive()
+            preparationError = problem
+            if (problem == null) {
+                game = game.copy(deck = checkNotNull(deck.complete()))
+                drafted = 15
+                if (welcomeEnded && game.phase == Phase.LOADING) next()
+            }
+        }
+    }
+
     // Only update unseen questions. A late completion may never change a visible prompt.
     private fun draft() {
-        if (!ready || (game.phase == Phase.HELP && !canClose) || game.phase in listOf(Phase.INTRO,Phase.HOME,Phase.END) || drafting?.isActive == true) return
+        if (online || !ready || (game.phase == Phase.HELP && !canClose) || game.phase in listOf(Phase.INTRO,Phase.HOME,Phase.PING,Phase.END) || drafting?.isActive == true) return
         drafting = viewModelScope.launch {
             while (ready && drafted < minOf(15,game.number + 1) && game.phase != Phase.END) {
                 val visible = game.phase !in listOf(Phase.INTRO, Phase.HOME, Phase.RULES, Phase.LOADING, Phase.MOVE)
@@ -144,13 +188,8 @@ class Studio(app: Application) : AndroidViewModel(app) {
                 }
                 val index = drafted
                 val seed = game.deck[index]
-                val page = if (online) {
-                    val query = reply(Research.queryPrompt(seed))
-                    withContext(Dispatchers.IO) { runCatching { Research.search(seed,query) }.getOrNull() }
-                } else null
-                val prompt = page?.prompt(seed,index+1) ?: Prompts.compose(seed,index+1)
-                val raw = reply(prompt)
-                val result = Prompts.parseQuestion(seed, raw, if (page == null) index + 1 else 0)
+                val raw = reply(Prompts.compose(seed,index+1))
+                val result = Prompts.parseQuestion(seed, raw, index + 1)
                     ?.takeIf { Prompts.verified(it, reply(Prompts.verify(it))) }
                 val unseen = game.phase in listOf(Phase.INTRO, Phase.HOME, Phase.RULES, Phase.LOADING, Phase.MOVE)
                 if (result != null && (index + 1 > game.number || (unseen && index + 1 == game.number)) &&
@@ -164,24 +203,35 @@ class Studio(app: Application) : AndroidViewModel(app) {
     }
 
     fun reset() {
+        lifelineJob?.cancel()
         drafting?.cancel()
         answering?.cancel()
         online = false
         drafted = 0
-        game = Game(newDeck(bank), Phase.HOME)
+        prepared = 0
+        webDeck = WebDeck(bank = bank)
+        preparationError = null
+        welcomeEnded = false
+        game = Game(bank.draw(), Phase.HOME)
         draft()
     }
 
     fun next() {
+        if (game.phase == Phase.LOADING && online && prepared < 15) {
+            welcomeEnded = true
+            return
+        }
         if (game.phase == Phase.END) return reset()
         if (game.phase == Phase.HELP && !canClose) return
         if (game.phase == Phase.HELP) {
+            lifelineJob?.cancel()
             answering?.cancel()
             draft()
         }
         val leavingIntro = game.phase == Phase.INTRO
         val previous = game.number
         game = game.next()
+        if (game.phase == Phase.MOVE) moveLight.floatValue = 0f
         // Avoid competing with the video decoder during cold model initialization.
         if (leavingIntro && installed && prefs.getBoolean("enabled", true)) enable()
         if (game.phase == Phase.END) drafting?.cancel()
@@ -190,33 +240,101 @@ class Studio(app: Application) : AndroidViewModel(app) {
 
     fun cancel() {
         if (game.phase == Phase.RULES) return reset()
-        if (game.phase == Phase.HELP && !canClose) return
-        if (game.phase == Phase.HELP) {
-            answering?.cancel()
-            draft()
-        }
+        if (game.phase == Phase.HELP) return next()
         game = game.cancel()
+    }
+
+    // An explicit system Back may end a call early. It still costs the lifeline.
+    fun backFromHelp() {
+        if (game.phase != Phase.HELP) return
+        if (canClose || game.help !in listOf(Help.FRIEND, Help.WISE)) return cancel()
+        lifelineJob?.cancel()
+        answering?.cancel()
+        game = game.cancel()
+        draft()
     }
     fun choose(i: Int) { game = game.select(i) }
     fun walk() { game = game.walk() }
 
     fun use(h: Help) {
-        val request = game.use(h)
+        val request = game.ping(h)
         if (request == game) return
         elapsed = 0
         dialogue = emptyList()
         game = request
+        startLifelinePhase()
         pending = null
         if (h != Help.HALF) drafting?.cancel()
         preparedRemarks.clear()
         if (h == Help.FRIEND || h == Help.WISE) prepareRemarks()
     }
 
-    fun updateLoading(position: Int, duration: Int) {
-        if (duration > 0) loadingProgress = (position.toFloat() / duration).coerceIn(0f,1f)
+    fun resolvePing() {
+        if (game.phase != Phase.PING) return
+        game = game.resolvePing()
+        startLifelinePhase()
     }
 
-    val canClose get() = game.help == Help.HALF || game.advice != null
+    // Own the deadline in the ViewModel. An absent player, a stalled decoder or
+    // a recreated Composable must never prevent the next line or final answer.
+    private var visible = false
+    private var lifelineJob: Job? = null
+    private var phaseStart = 0L
+    private var savedMs = 0L
+
+    fun setVisible(value: Boolean) {
+        if (visible == value) return
+        visible = value
+        if (value) resumeLifeline() else {
+            if (lifelineJob?.isActive == true) savedMs = SystemClock.elapsedRealtime() - phaseStart
+            lifelineJob?.cancel()
+        }
+    }
+
+    private fun startLifelinePhase() {
+        savedMs = 0
+        lifelineJob?.cancel()
+        if (visible) resumeLifeline()
+    }
+
+    private fun resumeLifeline() {
+        val phase = game.phase
+        val help = game.help ?: return
+        if (phase != Phase.PING && (phase != Phase.HELP || game.advice != null)) return
+        phaseStart = SystemClock.elapsedRealtime() - savedMs
+        lifelineJob = viewModelScope.launch(start = CoroutineStart.LAZY) {
+            while (isActive && game.phase == phase && game.help == help && game.advice == null) {
+                advanceLifeline((SystemClock.elapsedRealtime() - phaseStart).toInt())
+                delay(40)
+            }
+        }
+        lifelineJob?.start()
+    }
+
+    internal fun advanceLifeline(ms: Int) {
+        when {
+            game.phase == Phase.PING -> if (ms >= 3000) resolvePing()
+            game.phase != Phase.HELP -> return
+            game.help == Help.HALF -> if (ms >= 6500) next()
+            else -> tick(ms)
+        }
+    }
+
+    internal fun effectEnded(phase: Phase, number: Int, help: Help?) {
+        if (game.phase != phase || game.number != number || game.help != help) return
+        when (phase) {
+            Phase.PING -> resolvePing()
+            Phase.HELP -> if (help == Help.HALF) next()
+            Phase.INTRO, Phase.LOADING, Phase.MOVE, Phase.LOCKED, Phase.REVEAL, Phase.WALK_REVEAL -> next()
+            else -> Unit
+        }
+    }
+
+    fun updateLoading(position: Int, duration: Int) {
+        if (!online && duration > 0) loadingProgress = (position.toFloat() / duration).coerceIn(0f,1f)
+    }
+
+    val canClose get() = game.phase == Phase.HELP && (game.help == Help.HALF || game.advice != null)
 
     private var pending: Advice? = null
     private val preparedRemarks = mutableMapOf<Int, String>()
@@ -226,14 +344,15 @@ class Studio(app: Application) : AndroidViewModel(app) {
         val client = ai?.takeIf { ready } ?: return
         val request = game
         answering = viewModelScope.launch {
+            val evidence = webDeck.article(request.number-1)
             for (turn in 0..2) {
                 if (turn < dialogue.size || turn in preparedRemarks) continue
                 val prior = dialogue.map { it.words } + preparedRemarks.values
                 val start = android.os.SystemClock.elapsedRealtime()
-                val raw = client.remark(request.dialoguePrompt(turn, prior))
+                val raw = client.remark(request.dialoguePrompt(turn, prior,evidence), evidence != null)
                 ensureActive()
                 if (game.help != request.help || canClose || dialogue.size >= 3) return@launch
-                val line = request.validRemark(raw, turn)?.takeUnless { text ->
+                val line = request.webRemark(raw,turn)?.takeUnless { text ->
                     prior.any { it.equals(text, ignoreCase = true) }
                 }
                 // Never move the answer-bearing third turn forward, even if a clue was rejected.
@@ -244,14 +363,14 @@ class Studio(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun tick(ms: Int, finished: Boolean = false) {
+    fun tick(ms: Int) {
         val h = game.help ?: return
-        if (h == Help.HALF || canClose) return
+        if (game.phase != Phase.HELP || h == Help.HALF || canClose) return
         val before = elapsed
         elapsed = maxOf(elapsed, ms)
         val time = elapsed - h.delayMs
         val poll = h == Help.POLL
-        val ending = finished || (!poll && time >= 30000)
+        val ending = elapsed >= h.reportMs
         if (!poll) {
             while (dialogue.size < 3 && (ending || time >= dialogue.size * 10000)) {
                 val turn = dialogue.size

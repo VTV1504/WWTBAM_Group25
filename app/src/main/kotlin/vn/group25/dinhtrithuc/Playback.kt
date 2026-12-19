@@ -16,24 +16,29 @@ import androidx.media3.exoplayer.analytics.AnalyticsListener
 import kotlinx.coroutines.delay
 
 @Composable
-internal fun Playback(studio: Studio, foreground: Boolean, canAdvance: Boolean) {
+internal fun Playback(studio: Studio, foreground: Boolean) {
     val mix = Soundtrack.mix(studio.game)
     val gain = if (studio.muted) 0f else 1f
-    // Independent slots keep the background decoder alive across effects and dialog changes.
-    if (mix.music != null) {
-        Track(mix.music, foreground && !mix.pauseMusic, gain * mix.musicVolume, loop = true)
-    }
-    if (mix.effect != null) {
-        Track(mix.effect, foreground, gain * mix.effectVolume, loop = false, studio = studio, canAdvance = canAdvance)
-    }
+    Track(mix.music, foreground && !mix.pauseMusic, gain * mix.musicVolume, loop = true)
+    Track(mix.effect, foreground, gain * mix.effectVolume, loop = false, studio = studio)
 }
 
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, studio: Studio? = null, canAdvance: Boolean = true) {
+private fun Track(path: String?, active: Boolean, gain: Float, loop: Boolean, studio: Studio? = null) {
     val context = LocalContext.current.applicationContext
-    val player = remember(path) { ExoPlayer.Builder(context, QuizRenderers(context, loop)).build() }
-    var ended by remember(player) { mutableStateOf(false) }
+    // Keep the playback thread alive between questions, but free the decoder when idle.
+    val player = remember(context, loop) {
+        ExoPlayer.Builder(context, QuizRenderers(context, loop)).build().apply {
+            setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_GAME)
+                .setContentType(if (loop) C.AUDIO_CONTENT_TYPE_MUSIC else C.AUDIO_CONTENT_TYPE_MOVIE)
+                .build(), false)
+        }
+    }
+    DisposableEffect(player) { onDispose { player.release() } }
+    if (path == null) return
+    val item = remember(path) { MediaItem.fromUri(Uri.Builder().scheme("asset").path("/$path").build()) }
+    var ended by remember(player, path) { mutableStateOf(false) }
     if (path == Soundtrack.INTRO) {
         AndroidView(modifier = Modifier.fillMaxSize(), factory = { ctx ->
             TextureView(ctx).apply {
@@ -47,10 +52,10 @@ private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, stu
                 }
                 player.setVideoTextureView(this)
             }
-        })
+        }, onRelease = { player.clearVideoTextureView(it) })
     }
 
-    DisposableEffect(player) {
+    DisposableEffect(player, path) {
         val listener = object : Player.Listener {
             private var since = 0L
             private var playedMs = 0L
@@ -66,7 +71,7 @@ private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, stu
             }
             override fun onPlayerError(error: PlaybackException) {
                 Log.e("QuizAudio", "Cannot play $path", error)
-                ended = true
+                // Recovery below owns retries. A decoder failure is not a game transition.
             }
             override fun onPlaybackStateChanged(state: Int) {
                 if (state != Player.STATE_ENDED) return
@@ -84,25 +89,71 @@ private fun Track(path: String, active: Boolean, gain: Float, loop: Boolean, stu
         }
         player.addAnalyticsListener(stats)
         player.addListener(listener)
-        player.setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_GAME)
-            .setContentType(if (loop) C.AUDIO_CONTENT_TYPE_MUSIC else C.AUDIO_CONTENT_TYPE_MOVIE)
-            .build(), false)
-        player.playbackParameters = PlaybackParameters.DEFAULT
-        val uri = Uri.Builder().scheme("asset").path("/$path").build()
-        player.setMediaItem(MediaItem.fromUri(uri))
+        player.volume = gain
+        player.playWhenReady = active
+        player.setMediaItem(item)
         player.prepare()
         onDispose {
             Log.d("QuizAudio", "$path underruns=${stats.underruns}")
             player.removeAnalyticsListener(stats)
             player.removeListener(listener)
-            player.release()
+            player.pause()
+            player.stop()
+            player.clearMediaItems()
         }
     }
-    LaunchedEffect(player, active, gain) {
+    LaunchedEffect(player, path, active, gain) {
         player.volume = gain
         player.playWhenReady = active
     }
-    if (studio != null) MonitorTrack(studio, player, active && canAdvance, ended)
+    LaunchedEffect(player, path, active, ended) {
+        if (!active || ended) return@LaunchedEffect
+        val recovery = PlaybackRecovery()
+        while (true) {
+            delay(1000)
+            if (ended || player.playbackState == Player.STATE_ENDED) break
+            val position = player.currentPosition
+            when (recovery.check(position, player.playerError != null)) {
+                Recovery.WAIT -> Unit
+                Recovery.RETRY -> {
+                    Log.w("QuizAudio", "Retry $path at ${position}ms")
+                    player.stop()
+                    player.setMediaItem(item, position)
+                    player.prepare()
+                }
+                Recovery.FAILED -> {
+                    Log.e("QuizAudio", "Playback exhausted retries for $path")
+                    player.stop()
+                    ended = true
+                    break
+                }
+            }
+        }
+    }
+    if (studio != null) MonitorTrack(studio, player, active, ended)
+}
+
+internal enum class Recovery { WAIT, RETRY, FAILED }
+
+// Sample active playback once a second. A healthy loop can wrap back to zero.
+internal class PlaybackRecovery {
+    private var previous = 0L
+    private var stalled = 0
+    private var retries = 0
+    private var healthy = 0
+
+    fun check(position: Long, failed: Boolean): Recovery {
+        if (!failed && previous != position) {
+            previous = position
+            stalled = 0
+            if (++healthy >= 5) retries = 0
+            return Recovery.WAIT
+        }
+        healthy = 0
+        if (!failed && ++stalled < 4) return Recovery.WAIT
+        stalled = 0
+        return if (++retries <= 2) Recovery.RETRY else Recovery.FAILED
+    }
 }
 
 @Composable
@@ -111,22 +162,16 @@ private fun MonitorTrack(studio: Studio, player: Player, active: Boolean, ended:
     LaunchedEffect(player, active, ended, g.phase, g.number, g.help) {
         if (!active) return@LaunchedEffect
         if (ended) {
-            val current = studio.game
-            if (current.phase != g.phase || current.number != g.number || current.help != g.help)
-                return@LaunchedEffect
-            when (g.phase) {
-                Phase.HELP -> if (g.help == Help.HALF) studio.next() else studio.tick(0, true)
-                Phase.INTRO, Phase.LOADING, Phase.MOVE, Phase.LOCKED, Phase.REVEAL -> studio.next()
-                else -> Unit
+            studio.effectEnded(g.phase, g.number, g.help)
+        } else if (g.phase == Phase.MOVE) {
+            // Use the audio clock, including decoder startup, pauses and retries.
+            while (studio.moveProgress.value < 1f) {
+                if (player.isPlaying) studio.updateMove(g.number, player.currentPosition)
+                delay(32)
             }
         } else if (g.phase == Phase.LOADING) {
             while (true) {
                 if (player.duration > 0) studio.updateLoading(player.currentPosition.toInt(), player.duration.toInt())
-                delay(80)
-            }
-        } else if (g.phase == Phase.HELP && g.help != Help.HALF) {
-            while (!studio.canClose) {
-                studio.tick(player.currentPosition.toInt())
                 delay(80)
             }
         }
