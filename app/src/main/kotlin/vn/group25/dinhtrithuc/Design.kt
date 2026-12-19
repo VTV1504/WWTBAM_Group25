@@ -191,16 +191,21 @@ internal fun DrawScope.medallion(image: ImageBitmap, filter: ColorFilter, line: 
 }
 
 @Composable
-fun Modal(title: String, close: () -> Unit, width: Int = 475, content: @Composable ColumnScope.() -> Unit) {
+fun Modal(title: String, close: () -> Unit, width: Int = 475,
+          footer: (@Composable () -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
     Box(Modifier.fillMaxSize().background(Color(0xC004071B)).clickable(
         interactionSource = null, indication = null, onClick = close), Alignment.Center) {
         val shape = RoundedCornerShape(20.u)
         Column(Modifier.width(width.u).heightIn(max = 380.u).enterPanel().clip(shape).background(Panel)
             .border(1.dp, Rim, shape).clickable(interactionSource = null, indication = null) {}
-            .verticalScroll(rememberScrollState()).padding(22.u),
+            .padding(22.u),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.u)) {
-            Label(title, 23, Gold, true)
-            content()
+            Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.u)) {
+                Label(title, 23, Gold, true)
+                content()
+            }
+            footer?.invoke()
         }
     }
 }

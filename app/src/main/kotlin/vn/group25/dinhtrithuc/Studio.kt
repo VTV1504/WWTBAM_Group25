@@ -244,7 +244,7 @@ class Studio(app: Application) : AndroidViewModel(app) {
         game = game.cancel()
     }
 
-    // An explicit system Back may end a call early. It still costs the lifeline.
+    // Back and End call both spend the lifeline, even during dialing.
     fun backFromHelp() {
         if (game.phase != Phase.HELP) return
         if (canClose || game.help !in listOf(Help.FRIEND, Help.WISE)) return cancel()
@@ -293,6 +293,7 @@ class Studio(app: Application) : AndroidViewModel(app) {
 
     private fun startLifelinePhase() {
         savedMs = 0
+        phaseStart = SystemClock.elapsedRealtime()
         lifelineJob?.cancel()
         if (visible) resumeLifeline()
     }
@@ -305,7 +306,15 @@ class Studio(app: Application) : AndroidViewModel(app) {
         lifelineJob = viewModelScope.launch(start = CoroutineStart.LAZY) {
             while (isActive && game.phase == phase && game.help == help && game.advice == null) {
                 advanceLifeline((SystemClock.elapsedRealtime() - phaseStart).toInt())
-                delay(40)
+                // Only animate text and the clock at 25 Hz during an actual call.
+                val time = SystemClock.elapsedRealtime() - phaseStart
+                val untilSpeech = help.delayMs - time
+                delay(when {
+                    phase == Phase.PING || help == Help.HALF -> 100L
+                    untilSpeech > 0 -> minOf(250L, untilSpeech)
+                    help == Help.POLL -> 100L
+                    else -> 40L
+                })
             }
         }
         lifelineJob?.start()
@@ -317,6 +326,19 @@ class Studio(app: Application) : AndroidViewModel(app) {
             game.phase != Phase.HELP -> return
             game.help == Help.HALF -> if (ms >= 6500) next()
             else -> tick(ms)
+        }
+    }
+
+    // A foreground playback observer can recover an interrupted timer. Use monotonic
+    // time, never the decoder's position or an inference completion as a deadline.
+    internal fun checkCallClock(number: Int, help: Help) {
+        if (!visible || game.phase != Phase.HELP || game.number != number ||
+            game.help != help || canClose || (help != Help.FRIEND && help != Help.WISE)) return
+        val now = (SystemClock.elapsedRealtime() - phaseStart).toInt()
+        if (now - elapsed >= 500) advanceLifeline(now)
+        if (!canClose && lifelineJob?.isActive != true) {
+            savedMs = maxOf(elapsed, now).toLong()
+            resumeLifeline()
         }
     }
 

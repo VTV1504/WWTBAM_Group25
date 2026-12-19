@@ -12,6 +12,25 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
 class LifelineTimerTest {
+    @Test fun stalledMainLoopCatchesUpWithoutWaitingForGemmaOrTheAudio() {
+        val studio = Studio(RuntimeEnvironment.getApplication())
+        repeat(4) { studio.next() }
+        studio.setVisible(true)
+        for (help in listOf(Help.FRIEND, Help.WISE)) {
+            studio.use(help)
+            studio.resolvePing()
+            // Advance elapsed time without dispatching the periodic timer.
+            org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofMillis(help.delayMs.toLong()+1))
+            studio.checkCallClock(1, help)
+            check(studio.dialogue.size == 1)
+            org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofSeconds(31))
+            studio.checkCallClock(1, help)
+            check(studio.canClose && studio.dialogue.size == 3)
+            studio.next()
+        }
+        studio.setVisible(false)
+    }
+
     // No Compose, player, audio callbacks or model. Run the real ViewModel job.
     @Test fun bothCallsFinishAfterHideAndResumeWithoutAudio() {
         val studio = Studio(RuntimeEnvironment.getApplication())

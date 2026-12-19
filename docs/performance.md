@@ -1,5 +1,18 @@
 # Bộ nhớ sân khấu và nhạc cuối ván
 
+## Âm thanh và cuộc gọi từ bản 1.7.2
+
+Để thử phát trọn đoạn chốt đáp án và báo đúng, sau đó chạy hai cuộc gọi ở câu 7, cài hai APK theo hướng dẫn bên dưới rồi chạy lệnh sau trên máy thử. Nếu đã cài và bật Gemma, bài kiểm tra sẽ dùng mô hình.
+
+```powershell
+adb shell am instrument -w vn.group25.dinhtrithuc.test/vn.group25.dinhtrithuc.CallCheck
+adb logcat -d -s QuizAudio:D QuizCall:D QuizCheck:I
+```
+
+Để chỉ thử nhạc, thêm `-e audioOnly true` sau `-w`. Bài kiểm tra chờ kết thúc tự nhiên cho cả hai tệp ở câu 6. So sánh `played` (thời gian thực khi trình phát đang chạy) và `position` (vị trí trong tệp) với độ dài 18,13 giây và 6,19 giây. Số liệu `QuizCheck` bao gồm thời gian chuyển màn hình và khởi tạo bộ giải mã. Nhật ký của trình phát không đo được tín hiệu ra loa của máy tính. Để kiểm tra hiện tượng rè, nghe cùng một đoạn trên máy ảo sau khi khởi động xong và trên điện thoại thật, giữ nguyên âm lượng và trạng thái Gemma.
+
+Khi người chơi đang gọi, đồng hồ dùng thời gian thực chỉ trong lúc ứng dụng hoạt động. Mỗi nửa giây app kiểm tra lại tiến độ để bắt kịp nếu bộ hẹn giờ bị gián đoạn. Cả **End call** và **Continue** nằm ngoài khung cuộn lời thoại.
+
 ## Phạm vi của bản 1.7.1
 
 [StageImages](../app/src/main/kotlin/vn/group25/dinhtrithuc/StageImages.kt) dùng [ImageDecoder.setCrop](https://developer.android.com/reference/android/graphics/ImageDecoder#setCrop(android.graphics.Rect)) để giữ phần ảnh mà giao diện sử dụng. Mỗi ảnh được nạp khi cần lần đầu và dùng chung trong cùng một màn hình ứng dụng. Ảnh sàn được thu theo chiều dọc trước khi vẽ vì toàn cảnh cũng chỉ dùng 25,8% chiều cao màn hình cho sàn.

@@ -139,28 +139,12 @@ class GameTest {
         }
     }
 
-    @Test fun limitAudioEvenIfTheDeviceAcceptsEveryBufferImmediately() {
-        for (rate in listOf(44100, 48000)) for (capacity in listOf(44,52)) {
-            val pace = AudioPacer(capacity * 10_000L)
-            val bytesPerSecond = rate * 4
-            fun feed(nowUs: Long): Int {
-                var accepted = 0
-                while (pace.canWrite(nowUs)) {
-                    pace.written(bytesPerSecond / 100, bytesPerSecond)
-                    check(++accepted <= capacity)
-                }
-                return accepted
-            }
-            assertEquals(capacity, feed(0))
-            pace.setRunning(true, 0)
-            repeat(1000) { assertEquals(1, feed((it + 1) * 10_000L)) }
-            pace.setRunning(false, 10_000_000)
-            assertEquals(0, feed(30_000_000))
-            pace.setRunning(true, 30_000_000)
-            assertEquals(1, feed(30_010_000))
-            assertEquals(capacity, feed(60_000_000))
-            pace.flush()
-            assertEquals(capacity, feed(60_000_000))
+    @Test fun lockAndRevealUseTheCompleteMusicFiles() {
+        for (number in 6..15) {
+            val ask = start.copy(number = number)
+            val locked = ask.select(ask.question.correct).next()
+            assertEquals(Soundtrack.Mix(null, Soundtrack.lock(number)), Soundtrack.mix(locked))
+            assertEquals(Soundtrack.Mix(null, Soundtrack.result(number, true)), Soundtrack.mix(locked.next()))
         }
     }
 

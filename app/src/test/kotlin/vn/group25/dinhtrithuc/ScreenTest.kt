@@ -267,6 +267,25 @@ class ScreenTest {
         }
     }
 
+    @Test fun callsHaveAnExitEvenWithNoTimerOrAudioCallbacks() {
+        val studio = Studio(RuntimeEnvironment.getApplication())
+        repeat(4) { studio.next() }
+        showGame(studio)
+        for (h in listOf(Help.FRIEND, Help.WISE)) {
+            ui.onNodeWithContentDescription(h.label).performClick()
+            ui.runOnIdle {
+                studio.resolvePing()
+                if (h == Help.WISE) studio.tick(h.delayMs + 25000)
+            }
+            ui.onNodeWithText("End call").assertIsDisplayed().performClick()
+            ui.runOnIdle {
+                studio.effectEnded(Phase.HELP, 1, h)
+                studio.checkCallClock(1, h)
+                check(studio.game.phase == Phase.ASK && h in studio.game.used)
+            }
+        }
+    }
+
     @Test fun backEndsEitherCallDuringDialing() {
         val studio = Studio(RuntimeEnvironment.getApplication())
         repeat(4) { studio.next() }

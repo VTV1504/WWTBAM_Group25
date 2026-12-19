@@ -22,16 +22,6 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 class MainActivity : ComponentActivity() {
     private val studio by viewModels<Studio>()
 
-    override fun onStart() {
-        super.onStart()
-        studio.setVisible(true)
-    }
-
-    override fun onStop() {
-        studio.setVisible(false)
-        super.onStop()
-    }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -72,12 +62,16 @@ fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
     val resources = androidx.compose.ui.platform.LocalResources.current
     val images = remember(resources) { StageImages(resources) }
     var foreground by remember { mutableStateOf(false) }
-    DisposableEffect(owner) {
+    DisposableEffect(owner, studio, media) {
         val observer = LifecycleEventObserver { _, _ ->
             foreground = owner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+            if (media) studio.setVisible(foreground)
         }
         owner.lifecycle.addObserver(observer)
-        onDispose { owner.lifecycle.removeObserver(observer) }
+        onDispose {
+            owner.lifecycle.removeObserver(observer)
+            if (media) studio.setVisible(false)
+        }
     }
     BackHandler(settings || g.phase != Phase.HOME) {
         if (settings) settings = false

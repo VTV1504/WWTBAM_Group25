@@ -276,9 +276,15 @@ private fun AdvicePanel(studio: Studio) {
     val g = studio.game
     val h = g.help!!
     val advice = g.advice
+    val call = h == Help.FRIEND || h == Help.WISE
     val polling = h == Help.POLL && (studio.elapsed >= h.delayMs || advice != null)
     Modal(if (polling) "Poll The Audience" else h.label, studio::cancel,
-        width = when { polling -> 316; h == Help.FRIEND || h == Help.WISE -> 592; else -> 475 }) {
+        width = when { polling -> 316; call -> 592; else -> 475 },
+        footer = if (call) ({
+            // Never put the only exit below a scrolling transcript.
+            if (advice == null) Action("End call", onClick = studio::backFromHelp)
+            else Action("Continue", primary = true, onClick = studio::next)
+        }) else null) {
         if (h == Help.HALF) {
             Label("The kept answers are",18)
             Label(g.available.joinToString("     /     ") { ('A'+it).toString() },28,Ice,true)
@@ -296,7 +302,7 @@ private fun AdvicePanel(studio: Studio) {
                 Help.WISE, Help.FRIEND -> Label("Final answer: ${'A'+g.question.correct} · ${g.question.options[g.question.correct]}",18,Gold,true)
             }
         }
-        if (advice != null || h == Help.HALF) Action("Continue",primary = true,onClick = studio::next)
+        if (!call && (advice != null || h == Help.HALF)) Action("Continue",primary = true,onClick = studio::next)
     }
 }
 

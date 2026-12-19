@@ -29,9 +29,11 @@ private fun Track(path: String?, active: Boolean, gain: Float, loop: Boolean, st
     val context = LocalContext.current.applicationContext
     // Keep the playback thread alive between questions, but free the decoder when idle.
     val player = remember(context, loop) {
-        ExoPlayer.Builder(context, QuizRenderers(context, loop)).build().apply {
+        ExoPlayer.Builder(context, QuizRenderers(context)).build().apply {
+            skipSilenceEnabled = false
+            playbackParameters = PlaybackParameters.DEFAULT
             setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_GAME)
-                .setContentType(if (loop) C.AUDIO_CONTENT_TYPE_MUSIC else C.AUDIO_CONTENT_TYPE_MOVIE)
+                .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC)
                 .build(), false)
         }
     }
@@ -161,6 +163,14 @@ private fun MonitorTrack(studio: Studio, player: Player, active: Boolean, ended:
     val g = studio.game
     LaunchedEffect(player, active, ended, g.phase, g.number, g.help) {
         if (!active) return@LaunchedEffect
+        if (g.phase == Phase.HELP && (g.help == Help.FRIEND || g.help == Help.WISE)) {
+            // Continue monitoring after early EOF or a decoder failure.
+            while (!studio.canClose && studio.game.phase == Phase.HELP) {
+                studio.checkCallClock(g.number, g.help)
+                delay(500)
+            }
+            return@LaunchedEffect
+        }
         if (ended) {
             studio.effectEnded(g.phase, g.number, g.help)
         } else if (g.phase == Phase.MOVE) {

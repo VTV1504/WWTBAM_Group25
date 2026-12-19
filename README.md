@@ -1,12 +1,14 @@
-# Millionaire Quiz 1.7.1
+# Millionaire Quiz 1.7.2
 
-Nhánh `main` chứa bản hiện hành. Nhánh [archive/v1.4.0](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.4.0) lưu bản đầu tiên trên GitHub.
+Nhánh `main` chứa bản hiện hành. Các bản lưu trên GitHub gồm [1.7.1](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.7.1) và [1.4.0](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.4.0).
+
+Bản 1.7.2 thêm nút **End call** ngay khi quay số, giữ **Continue** ngoài vùng cuộn và kiểm tra lại đồng hồ nếu cuộc gọi bị gián đoạn. Phần âm thanh chuyển sang dùng đồng hồ của AudioTrack.
 
 Mặt sàn dùng [họa tiết từ logo](app/src/main/res/drawable-nodpi/stage_floor.png) đã bỏ chữ và hình thoi. Họa tiết chiếu theo hình elip của sàn và đổi màu đồng bộ với đèn. Nhạc **Session End** phát một lần khi hiện tổng kết sau khi thắng jackpot, trả lời sai hoặc chọn Walk Away. Về menu sẽ chuyển sang nhạc sảnh.
 
 Game đố vui tiếng Anh dành cho màn hình ngang, viết bằng Kotlin và Jetpack Compose. Gemma chạy trên thiết bị. Chỉ chế độ Online mới gửi truy vấn tìm kiếm đến Wikipedia. Điểm thưởng là tiền giả lập.
 
-Xem [cách đo bộ nhớ và kiểm tra nhạc cuối ván](docs/performance.md) trên máy ảo.
+Chạy trên Android Studio? Xem [hướng dẫn cấu hình giả lập Pixel 10 Pro](docs/emulator.md) và [cách kiểm tra cuộc gọi, âm thanh và bộ nhớ](docs/performance.md).
 
 ## Lấy mã nguồn
 
@@ -48,7 +50,7 @@ Từ bản 1.2.1, [GemmaService](app/src/main/kotlin/vn/group25/dinhtrithuc/Gemm
 
 Trên màn hình ngang có camera bên phải, cây tiền và bốn nút trợ giúp được căn giữa theo toàn bộ chiều rộng của panel, tính cả phần nền kéo tới mép màn hình.
 
-Khi chọn trợ giúp, biểu tượng sáng lên và app phát tiếng Ping riêng. Hộp thoại và nhạc chính bắt đầu sau Ping. Nếu trình phát bị kẹt, app tự mở hộp thoại sau tối đa 3 giây. Các mốc dưới đây tính từ đầu bản nhạc chính. Đồng hồ trò chơi chạy độc lập với trình phát âm thanh và Gemma, tạm dừng khi ứng dụng bị ẩn. Dùng nút Back của Android để kết thúc sớm cuộc gọi nếu cần. Quyền trợ giúp đó vẫn được tính là đã dùng.
+Khi chọn trợ giúp, biểu tượng sáng lên và app phát tiếng Ping riêng. Hộp thoại và nhạc chính bắt đầu sau Ping. Nếu trình phát bị kẹt, app tự mở hộp thoại sau tối đa 3 giây. Các mốc dưới đây tính từ đầu bản nhạc chính. Đồng hồ trò chơi chạy độc lập với trình phát âm thanh và Gemma, tạm dừng khi ứng dụng bị ẩn. Nút **End call** hoặc Back của Android cho phép kết thúc cuộc gọi từ lúc quay số. Nút **Continue** nằm ngoài phần cuộn khi đã có kết quả. Quyền trợ giúp đó vẫn được tính là đã dùng.
 
 - **Phone-A-Friend** hiện Dialing... trong 11 giây, sau đó có 30 giây hội thoại.
 - **Three Wise Men** hiện Dialing... trong 10 giây, tiếp theo là 30 giây thảo luận. Mỗi chuyên gia có một lượt.
@@ -66,7 +68,7 @@ Khi chọn trợ giúp, biểu tượng sáng lên và app phát tiếng Ping ri
 
 ## Luồng âm thanh
 
-Gradle đưa nguyên thư mục [SFX](SFX) vào assets. [Soundtrack.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Soundtrack.kt) chọn nhạc theo trạng thái của [Game.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Game.kt). [Playback.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Playback.kt) dùng Media3 ExoPlayer ở tốc độ 1× với hai kênh nhạc nền và hiệu ứng. Khi tạm dừng nhạc để dùng trợ giúp, app giữ nguyên bộ giải mã và tiếp tục phát khi đóng hộp thoại. [QuizRenderers.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/QuizRenderers.kt) giới hạn lượng PCM cấp trước ở khoảng 320 ms với nhạc lặp và 220 ms với các đoạn còn lại theo đồng hồ đơn điệu để hạn chế tua nhanh trên thiết bị ảo. Khi phát chồng hai bản nhạc, tổng hệ số âm lượng tối đa là 0,96. Âm thanh có thể trễ khi máy quá tải. Các đoạn tự chuyển cảnh dựa trên sự kiện kết thúc bản nhạc. Nhật ký `QuizAudio` ghi thời gian phát và vị trí trên bản nhạc khi phát hoặc tạm dừng, cùng số lần cạn bộ đệm mà Media3 ghi nhận khi đóng kênh. Nhật ký `QuizCall` cho biết thời gian sinh và lượt nào dùng lời thoại của mô hình.
+Gradle đưa nguyên thư mục [SFX](SFX) vào assets. [Soundtrack.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Soundtrack.kt) chọn nhạc theo trạng thái của [Game.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Game.kt). [Playback.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Playback.kt) dùng Media3 ExoPlayer ở tốc độ 1× với hai kênh nhạc nền và hiệu ứng. Khi tạm dừng nhạc để dùng trợ giúp, app giữ nguyên bộ giải mã và tiếp tục phát khi đóng hộp thoại. [QuizRenderers.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/QuizRenderers.kt) để AudioTrack điều tiết dữ liệu theo đồng hồ thiết bị, với bộ đệm PCM tối thiểu 600 ms. Tốc độ đặt ở 1× và tính năng bỏ qua khoảng lặng được tắt. Khi phát chồng hai bản nhạc, tổng hệ số âm lượng tối đa là 0,96. Âm thanh có thể trễ khi máy quá tải. Các đoạn tự chuyển cảnh dựa trên sự kiện kết thúc bản nhạc. Nhật ký `QuizAudio` ghi thời gian phát và vị trí trên bản nhạc khi phát hoặc tạm dừng, cùng số lần cạn bộ đệm mà Media3 ghi nhận khi đóng kênh. Nhật ký `QuizCall` cho biết thời gian sinh và lượt nào dùng lời thoại của mô hình.
 
 [Motion.kt](app/src/main/kotlin/vn/group25/dinhtrithuc/Motion.kt) điều khiển chuyển cảnh và hiệu ứng zoom theo từng hàng. Hàng câu hỏi xuất hiện trước, tiếp theo là [A–B](app/build/screens/enter-question.png) rồi [C–D](app/build/screens/enter-answers.png), cách nhau 235 ms. Mỗi hàng mất 480 ms để vào vị trí. Các đáp án nhận chạm khi hàng tương ứng đã vào vị trí. Hộp thoại xác nhận và trợ giúp không kích hoạt lại hiệu ứng.
 
