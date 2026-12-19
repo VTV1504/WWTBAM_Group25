@@ -3,6 +3,7 @@ package vn.group25.dinhtrithuc
 object Soundtrack {
     const val INTRO = "Intro.mp4"
     const val MENU = "Others/Explain The Game.mp3"
+    const val SESSION_END = "Others/Session End.mp3"
     private const val SHARED = "Shared Q6-Q10 & Q11-Q15"
 
     fun cue(n: Int) = when (n) {
@@ -46,7 +47,7 @@ object Soundtrack {
             val suffix = if (g.phase == Phase.PING) " Ping" else ""
             "Others/Lifelines/$name/$name$suffix.mp3"
         }
-        Phase.END -> "Others/Session End.mp3"
+        Phase.END -> SESSION_END
         else -> cue(g.number)
     }
 

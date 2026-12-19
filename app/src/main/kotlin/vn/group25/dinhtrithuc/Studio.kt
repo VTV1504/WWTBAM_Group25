@@ -46,6 +46,14 @@ class Studio(app: Application) : AndroidViewModel(app) {
         private set
     var loadingProgress by mutableFloatStateOf(0f)
         private set
+    private val moveLight = mutableFloatStateOf(0f)
+    internal val moveProgress: State<Float> get() = moveLight
+
+    // The five Move To clips share a two-second opening hit followed by a quieter tail.
+    internal fun updateMove(number: Int, positionMs: Long) {
+        if (game.phase != Phase.MOVE || game.number != number) return
+        moveLight.floatValue = (positionMs / 2000f).coerceIn(moveLight.floatValue, 1f)
+    }
     var dialogue by mutableStateOf(listOf<Remark>())
         private set
     fun toggle() {
@@ -223,6 +231,7 @@ class Studio(app: Application) : AndroidViewModel(app) {
         val leavingIntro = game.phase == Phase.INTRO
         val previous = game.number
         game = game.next()
+        if (game.phase == Phase.MOVE) moveLight.floatValue = 0f
         // Avoid competing with the video decoder during cold model initialization.
         if (leavingIntro && installed && prefs.getBoolean("enabled", true)) enable()
         if (game.phase == Phase.END) drafting?.cancel()

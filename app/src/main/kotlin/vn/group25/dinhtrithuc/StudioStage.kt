@@ -10,11 +10,24 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.*
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
-import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import kotlin.math.*
 
 private val Blackout = Color(0xFF02030B)
+
+private fun floorTint(light: Color): ColorFilter {
+    val r = light.red
+    val g = light.green
+    val b = light.blue
+    return ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(
+        .30f*r, .59f*r, .11f*r, 0f, 0f,
+        .30f*g, .59f*g, .11f*g, 0f, 0f,
+        .30f*b, .59f*b, .11f*b, 0f, 0f,
+        0f, 0f, 0f, 1f, 0f)))
+}
+
 internal data class StageInsets(val left: Int, val right: Int) {
     val shift get() = (right - left) / 2f
     fun width(available: Float, tree: Int, wide: Float) =
@@ -35,15 +48,26 @@ private val Nickel = Brush.horizontalGradient(listOf(Color(0xFF435375), White, C
 // All positions are relative to the safe area shared by the board and the ladder.
 // Moving the camera reveals more of the overhead rig and the concentric stage floor.
 @Composable
-internal fun StudioStage(award: AwardMotion?) {
+internal fun StudioStage(award: AwardMotion?, move: State<Float>?) {
     val lights = LocalLights.current
-    val image = ImageBitmap.imageResource(R.drawable.intro_frame)
+    val image = LocalStageImages.current.emblem
+    val floorArt = LocalStageImages.current.floor
     val targetFilter = emblemFilter()
-    // Keep the fade alive across REVEAL -> ASK/MOVE, even on the short first cues.
+    // Preserve the current shade across phases. Skipping the preview completes the
+    // transition smoothly from the last audible sample instead of jumping or restarting.
     val tier = lights == Lighting.BLUE || lights == Lighting.VIOLET || lights == Lighting.ULTRAMARINE
-    val recovery = animateFloatAsState(if (lights == Lighting.EMERALD) 0f else 1f,
-        if (tier) tween(720, easing = FastOutSlowInEasing) else snap(), label = "Stage lights")
-    val sky = ImageBitmap.imageResource(R.drawable.studio_sky)
+    val recovery = remember { Animatable(if (move != null || lights == Lighting.EMERALD) 0f else 1f) }
+    LaunchedEffect(lights, move) {
+        when {
+            lights == Lighting.EMERALD -> recovery.snapTo(0f)
+            !tier -> recovery.snapTo(1f)
+            move != null -> snapshotFlow { move.value }.collect {
+                recovery.snapTo(FastOutSlowInEasing.transform(it))
+            }
+            recovery.value < 1f -> recovery.animateTo(1f, tween(720, easing = FastOutSlowInEasing))
+        }
+    }
+    val sky = LocalStageImages.current.sky
     val ladder = treeWidth
     val panelHeight = 272.u
     val controls = 160.u
@@ -134,6 +158,14 @@ internal fun StudioStage(award: AwardMotion?) {
             val y = deckY+i*h*(.027f+.010f*wide)
             drawOval(Brush.verticalGradient(listOf(glow.copy(.65f),Blackout,glow.copy(.42f)),
                 y-d,y+d),Offset(cx-r,y-d),Size(2*r,2*d))
+            if (i == 0) {
+                // Project the unlettered disc onto the same ellipse as the hot seats.
+                // Use its luminance as a light mask so even the gold scrolls follow the rig.
+                drawImage(floorArt, dstOffset = IntOffset((cx-r).roundToInt(), (y-d).roundToInt()),
+                    dstSize = IntSize((2*r).roundToInt(), (2*d).roundToInt()),
+                    colorFilter = floorTint(led), alpha = .68f * (.68f + .32f*ambient),
+                    filterQuality = FilterQuality.Medium)
+            }
             drawOval(led.copy(if (i == 0) .88f else .48f*ambient),Offset(cx-r,y-d),
                 Size(2*r,2*d),style=Stroke(h*(if (i==0) .005f else .003f)))
             drawOval(led.copy(.19f),Offset(cx-r*.986f,y-d*.9f),Size(r*1.972f,d*1.8f),

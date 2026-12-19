@@ -69,6 +69,8 @@ fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
     val award = rememberAward(g)
     var settings by remember { mutableStateOf(false) }
     val owner = LocalLifecycleOwner.current
+    val resources = androidx.compose.ui.platform.LocalResources.current
+    val images = remember(resources) { StageImages(resources) }
     var foreground by remember { mutableStateOf(false) }
     DisposableEffect(owner) {
         val observer = LifecycleEventObserver { _, _ ->
@@ -98,7 +100,8 @@ fun App(studio: Studio, media: Boolean = true, onQuit: () -> Unit) {
             else -> Lighting.at(g.number)
         }
         val scale = minOf(maxWidth.value / 800, maxHeight.value / 400).coerceIn(.58f,1.65f)
-        CompositionLocalProvider(LocalScale provides scale, LocalLights provides lights) {
+        CompositionLocalProvider(LocalScale provides scale, LocalLights provides lights,
+            LocalStageImages provides images) {
             if (g.phase.scene in listOf(Phase.HOME, Phase.RULES, Phase.LOADING, Phase.END) &&
                 g.finish != Finish.JACKPOT) LobbyStage()
             if (media) Playback(studio, foreground)

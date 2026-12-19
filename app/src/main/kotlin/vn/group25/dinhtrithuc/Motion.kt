@@ -76,10 +76,11 @@ internal const val PRIZE_HOLD = PRIZE_START + 950
 internal const val PRIZE_EXIT = PRIZE_HOLD + 2000
 internal const val AWARD_END = PRIZE_EXIT + 490
 
-internal class AwardMotion(val clock: State<Float>, val jackpot: Boolean) {
+internal class AwardMotion(val clock: State<Float>, number: Int) {
+    val jackpot = number == 15
     private fun progress(start: Int, duration: Int) =
         ((clock.value - start) / duration).coerceIn(0f, 1f)
-    val green by derivedStateOf { !jackpot && clock.value < PRIZE_EXIT }
+    val green by derivedStateOf { number in 5..14 || (!jackpot && clock.value < PRIZE_EXIT) }
     val yellow by derivedStateOf { clock.value < 1250 && (clock.value / 220).toInt() % 2 == 1 }
     fun chase(index: Int): Float {
         if (jackpot) return 0f
@@ -90,7 +91,7 @@ internal class AwardMotion(val clock: State<Float>, val jackpot: Boolean) {
     val prize get() = LinearOutSlowInEasing.transform(progress(PRIZE_START, if (jackpot) 1700 else 950))
     val fade get() = if (jackpot) 0f else FastOutSlowInEasing.transform(progress(PRIZE_EXIT, 490))
     val tree get() = if (jackpot) FastOutSlowInEasing.transform(progress(3160, 760)) else 0f
-    val wide get() = if (jackpot) FastOutSlowInEasing.transform(progress(3160, 1660)) else 0f
+    val wide by derivedStateOf { if (jackpot) FastOutSlowInEasing.transform(progress(3160, 1660)) else 0f }
     val showingPrize by derivedStateOf { clock.value >= PRIZE_START }
     val ready by derivedStateOf { clock.value >= if (jackpot) 4820 else AWARD_END }
     val treeGone by derivedStateOf { tree >= 1f }
@@ -106,7 +107,7 @@ internal fun rememberAward(g: Game): AwardMotion? {
         val playbackMs = if (g.number <= 4) 2040 else duration
         if (!final) clock.animateTo(duration.toFloat(), tween(playbackMs, easing = LinearEasing))
     }
-    return remember(clock) { AwardMotion(clock.asState(), g.number == 15) }
+    return remember(clock) { AwardMotion(clock.asState(), g.number) }
 }
 
 internal fun Modifier.retreat(award: AwardMotion?): Modifier =

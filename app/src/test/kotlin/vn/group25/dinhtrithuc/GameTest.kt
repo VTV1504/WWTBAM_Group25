@@ -58,7 +58,7 @@ class GameTest {
 
     @Test fun jackpotKeepsGoldLightingAndBannerThroughWideShot() {
         val clock = androidx.compose.runtime.mutableStateOf(0f)
-        val award = AwardMotion(clock,true)
+        val award = AwardMotion(clock,15)
         for (t in listOf(0f,210f,875f,3180f,4820f)) {
             clock.value = t
             assertFalse(award.green)
@@ -68,9 +68,18 @@ class GameTest {
         assertTrue(award.ready && award.showingPrize && award.treeGone)
     }
 
-    @Test fun awardClockRestoresLightsAndDismissesThePrize() {
+    @Test fun greenOutlastsPrizeUntilMoveOnQuestionsFiveThroughFourteen() {
+        val clock = androidx.compose.runtime.mutableStateOf(AWARD_END.toFloat())
+        for (number in 1..15) {
+            val award = AwardMotion(clock, number)
+            assertEquals(number in 5..14, award.green)
+            assertEquals(number == 15, award.jackpot)
+        }
+    }
+
+    @Test fun earlyAwardClockRestoresLightsAndDismissesThePrize() {
         val time = androidx.compose.runtime.mutableStateOf(0f)
-        val award = AwardMotion(time,false)
+        val award = AwardMotion(time,4)
         time.value = 350f
         assertTrue(award.green && award.chase(7) > award.chase(0))
         time.value = 1015f
@@ -131,7 +140,7 @@ class GameTest {
     }
 
     @Test fun limitAudioEvenIfTheDeviceAcceptsEveryBufferImmediately() {
-        for (rate in listOf(44100, 48000)) for (capacity in listOf(22,32)) {
+        for (rate in listOf(44100, 48000)) for (capacity in listOf(44,52)) {
             val pace = AudioPacer(capacity * 10_000L)
             val bytesPerSecond = rate * 4
             fun feed(nowUs: Long): Int {
@@ -249,7 +258,21 @@ class GameTest {
         assertTrue(positions.all { it.size == 5 })
     }
 
+    @Test fun audioRetriesStallsAndErrorsWithoutSkippingHealthyLoops() {
+        val recovery = PlaybackRecovery()
+        repeat(3) { assertEquals(Recovery.WAIT, recovery.check(0, false)) }
+        assertEquals(Recovery.RETRY, recovery.check(0, false))
+        assertEquals(Recovery.RETRY, recovery.check(0, true))
+        assertEquals(Recovery.FAILED, recovery.check(0, true))
+        val loop = PlaybackRecovery()
+        assertEquals(Recovery.RETRY, loop.check(0, true))
+        for (position in listOf(1000L, 2000L, 0L, 1000L, 2000L))
+            assertEquals(Recovery.WAIT, loop.check(position, false))
+        repeat(2) { assertEquals(Recovery.RETRY, loop.check(2000, true)) }
+    }
+
     @Test fun payoutsAndTransitions() {
+        val ending = Soundtrack.Mix(null, "Others/Session End.mp3")
         var game = start
         for (n in 1..15) {
             assertEquals(n, game.number)
@@ -257,6 +280,7 @@ class GameTest {
             val stopped = game.walk().next()
             assertEquals(Phase.WALK_REVEAL,stopped.phase)
             assertEquals(Finish.WALKED,stopped.next().finish)
+            assertEquals(ending, Soundtrack.mix(stopped.next()))
             assertEquals(n-1, stopped.next().paid)
             assertEquals(Phase.ASK,Phase.MOVE.scene)
             assertEquals(game, game.walk().cancel())
@@ -266,6 +290,7 @@ class GameTest {
             if (n > 5) lost = lost.next()
             assertEquals(Phase.REVEAL, lost.phase)
             assertEquals(Finish.LOST, lost.next().finish)
+            assertEquals(ending, Soundtrack.mix(lost.next()))
             assertEquals(if (n <= 5) 0 else if (n <= 10) 5 else 10, lost.next().paid)
             game = game.select(game.question.correct).next()
             if (n > 5) {
@@ -281,6 +306,7 @@ class GameTest {
             }
         }
         assertEquals(Finish.JACKPOT, game.finish)
+        assertEquals(ending, Soundtrack.mix(game))
         assertEquals("$1 MILLION",prizes[game.paid])
     }
 

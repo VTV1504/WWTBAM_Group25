@@ -13,7 +13,6 @@ import androidx.compose.ui.geometry.*
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.*
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.*
 import androidx.compose.ui.text.font.*
@@ -133,7 +132,7 @@ val LocalLights = staticCompositionLocalOf { Lighting.BLUE }
 @Composable
 fun LobbyStage() {
     val lights = LocalLights.current
-    val sky = ImageBitmap.imageResource(R.drawable.studio_sky)
+    val sky = LocalStageImages.current.sky
     val filter = emblemFilter()
     Canvas(Modifier.fillMaxSize()) {
         starField(sky, if (lights == Lighting.BLUE) null else filter)
@@ -168,7 +167,7 @@ internal fun Lighting.filter(progress: Float = 1f): ColorFilter {
 @Composable
 fun Emblem(modifier: Modifier) {
     val lights = LocalLights.current
-    val image = ImageBitmap.imageResource(R.drawable.intro_frame)
+    val image = LocalStageImages.current.emblem
     val filter = emblemFilter()
     Canvas(modifier.aspectRatio(1f).semantics { contentDescription = "Who Wants to Be a Millionaire" }) {
         medallion(image, filter, lights.line, center, size.minDimension/2)
@@ -182,7 +181,7 @@ internal fun DrawScope.medallion(image: ImageBitmap, filter: ColorFilter, line: 
         drawCircle(Brush.radialGradient(listOf(line,Color.Transparent), center,r*1.34f),r*1.34f)
         val crop = Path().apply { addOval(Rect(center, r*.965f)) }
         clipPath(crop) {
-            drawImage(image, srcOffset=IntOffset(411,126), srcSize=IntSize(468,468),
+            drawImage(image, srcOffset=IntOffset.Zero, srcSize=IntSize(468,468),
                 dstSize=IntSize((2*r).roundToInt(),(2*r).roundToInt()), colorFilter=filter,
                 filterQuality = FilterQuality.High)
         }

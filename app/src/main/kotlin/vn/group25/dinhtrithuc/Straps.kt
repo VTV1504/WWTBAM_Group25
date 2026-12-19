@@ -13,7 +13,6 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.*
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.*
-import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.material3.Text
@@ -38,7 +37,7 @@ internal fun DrawScope.strapRail(from: Float, to: Float) {
 @Composable
 fun Strap(modifier: Modifier, tone: StrapTone = StrapTone.NAVY, onClick: (() -> Unit)? = null,
           part: StrapPart = StrapPart.SINGLE, content: @Composable BoxScope.() -> Unit) {
-    val sheet = ImageBitmap.imageResource(R.drawable.olga_straps)
+    val sheet = LocalStageImages.current.straps
     val red = remember { ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(
         0f,1.07f,0f,0f,0f, 0f,.16f,0f,0f,0f, 0f,.26f,0f,0f,0f, 0f,0f,0f,1f,0f))) }
     Box(modifier.then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
@@ -102,7 +101,7 @@ private fun Lifeline(h: Help, studio: Studio, sheet: ImageBitmap, modifier: Modi
         translate((size.width-w)/2,(size.height-height)/2) {
             if (ping) drawOval(Gold, size=Size(w,height), style=Stroke(height*.14f))
             clipPath(Path().apply { addOval(Rect(0f,0f,w,height)) }) {
-                drawImage(sheet,srcOffset=IntOffset(1313 + h.ordinal*120,154),srcSize=IntSize(112,71),
+                drawImage(sheet,srcOffset=IntOffset(h.ordinal*120,0),srcSize=IntSize(112,71),
                     dstSize=IntSize(w.roundToInt(),height.roundToInt()),alpha=if (used) .44f else 1f,
                     filterQuality=FilterQuality.High)
             }
@@ -120,8 +119,8 @@ fun Ladder(current: Int, studio: Studio) {
     // The destination row is drawn before the row below it, so the moving strap
     // stays behind both labels. Use the measured row height on every display.
     val travel = Modifier.graphicsLayer { translationY = (current - position.value) * size.height }
-    val sheet = ImageBitmap.imageResource(R.drawable.tree_reference)
-    val sky = ImageBitmap.imageResource(R.drawable.studio_sky)
+    val sheet = LocalStageImages.current.icons
+    val sky = LocalStageImages.current.sky
     val font = LocalScale.current / LocalDensity.current.fontScale
     val extra = panelInset
     val gutter = 8.u + extra/2

@@ -6,6 +6,8 @@ import androidx.media3.common.Format
 import androidx.media3.common.util.Util
 import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.audio.AudioSink
+import androidx.media3.exoplayer.audio.DefaultAudioSink
+import androidx.media3.exoplayer.audio.DefaultAudioTrackBufferSizeProvider
 import androidx.media3.exoplayer.audio.ForwardingAudioSink
 import java.nio.ByteBuffer
 
@@ -42,10 +44,18 @@ internal class AudioPacer(private val bufferUs: Long) {
 internal class QuizRenderers(context: Context, private val loop: Boolean) : DefaultRenderersFactory(context) {
     override fun buildAudioSink(context: Context, enableFloatOutput: Boolean,
                                 enableAudioTrackPlaybackParams: Boolean): AudioSink {
-        val sink = checkNotNull(super.buildAudioSink(context, enableFloatOutput, enableAudioTrackPlaybackParams))
+        // Keep the PCM queue and the real-time limiter in sync. A larger native queue alone
+        // cannot absorb a scheduling delay if the limiter still caps it at 220 ms.
+        val bufferUs = if (loop) 520_000 else 440_000
+        val sink = DefaultAudioSink.Builder(context)
+            .setEnableFloatOutput(enableFloatOutput)
+            .setEnableAudioTrackPlaybackParams(enableAudioTrackPlaybackParams)
+            .setAudioTrackBufferSizeProvider(DefaultAudioTrackBufferSizeProvider.Builder()
+                .setMinPcmBufferDurationUs(bufferUs).build())
+            .build()
         return object : ForwardingAudioSink(sink) {
             // Give the long music bed more room to absorb scheduling stalls than a short effect.
-            private val pace = AudioPacer(if (loop) 320_000L else 220_000L)
+            private val pace = AudioPacer(bufferUs.toLong())
             private var bytesPerSecond = 0
             private fun nowUs() = SystemClock.elapsedRealtimeNanos() / 1000
 

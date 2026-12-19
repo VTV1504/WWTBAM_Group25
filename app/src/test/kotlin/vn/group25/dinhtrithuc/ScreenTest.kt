@@ -20,6 +20,15 @@ import java.io.File
 class ScreenTest {
     @get:Rule val ui = createAndroidComposeRule<ComponentActivity>()
 
+    @Test fun sharedStageArtContainsOnlyTheSampledRegions() {
+        val images = StageImages(ui.activity.resources)
+        check(images.sky.width == 560 && images.sky.height == 1080)
+        check(images.emblem.width == 468 && images.emblem.height == 468)
+        check(images.icons.width == 472 && images.icons.height == 71)
+        check(images.floor.width == 1254 && images.floor.height == 448)
+        check(images.straps === images.straps)
+    }
+
     private fun checkQuestionHeader(number: Int) {
         ui.onNodeWithText("Question $number / 15").assertIsDisplayed()
         for (text in listOf("Question bank", "Local fallback", "Gemma 4", "Wikipedia", "Wiki ·")) {
@@ -127,8 +136,27 @@ class ScreenTest {
                 val atStake = stakes(n)
                 ui.onNodeWithText("Gain ${dollars(atStake.gain)}").assertIsDisplayed()
                 ui.onNodeWithText("Lose ${dollars(atStake.loss)}").assertIsDisplayed()
+                check(studio.moveProgress.value == 0f)
+                if (n == 6 || n == 11) shot("move$n-waiting")
+                ui.runOnIdle {
+                    studio.updateMove(n - 1, 2000)
+                    check(studio.moveProgress.value == 0f)
+                    studio.updateMove(n, 1000)
+                    studio.updateMove(n, 100)
+                    check(studio.moveProgress.value == .5f)
+                }
+                if (n == 6 || n == 11) shot("move$n-half")
+                // Skip Q7 halfway through its music, then ignore its late callback.
+                if (n != 7) ui.runOnIdle {
+                    studio.updateMove(n, 2400)
+                    check(studio.moveProgress.value == 1f)
+                }
                 if (n == 6 || n == 11 || n == 15) shot("stakes$n")
                 ui.runOnIdle { studio.next() }
+                if (n == 7) ui.runOnIdle {
+                    studio.updateMove(n, 2000)
+                    check(studio.moveProgress.value == .5f)
+                }
             }
             if (n == 15) break
             ui.runOnIdle { win() }

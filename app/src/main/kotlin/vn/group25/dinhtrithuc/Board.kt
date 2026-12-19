@@ -26,7 +26,7 @@ internal fun Board(studio: Studio, award: AwardMotion?) {
     val showPrize = award?.showingPrize == true
     val safe = Modifier.fillMaxSize().padding(end=panelInset)
     Box(Modifier.fillMaxSize()) {
-        Box(safe) { StudioStage(award) }
+        Box(safe) { StudioStage(award, if (g.phase == Phase.MOVE) studio.moveProgress else null) }
         if (g.finish != Finish.JACKPOT) {
             Row(Modifier.fillMaxSize()) {
                 Column(Modifier.weight(1f).fillMaxHeight().drawWithContent {

@@ -3,12 +3,12 @@ package vn.group25.dinhtrithuc
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.*
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.*
-import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.unit.*
 import kotlin.math.*
 
@@ -17,20 +17,27 @@ internal fun CallClock(time: Int) {
     val elapsed = time.coerceIn(0,30000)
     val seconds = (30999-elapsed)/1000
     Box(Modifier.size(112.u),Alignment.Center) {
+        val lace = remember {
+            Path().apply {
+                for (step in 0..576) {
+                    val a = step * 2*PI / 576
+                    val d = .665f + .151f*cos(24*a).toFloat()
+                    val x = d*cos(a).toFloat()
+                    val y = d*sin(a).toFloat()
+                    if (step == 0) moveTo(x,y) else lineTo(x,y)
+                }
+            }
+        }
         Canvas(Modifier.matchParentSize()) {
             val r = size.width/2
             drawCircle(Steel)
             drawCircle(Brush.radialGradient(listOf(Color(0xFF001340),Color(0xFF0F429B),
                 Color(0xFF061641)),center,r),r*.959f)
-            val lace = Path()
-            for (step in 0..576) {
-                val a = step * 2*PI / 576
-                val d = r*(.665f+.151f*cos(24*a).toFloat())
-                val x = center.x+d*cos(a).toFloat()
-                val y = center.y+d*sin(a).toFloat()
-                if (step == 0) lace.moveTo(x,y) else lace.lineTo(x,y)
+            translate(center.x, center.y) {
+                scale(r,r,Offset.Zero) {
+                    drawPath(lace,Color(0xFFB6CFFF).copy(.65f),style=Stroke(.012f))
+                }
             }
-            drawPath(lace,Color(0xFFB6CFFF).copy(.65f),style=Stroke(r*.012f))
             drawArc(Color(0xFF69FF00),-90f,360f*elapsed/30000,false,
                 Offset(r*.09f,r*.09f),size*.91f,style=Stroke(r*.077f))
         }
@@ -40,7 +47,7 @@ internal fun CallClock(time: Int) {
 
 @Composable
 internal fun AudienceReport(votes: List<Int>) {
-    val sheet = ImageBitmap.imageResource(R.drawable.tree_reference)
+    val sheet = LocalStageImages.current.icons
     Box(Modifier.size(158.u,222.u),contentAlignment=Alignment.TopCenter) {
         Canvas(Modifier.matchParentSize()) {
             val w = size.width
@@ -65,7 +72,7 @@ internal fun AudienceReport(votes: List<Int>) {
             val badge = Size(w*.46f,w*.46f*71/112)
             val origin = Offset((w-badge.width)/2,h-badge.height)
             clipPath(Path().apply { addOval(Rect(origin,badge)) }) {
-                drawImage(sheet,srcOffset=IntOffset(1553,154),srcSize=IntSize(112,71),
+                drawImage(sheet,srcOffset=IntOffset(240,0),srcSize=IntSize(112,71),
                     dstOffset=IntOffset(origin.x.roundToInt(),origin.y.roundToInt()),
                     dstSize=IntSize(badge.width.roundToInt(),badge.height.roundToInt()))
             }
