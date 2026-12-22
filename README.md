@@ -1,14 +1,12 @@
-# Millionaire Quiz 1.7.2
+# Millionaire Quiz 1.7.3
 
-Nhánh `main` chứa bản hiện hành. Các bản lưu trên GitHub gồm [1.7.1](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.7.1) và [1.4.0](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.4.0).
+Nhánh `main` chứa bản hiện hành. Các bản lưu trên GitHub gồm [1.7.2](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.7.2), [1.7.1](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.7.1) và [1.4.0](https://github.com/VTV1504/WWTBAM_Group25/tree/archive/v1.4.0).
 
-Bản 1.7.2 thêm nút **End call** ngay khi quay số, giữ **Continue** ngoài vùng cuộn và kiểm tra lại đồng hồ nếu cuộc gọi bị gián đoạn. Phần âm thanh chuyển sang dùng đồng hồ của AudioTrack.
+Bản 1.7.3 phát intro trên một bề mặt video riêng và chờ bề mặt sẵn sàng mới phát tiếng. Nếu Pixel 10 Pro bị vỡ icon, đen màn hình hoặc tua nhanh nhạc, hãy [khởi động nguội máy ảo](docs/emulator.md#cold-boot) trước khi thử lại.
 
 Mặt sàn dùng [họa tiết từ logo](app/src/main/res/drawable-nodpi/stage_floor.png) đã bỏ chữ và hình thoi. Họa tiết chiếu theo hình elip của sàn và đổi màu đồng bộ với đèn. Nhạc **Session End** phát một lần khi hiện tổng kết sau khi thắng jackpot, trả lời sai hoặc chọn Walk Away. Về menu sẽ chuyển sang nhạc sảnh.
 
 Game đố vui tiếng Anh dành cho màn hình ngang, viết bằng Kotlin và Jetpack Compose. Gemma chạy trên thiết bị. Chỉ chế độ Online mới gửi truy vấn tìm kiếm đến Wikipedia. Điểm thưởng là tiền giả lập.
-
-Chạy trên Android Studio? Xem [hướng dẫn cấu hình giả lập Pixel 10 Pro](docs/emulator.md) và [cách kiểm tra cuộc gọi, âm thanh và bộ nhớ](docs/performance.md).
 
 ## Lấy mã nguồn
 
@@ -22,6 +20,24 @@ git lfs pull
 ```
 
 Mở thư mục dự án bằng Android Studio và đồng bộ Gradle. Mô hình Gemma được tải riêng sau khi cài ứng dụng.
+
+## Cấu hình Android Emulator cho bản 1.7.3
+
+1. Trong Android Studio, mở **Tools → Device Manager**. Tạo máy **Pixel 10 Pro** hoặc dừng máy hiện có rồi chọn **Edit**.
+2. Mở phần cài đặt nâng cao và áp dụng cấu hình đã thử trên Windows dưới đây.
+
+| Thiết lập | Giá trị |
+| --- | --- |
+| System Image | Android 17, API 37, Google Play, x86_64 |
+| CPU và RAM | 4 lõi, 4096 MB |
+| Graphics | Hardware / Host |
+| Độ phân giải và mật độ | 1280 × 2856, 480 dpi |
+| Boot option | **Cold boot** |
+
+3. Lưu cấu hình, chọn **Cold Boot Now** nếu máy đang dùng Quick Boot. Chờ Home hiện đủ icon rồi chọn máy ở Android Studio và nhấn **Run**. App tự xoay ngang.
+4. Chọn **Play Offline** để thử ngay. Muốn chơi online, chừa khoảng 4 GB trống và cài Gemma theo hướng dẫn bên dưới.
+
+Nếu icon Home bị vỡ, intro chỉ có tiếng hoặc nhạc bị tua nhanh, thử [Cold Boot từ PowerShell](docs/emulator.md#cold-boot) trước khi thay đổi CPU hoặc RAM. Không cần **Wipe Data**. Nếu máy tính tải cao, thử [720 × 1600 ở 270 dpi](docs/emulator.md). Xem [kết quả kiểm thử 1.7.3](docs/performance.md).
 
 ## Chơi trên điện thoại
 

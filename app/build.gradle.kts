@@ -13,8 +13,8 @@ android {
         applicationId = "vn.group25.dinhtrithuc"
         minSdk = 28
         targetSdk = 36
-        versionCode = 18
-        versionName = "1.7.2"
+        versionCode = 19
+        versionName = "1.7.3"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

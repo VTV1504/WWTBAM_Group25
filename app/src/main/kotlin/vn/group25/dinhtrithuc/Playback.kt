@@ -1,11 +1,14 @@
 package vn.group25.dinhtrithuc
 
-import android.graphics.Matrix
 import android.net.Uri
 import android.os.SystemClock
 import android.util.Log
-import android.view.TextureView
+import android.view.Surface
+import android.view.SurfaceHolder
+import android.view.SurfaceView
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -19,13 +22,41 @@ import kotlinx.coroutines.delay
 internal fun Playback(studio: Studio, foreground: Boolean) {
     val mix = Soundtrack.mix(studio.game)
     val gain = if (studio.muted) 0f else 1f
+    if (mix.effect == Soundtrack.INTRO) {
+        IntroPlayback(studio, foreground, gain)
+        return
+    }
     Track(mix.music, foreground && !mix.pauseMusic, gain * mix.musicVolume, loop = true)
     Track(mix.effect, foreground, gain * mix.effectVolume, loop = false, studio = studio)
 }
 
+@Composable
+private fun IntroPlayback(studio: Studio, foreground: Boolean, gain: Float) {
+    // Give the decoder its own surface, independent of Compose's GPU textures.
+    // SurfaceHolder can reuse the same Surface object after a trip to Home.
+    val output = remember { mutableStateOf<Surface?>(null, neverEqualPolicy()) }
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val aspect = 1290f / 720f
+        val width = maxOf(maxWidth, maxHeight * aspect)
+        AndroidView(modifier = Modifier.requiredSize(width, width / aspect), factory = { ctx ->
+            SurfaceView(ctx).apply {
+                holder.addCallback(object : SurfaceHolder.Callback {
+                    override fun surfaceCreated(holder: SurfaceHolder) { output.value = holder.surface }
+                    override fun surfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) = Unit
+                    override fun surfaceDestroyed(holder: SurfaceHolder) { output.value = null }
+                })
+            }
+        })
+    }
+    val surface = output.value
+    Track(Soundtrack.INTRO, foreground && surface != null, gain, loop = false,
+        studio = studio, videoOutput = surface)
+}
+
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-private fun Track(path: String?, active: Boolean, gain: Float, loop: Boolean, studio: Studio? = null) {
+private fun Track(path: String?, active: Boolean, gain: Float, loop: Boolean,
+                  studio: Studio? = null, videoOutput: Surface? = null) {
     val context = LocalContext.current.applicationContext
     // Keep the playback thread alive between questions, but free the decoder when idle.
     val player = remember(context, loop) {
@@ -41,26 +72,23 @@ private fun Track(path: String?, active: Boolean, gain: Float, loop: Boolean, st
     if (path == null) return
     val item = remember(path) { MediaItem.fromUri(Uri.Builder().scheme("asset").path("/$path").build()) }
     var ended by remember(player, path) { mutableStateOf(false) }
-    if (path == Soundtrack.INTRO) {
-        AndroidView(modifier = Modifier.fillMaxSize(), factory = { ctx ->
-            TextureView(ctx).apply {
-                addOnLayoutChangeListener { v,_,_,_,_,_,_,_,_ ->
-                    if (v.width > 0 && v.height > 0) {
-                        val ratio = 1290f * v.height / (720f * v.width)
-                        setTransform(Matrix().apply {
-                            setScale(maxOf(1f,ratio),maxOf(1f,1f/ratio),v.width/2f,v.height/2f)
-                        })
-                    }
-                }
-                player.setVideoTextureView(this)
+    if (videoOutput != null) {
+        DisposableEffect(player, videoOutput) {
+            player.setVideoSurface(videoOutput)
+            onDispose {
+                player.pause()
+                player.clearVideoSurface(videoOutput)
             }
-        }, onRelease = { player.clearVideoTextureView(it) })
+        }
     }
 
     DisposableEffect(player, path) {
         val listener = object : Player.Listener {
             private var since = 0L
             private var playedMs = 0L
+            override fun onRenderedFirstFrame() {
+                Log.d("QuizVideo", "$path first frame at ${player.currentPosition}ms")
+            }
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 val now = SystemClock.elapsedRealtime()
                 if (isPlaying) since = now

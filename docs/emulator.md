@@ -9,6 +9,7 @@ Hai cấu hình dưới đây dùng Pixel 10 Pro làm mẫu. Chọn theo tài ng
 | Độ phân giải | 720 × 1600 | 1280 × 2856 |
 | Mật độ | 270 dpi | 480 dpi |
 | Đồ họa | Hardware / Host | Hardware / Host |
+| Boot option | Cold boot | Cold boot |
 | Mức kiểm chứng | Đã thử nhạc câu 6 trên Core i5-1135G7 | Đề xuất để thử, chưa đo trên máy 8 nhân |
 
 Có thể phóng to cửa sổ giả lập ở cả hai cấu hình. Nếu muốn chơi toàn màn hình trên máy đang tải cao, thử phóng to cửa sổ ở 720 × 1600 trước. Gemma trong bản này dùng một luồng suy luận trên x86_64. Việc tăng số lõi cho máy ảo có thể giúp Android xử lý các tác vụ khác, nhưng không tự tăng số luồng của Gemma.
@@ -47,7 +48,20 @@ Các giá trị này áp dụng cho toàn bộ máy ảo và có thể được 
 & $adb -s $device shell wm density reset
 ```
 
-## 3. Nếu nhạc bị rè hoặc cuộc gọi chậm
+<a id="cold-boot"></a>
+## 3. Nếu nhiều icon bị vỡ, intro có tiếng nhưng đen màn hình hoặc nhạc tua nhanh
+
+1. Dừng máy ảo trong **Tools → Device Manager**. Mở menu của Pixel 10 Pro và chọn **Cold Boot** hoặc **Cold Boot Now**. Chờ đến khi Home hiện đủ icon rồi chạy game. Không cần chọn **Wipe Data**.
+2. Để áp dụng cho những lần sau, dừng máy ảo và chọn **Edit → Show Advanced Settings → Boot option → Cold boot**. Lưu cấu hình. Xem [tùy chọn khởi động AVD](https://developer.android.com/studio/run/managing-avds).
+3. Nếu giao diện không có mục này, có thể khởi chạy từ PowerShell với [`-no-snapshot`](https://developer.android.com/studio/run/emulator-commandline). Lệnh này bỏ qua cả việc đọc và lưu Quick Boot trong lần chạy đó. Thay tên AVD nếu cần.
+
+```powershell
+& "$env:LOCALAPPDATA\Android\Sdk\emulator\emulator.exe" -avd Pixel_10_Pro_Quiz -no-snapshot
+```
+
+Trên máy thử Pixel 10 Pro API 37, khi nạp lại một trạng thái Quick Boot bị lỗi, nhiều icon trên Home hiện sọc và cả menu game cũng bị đen. Nhạc **Explain The Game** dài khoảng 34,46 giây chỉ chạy khoảng 20 giây mỗi vòng dù tốc độ trong app vẫn là 1×. Hãy kiểm tra ít nhất ba vòng nhạc và thử **Quit** rồi mở game lại hai lần. Xem [hướng dẫn đo thời gian](performance.md).
+
+## 4. Nếu nhạc bị rè hoặc cuộc gọi chậm
 
 - Đợi Gradle và Android khởi động xong rồi thử **Play Offline**. So sánh cùng một đoạn nhạc khi tắt và bật Gemma. Nếu máy đang thiếu RAM, thử giảm độ phân giải trước khi cấp thêm lõi hoặc RAM cho giả lập.
 - Nếu âm thanh tai nghe Bluetooth giảm chất lượng ngay khi mở máy ảo, xem [hướng dẫn tắt đầu vào micro của giả lập](https://developer.android.com/studio/run/emulator-troubleshooting). Trò chơi không cần micro cho Phone-A-Friend.

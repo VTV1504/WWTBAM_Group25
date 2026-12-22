@@ -1,5 +1,31 @@
 # Bộ nhớ sân khấu và nhạc cuối ván
 
+## Kiểm tra intro và nhạc menu từ bản 1.7.3
+
+Mở game, xem intro rồi bấm **Quit** ở menu. Mở lại từ Home hai lần. Xem hình trong mỗi lần mở vì sự kiện `first frame` chỉ xác nhận bộ giải mã đã gửi khung hình tới bề mặt video. Khi máy ảo bị lỗi hiển thị, ngay cả Home cũng có thể mất icon.
+
+Ở lần cuối, để game ở menu ít nhất bốn phút, giữ màn hình sáng và không đưa game xuống nền. Dùng PowerShell để đọc nhật ký của tiến trình đang chạy.
+
+```powershell
+$adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
+$gamePid = & $adb shell pidof -s vn.group25.dinhtrithuc
+if (-not $gamePid) { throw "Open the game first" }
+& $adb logcat -d "--pid=$gamePid" -s QuizVideo:D QuizAudio:D |
+    Select-String 'first frame|Intro.mp4 underruns|Explain The Game.mp3 playing=false position=0ms'
+```
+
+Mỗi lần phát hết nhạc menu, `played` tăng khoảng 34.460 ms. Trừ hai giá trị liên tiếp trong cùng một lượt ở menu để tính độ dài một vòng. Nếu các vòng chỉ còn khoảng 20 giây dù `speed=1.0`, thử [Cold Boot](emulator.md#cold-boot) rồi đo lại. Nếu `underruns` tăng trong intro, có lúc bộ đệm âm thanh bị cạn. Đây là phép đo khác với tốc độ phát.
+
+### Kết quả trên Pixel 10 Pro Quiz
+
+Bản 1.7.3 được thử sau Cold Boot trên API 37 x86_64, 4 lõi, RAM 4096 MB, đồ họa Host, độ phân giải 1280 × 2856. Cả ba lần mở game đều có hình intro, kể cả hai lần mở lại sau **Quit**. Khi đưa game xuống nền và mở lại, video tiếp tục từ giây thứ ba. Hai lần mở đầu có 24 và 11 lần cạn bộ đệm intro, lần phát trọn vẹn tiếp theo có 0.
+
+| Đoạn nhạc | Độ dài tệp | Thời gian trình phát hoạt động |
+| --- | ---: | ---: |
+| Explain The Game, 6 vòng | 34,46 giây/vòng | 34,62–34,91 giây/vòng |
+| Final Answer câu 6 | 18,13 giây | 18,49 giây |
+| Correct Answer câu 6 | 6,19 giây | 6,53 giây |
+
 ## Âm thanh và cuộc gọi từ bản 1.7.2
 
 Để thử phát trọn đoạn chốt đáp án và báo đúng, sau đó chạy hai cuộc gọi ở câu 7, cài hai APK theo hướng dẫn bên dưới rồi chạy lệnh sau trên máy thử. Nếu đã cài và bật Gemma, bài kiểm tra sẽ dùng mô hình.
